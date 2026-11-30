@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-11-30T14:14:52.322985+00:00",
+  "generated_at": "2026-11-30T14:17:35.909895+00:00",
   "status": {
-    "status": "fresh validated market snapshot required",
+    "status": "forecast recorded",
     "decision": {
-      "status": "fresh validated market snapshot required"
+      "status": "forecast recorded",
+      "key": "2026-11-30T12"
     },
     "scoring": [
       {
@@ -19,12 +20,38 @@
         "status": "pending: 19:45 candle not confirmed complete"
       }
     ],
-    "quote_captured_at": "2026-11-30T00:14:59+00:00",
-    "snapshot_fresh": false,
+    "quote_captured_at": "2026-11-30T14:16:46+00:00",
+    "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
   "entries": [
+    {
+      "key": "2026-11-30T12",
+      "issued_at": "2026-11-30T14:17:35.853001+00:00",
+      "scheduled_for": "2026-11-30T12:00:00+00:00",
+      "reference_bar_end": "2026-11-30T14:15:00+00:00",
+      "reference_close": 3614.532,
+      "reference_age_minutes": 2.58,
+      "prediction": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.5043,
+        "direction": "up",
+        "estimated_end": 3613.609,
+        "estimated_high_remaining": 3633.901,
+        "estimated_low_remaining": 3589.991,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction probability is near neutral"
+        }
+      },
+      "outcome": null,
+      "tracking": null
+    },
     {
       "key": "2026-11-27T16",
       "issued_at": "2026-11-27T17:30:58.079319+00:00",
