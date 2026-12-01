@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T01:56:52.039207+00:00",
+  "generated_at": "2026-12-01T03:44:45.772056+00:00",
   "status": {
-    "status": "waiting: at least four hours between actual forecast issue times",
+    "status": "fresh validated market snapshot required",
     "decision": {
-      "status": "waiting: at least four hours between actual forecast issue times"
+      "status": "fresh validated market snapshot required"
     },
     "scoring": [
       {
