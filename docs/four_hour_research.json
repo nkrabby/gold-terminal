@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:06:45.122457+00:00",
+  "generated_at": "2026-12-01T20:45:58.118590+00:00",
   "status": {
-    "status": "waiting: at least four hours between actual forecast issue times",
+    "status": "fresh validated market snapshot required",
     "decision": {
-      "status": "waiting: at least four hours between actual forecast issue times"
+      "status": "fresh validated market snapshot required"
     },
     "scoring": [
       {
@@ -32,7 +32,7 @@
       }
     ],
     "quote_captured_at": "2026-12-01T19:05:55+00:00",
-    "snapshot_fresh": true,
+    "snapshot_fresh": false,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
