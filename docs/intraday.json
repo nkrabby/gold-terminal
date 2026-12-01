@@ -1,80 +1,50 @@
 {
-  "generated_at": "2026-11-30T23:45:59Z",
+  "generated_at": "2026-12-01T00:01:24Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-11-30T23:35:57+00:00",
+  "source_quote_time": "2026-11-30T23:51:04+00:00",
   "last_data_bar_utc": "2026-11-30T23:00:00+00:00",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "history_days": 596,
+      "history_days": 599,
       "validation": {
         "n": 120,
-        "accuracy": 0.4417,
+        "accuracy": 0.4583,
         "always_up": 0.4833,
         "always_down": 0.5167,
-        "brier": 0.2539,
-        "endpoint_mae_usd": 34.95,
-        "unchanged_price_mae_usd": 33.4,
-        "historical_range_coverage": 0.7083,
-        "holdout_start": "2026-06-05",
+        "brier": 0.2519,
+        "endpoint_mae_usd": 34.14,
+        "unchanged_price_mae_usd": 32.71,
+        "historical_range_coverage": 0.7167,
+        "holdout_start": "2026-06-10",
         "holdout_end": "2026-11-30"
       },
       "extremes_validation": {
         "n": 118,
-        "first_date": "2026-06-05",
+        "first_date": "2026-06-10",
         "last_date": "2026-11-30",
-        "high_mae": 21.24,
-        "high_baseline_mae": 20.24,
-        "low_mae": 24.81,
-        "low_baseline_mae": 23.52
+        "high_mae": 21.8,
+        "high_baseline_mae": 20.64,
+        "low_mae": 23.98,
+        "low_baseline_mae": 22.72
       },
       "validation_predictions": [
         {
-          "date": "2026-06-05",
-          "p_up": 0.4987,
-          "actual": 0,
-          "estimated_end": 4496.57,
-          "actual_end": 4366.5,
-          "start_price": 4488.0,
-          "range_low": 4443.7,
-          "range_high": 4538.77
-        },
-        {
-          "date": "2026-06-08",
-          "p_up": 0.5003,
-          "actual": 1,
-          "estimated_end": 4313.17,
-          "actual_end": 4363.3,
-          "start_price": 4319.8,
-          "range_low": 4275.85,
-          "range_high": 4368.61
-        },
-        {
-          "date": "2026-06-09",
-          "p_up": 0.5191,
-          "actual": 0,
-          "estimated_end": 4348.32,
-          "actual_end": 4287.5,
-          "start_price": 4350.1,
-          "range_low": 4306.09,
-          "range_high": 4399.2
-        },
-        {
           "date": "2026-06-10",
-          "p_up": 0.5307,
+          "p_up": 0.5311,
           "actual": 0,
-          "estimated_end": 4225.38,
-          "actual_end": 4135.9,
+          "estimated_end": 4225.41,
+          "actual_end": 4135.3,
           "start_price": 4209.7,
           "range_low": 4165.38,
           "range_high": 4257.17
         },
         {
           "date": "2026-06-11",
-          "p_up": 0.4751,
+          "p_up": 0.4784,
           "actual": 1,
-          "estimated_end": 4127.85,
+          "estimated_end": 4128.05,
           "actual_end": 4173.2,
           "start_price": 4125.8,
           "range_low": 4082.04,
@@ -82,29 +52,29 @@
         },
         {
           "date": "2026-06-12",
-          "p_up": 0.3777,
+          "p_up": 0.3775,
           "actual": 1,
-          "estimated_end": 4192.09,
-          "actual_end": 4241.9,
+          "estimated_end": 4192.07,
+          "actual_end": 4242.2,
           "start_price": 4215.2,
           "range_low": 4170.54,
           "range_high": 4263.13
         },
         {
           "date": "2026-06-15",
-          "p_up": 0.5641,
+          "p_up": 0.5651,
           "actual": 1,
-          "estimated_end": 4328.6,
-          "actual_end": 4346.0,
+          "estimated_end": 4328.63,
+          "actual_end": 4346.2,
           "start_price": 4344.3,
           "range_low": 4298.3,
           "range_high": 4393.65
         },
         {
           "date": "2026-06-16",
-          "p_up": 0.5092,
+          "p_up": 0.5091,
           "actual": 1,
-          "estimated_end": 4356.36,
+          "estimated_end": 4356.34,
           "actual_end": 4361.8,
           "start_price": 4356.6,
           "range_low": 4310.51,
@@ -112,19 +82,19 @@
         },
         {
           "date": "2026-06-17",
-          "p_up": 0.5468,
+          "p_up": 0.5467,
           "actual": 1,
-          "estimated_end": 4347.3,
-          "actual_end": 4398.9,
+          "estimated_end": 4347.29,
+          "actual_end": 4399.6,
           "start_price": 4344.7,
           "range_low": 4298.77,
           "range_high": 4393.95
         },
         {
           "date": "2026-06-18",
-          "p_up": 0.5249,
+          "p_up": 0.5229,
           "actual": 0,
-          "estimated_end": 4291.31,
+          "estimated_end": 4291.24,
           "actual_end": 4249.2,
           "start_price": 4308.4,
           "range_low": 4262.89,
@@ -132,39 +102,39 @@
         },
         {
           "date": "2026-06-22",
-          "p_up": 0.5694,
+          "p_up": 0.5696,
           "actual": 0,
-          "estimated_end": 4212.6,
-          "actual_end": 4201.7,
+          "estimated_end": 4212.59,
+          "actual_end": 4201.6,
           "start_price": 4208.5,
           "range_low": 4163.67,
           "range_high": 4256.36
         },
         {
           "date": "2026-06-23",
-          "p_up": 0.3938,
+          "p_up": 0.3931,
           "actual": 1,
-          "estimated_end": 4108.73,
-          "actual_end": 4146.4,
-          "start_price": 4115.7,
-          "range_low": 4071.91,
-          "range_high": 4162.5
+          "estimated_end": 4108.99,
+          "actual_end": 4146.0,
+          "start_price": 4116.0,
+          "range_low": 4072.2,
+          "range_high": 4162.81
         },
         {
           "date": "2026-06-24",
-          "p_up": 0.5431,
+          "p_up": 0.5437,
           "actual": 0,
-          "estimated_end": 4104.32,
-          "actual_end": 3990.3,
+          "estimated_end": 4104.37,
+          "actual_end": 3989.9,
           "start_price": 4091.5,
           "range_low": 4048.01,
           "range_high": 4138.03
         },
         {
           "date": "2026-06-25",
-          "p_up": 0.4333,
+          "p_up": 0.4362,
           "actual": 1,
-          "estimated_end": 3988.73,
+          "estimated_end": 3989.0,
           "actual_end": 4050.5,
           "start_price": 4003.5,
           "range_low": 3960.62,
@@ -172,19 +142,19 @@
         },
         {
           "date": "2026-06-26",
-          "p_up": 0.4993,
+          "p_up": 0.5003,
           "actual": 1,
-          "estimated_end": 4050.88,
-          "actual_end": 4090.0,
+          "estimated_end": 4051.0,
+          "actual_end": 4089.9,
           "start_price": 4046.4,
           "range_low": 4003.07,
           "range_high": 4092.43
         },
         {
           "date": "2026-06-29",
-          "p_up": 0.5159,
+          "p_up": 0.5161,
           "actual": 0,
-          "estimated_end": 4074.75,
+          "estimated_end": 4074.77,
           "actual_end": 4035.7,
           "start_price": 4076.3,
           "range_low": 4032.65,
@@ -192,9 +162,9 @@
         },
         {
           "date": "2026-06-30",
-          "p_up": 0.5924,
+          "p_up": 0.5929,
           "actual": 0,
-          "estimated_end": 4064.7,
+          "estimated_end": 4064.69,
           "actual_end": 4045.9,
           "start_price": 4046.3,
           "range_low": 4003.02,
@@ -202,9 +172,9 @@
         },
         {
           "date": "2026-07-01",
-          "p_up": 0.4248,
+          "p_up": 0.4247,
           "actual": 1,
-          "estimated_end": 3992.26,
+          "estimated_end": 3992.24,
           "actual_end": 4082.3,
           "start_price": 3988.7,
           "range_low": 3946.08,
@@ -212,27 +182,27 @@
         },
         {
           "date": "2026-07-02",
-          "p_up": 0.4786,
+          "p_up": 0.4782,
           "actual": 1,
-          "estimated_end": 4064.25,
-          "actual_end": 4119.3,
+          "estimated_end": 4064.2,
+          "actual_end": 4119.7,
           "start_price": 4076.6,
           "range_low": 4033.08,
           "range_high": 4122.99
         },
         {
           "date": "2026-07-06",
-          "p_up": 0.3933,
+          "p_up": 0.3935,
           "actual": 0,
-          "estimated_end": 4168.83,
-          "actual_end": 4173.5,
+          "estimated_end": 4168.85,
+          "actual_end": 4173.3,
           "start_price": 4175.7,
           "range_low": 4131.17,
           "range_high": 4223.21
         },
         {
           "date": "2026-07-07",
-          "p_up": 0.4959,
+          "p_up": 0.4961,
           "actual": 1,
           "estimated_end": 4140.82,
           "actual_end": 4156.0,
@@ -242,9 +212,9 @@
         },
         {
           "date": "2026-07-08",
-          "p_up": 0.5428,
+          "p_up": 0.5423,
           "actual": 0,
-          "estimated_end": 4133.88,
+          "estimated_end": 4133.89,
           "actual_end": 4075.8,
           "start_price": 4132.0,
           "range_low": 4088.03,
@@ -252,1049 +222,1049 @@
         },
         {
           "date": "2026-07-09",
-          "p_up": 0.5241,
+          "p_up": 0.5255,
           "actual": 1,
-          "estimated_end": 4121.67,
+          "estimated_end": 4121.87,
           "actual_end": 4145.9,
-          "start_price": 4117.8,
-          "range_low": 4073.69,
-          "range_high": 4164.64
+          "start_price": 4117.9,
+          "range_low": 4073.79,
+          "range_high": 4164.74
+        },
+        {
+          "date": "2026-07-10",
+          "p_up": 0.5436,
+          "actual": 0,
+          "estimated_end": 4120.82,
+          "actual_end": 4109.8,
+          "start_price": 4117.9,
+          "range_low": 4073.8,
+          "range_high": 4164.74
+        },
+        {
+          "date": "2026-07-13",
+          "p_up": 0.4417,
+          "actual": 0,
+          "estimated_end": 4078.5,
+          "actual_end": 4000.7,
+          "start_price": 4072.8,
+          "range_low": 4029.18,
+          "range_high": 4119.13
+        },
+        {
+          "date": "2026-07-14",
+          "p_up": 0.5967,
+          "actual": 1,
+          "estimated_end": 4029.9,
+          "actual_end": 4069.5,
+          "start_price": 4027.3,
+          "range_low": 3984.13,
+          "range_high": 4073.11
         },
         {
           "date": "2026-07-15",
-          "p_up": 0.5285,
-          "actual": 0,
-          "estimated_end": 4108.7,
+          "p_up": 0.4965,
+          "actual": 1,
+          "estimated_end": 4029.4,
           "actual_end": 4069.2,
-          "start_price": 4102.3,
-          "range_low": 4058.36,
-          "range_high": 4148.96
+          "start_price": 4030.7,
+          "range_low": 3987.5,
+          "range_high": 4076.54
         },
         {
           "date": "2026-07-16",
-          "p_up": 0.4456,
+          "p_up": 0.4729,
           "actual": 0,
-          "estimated_end": 4029.16,
+          "estimated_end": 4036.06,
           "actual_end": 3989.7,
-          "start_price": 4035.7,
-          "range_low": 3992.48,
-          "range_high": 4081.6
+          "start_price": 4036.1,
+          "range_low": 3992.84,
+          "range_high": 4082.0
         },
         {
           "date": "2026-07-17",
-          "p_up": 0.5917,
+          "p_up": 0.5326,
           "actual": 1,
-          "estimated_end": 3997.62,
-          "actual_end": 4015.0,
-          "start_price": 3997.0,
-          "range_low": 3954.15,
-          "range_high": 4042.46
+          "estimated_end": 3984.58,
+          "actual_end": 4014.9,
+          "start_price": 3983.7,
+          "range_low": 3940.99,
+          "range_high": 4029.01
         },
         {
           "date": "2026-07-20",
-          "p_up": 0.428,
+          "p_up": 0.4225,
           "actual": 0,
-          "estimated_end": 4011.83,
+          "estimated_end": 4010.6,
           "actual_end": 4009.3,
           "start_price": 4022.1,
-          "range_low": 3978.99,
-          "range_high": 4067.85
+          "range_low": 3978.98,
+          "range_high": 4067.84
         },
         {
           "date": "2026-07-21",
-          "p_up": 0.6879,
+          "p_up": 0.6872,
           "actual": 0,
-          "estimated_end": 4085.79,
-          "actual_end": 4072.9,
+          "estimated_end": 4085.73,
+          "actual_end": 4072.8,
           "start_price": 4075.7,
-          "range_low": 4032.02,
+          "range_low": 4032.01,
           "range_high": 4122.05
         },
         {
           "date": "2026-07-22",
-          "p_up": 0.5747,
+          "p_up": 0.5742,
           "actual": 1,
-          "estimated_end": 4108.86,
+          "estimated_end": 4109.11,
           "actual_end": 4147.7,
           "start_price": 4114.6,
-          "range_low": 4070.51,
-          "range_high": 4161.4
+          "range_low": 4070.49,
+          "range_high": 4161.39
         },
         {
           "date": "2026-07-23",
-          "p_up": 0.5356,
+          "p_up": 0.5401,
           "actual": 0,
-          "estimated_end": 4095.94,
-          "actual_end": 4044.3,
+          "estimated_end": 4096.61,
+          "actual_end": 4043.6,
           "start_price": 4098.3,
-          "range_low": 4054.39,
+          "range_low": 4054.37,
           "range_high": 4144.91
         },
         {
           "date": "2026-07-24",
-          "p_up": 0.5259,
+          "p_up": 0.5281,
           "actual": 1,
-          "estimated_end": 4056.85,
-          "actual_end": 4066.0,
+          "estimated_end": 4057.17,
+          "actual_end": 4066.1,
           "start_price": 4051.1,
-          "range_low": 4007.67,
+          "range_low": 4007.61,
           "range_high": 4097.17
         },
         {
           "date": "2026-07-27",
-          "p_up": 0.6151,
+          "p_up": 0.616,
           "actual": 0,
-          "estimated_end": 4092.14,
+          "estimated_end": 4092.06,
           "actual_end": 4078.2,
           "start_price": 4090.5,
-          "range_low": 4046.65,
-          "range_high": 4137.02
+          "range_low": 4046.62,
+          "range_high": 4137.01
         },
         {
           "date": "2026-07-28",
-          "p_up": 0.5084,
+          "p_up": 0.5094,
           "actual": 0,
-          "estimated_end": 4054.8,
-          "actual_end": 4028.3,
+          "estimated_end": 4054.57,
+          "actual_end": 4028.2,
           "start_price": 4047.3,
           "range_low": 4003.91,
-          "range_high": 4093.33
+          "range_high": 4093.32
         },
         {
           "date": "2026-07-29",
-          "p_up": 0.429,
+          "p_up": 0.4193,
           "actual": 0,
-          "estimated_end": 4110.74,
-          "actual_end": 4102.3,
+          "estimated_end": 4109.34,
+          "actual_end": 4102.5,
           "start_price": 4102.6,
           "range_low": 4058.62,
-          "range_high": 4149.25
+          "range_high": 4149.2
         },
         {
           "date": "2026-07-30",
-          "p_up": 0.2668,
+          "p_up": 0.2672,
           "actual": 1,
-          "estimated_end": 4074.57,
+          "estimated_end": 4074.56,
           "actual_end": 4161.5,
           "start_price": 4096.1,
           "range_low": 4052.19,
-          "range_high": 4142.68
+          "range_high": 4142.58
         },
         {
           "date": "2026-07-31",
-          "p_up": 0.5212,
+          "p_up": 0.522,
           "actual": 0,
-          "estimated_end": 4125.97,
+          "estimated_end": 4126.26,
           "actual_end": 4110.0,
           "start_price": 4125.1,
           "range_low": 4080.88,
-          "range_high": 4172.02
+          "range_high": 4172.01
         },
         {
           "date": "2026-08-03",
-          "p_up": 0.5455,
+          "p_up": 0.5494,
           "actual": 0,
-          "estimated_end": 4115.52,
+          "estimated_end": 4115.69,
           "actual_end": 4086.4,
           "start_price": 4117.1,
-          "range_low": 4072.97,
-          "range_high": 4163.93
+          "range_low": 4072.96,
+          "range_high": 4163.92
         },
         {
           "date": "2026-08-04",
-          "p_up": 0.5707,
+          "p_up": 0.5735,
           "actual": 1,
-          "estimated_end": 4125.9,
+          "estimated_end": 4125.99,
           "actual_end": 4142.8,
           "start_price": 4121.8,
-          "range_low": 4077.62,
-          "range_high": 4168.68
+          "range_low": 4077.61,
+          "range_high": 4168.67
         },
         {
           "date": "2026-08-05",
-          "p_up": 0.6941,
+          "p_up": 0.6915,
           "actual": 1,
-          "estimated_end": 4241.84,
+          "estimated_end": 4241.73,
           "actual_end": 4310.7,
           "start_price": 4229.9,
-          "range_low": 4184.57,
-          "range_high": 4278.01
+          "range_low": 4184.55,
+          "range_high": 4278.0
         },
         {
           "date": "2026-08-06",
-          "p_up": 0.4609,
+          "p_up": 0.4577,
           "actual": 0,
-          "estimated_end": 4314.6,
-          "actual_end": 4306.0,
+          "estimated_end": 4314.59,
+          "actual_end": 4305.9,
           "start_price": 4321.7,
-          "range_low": 4275.39,
-          "range_high": 4370.87
+          "range_low": 4275.37,
+          "range_high": 4370.86
         },
         {
           "date": "2026-08-07",
-          "p_up": 0.6495,
+          "p_up": 0.651,
           "actual": 1,
-          "estimated_end": 4356.23,
-          "actual_end": 4400.2,
+          "estimated_end": 4356.77,
+          "actual_end": 4399.8,
           "start_price": 4348.9,
-          "range_low": 4302.31,
-          "range_high": 4398.38
+          "range_low": 4302.28,
+          "range_high": 4398.37
         },
         {
           "date": "2026-08-10",
-          "p_up": 0.5582,
+          "p_up": 0.5617,
           "actual": 1,
-          "estimated_end": 4421.09,
+          "estimated_end": 4421.06,
           "actual_end": 4419.4,
           "start_price": 4414.7,
-          "range_low": 4367.41,
-          "range_high": 4465.02
+          "range_low": 4367.38,
+          "range_high": 4464.96
         },
         {
           "date": "2026-08-11",
-          "p_up": 0.4502,
+          "p_up": 0.4506,
           "actual": 1,
-          "estimated_end": 4397.68,
-          "actual_end": 4428.5,
+          "estimated_end": 4397.82,
+          "actual_end": 4428.7,
           "start_price": 4416.9,
-          "range_low": 4369.59,
-          "range_high": 4467.23
+          "range_low": 4369.55,
+          "range_high": 4467.17
         },
         {
           "date": "2026-08-12",
-          "p_up": 0.5897,
+          "p_up": 0.5885,
           "actual": 0,
-          "estimated_end": 4469.18,
-          "actual_end": 4459.3,
+          "estimated_end": 4469.16,
+          "actual_end": 4459.5,
           "start_price": 4465.9,
-          "range_low": 4418.07,
-          "range_high": 4516.77
+          "range_low": 4418.03,
+          "range_high": 4516.72
         },
         {
           "date": "2026-08-13",
-          "p_up": 0.498,
+          "p_up": 0.4981,
           "actual": 0,
-          "estimated_end": 4425.38,
-          "actual_end": 4412.4,
+          "estimated_end": 4425.54,
+          "actual_end": 4412.7,
           "start_price": 4426.4,
-          "range_low": 4379.0,
-          "range_high": 4476.8
+          "range_low": 4378.96,
+          "range_high": 4476.77
         },
         {
           "date": "2026-08-14",
-          "p_up": 0.5132,
+          "p_up": 0.513,
           "actual": 1,
-          "estimated_end": 4408.65,
-          "actual_end": 4436.0,
-          "start_price": 4399.8,
-          "range_low": 4352.69,
-          "range_high": 4449.87
+          "estimated_end": 4409.37,
+          "actual_end": 4435.9,
+          "start_price": 4400.3,
+          "range_low": 4353.15,
+          "range_high": 4450.37
         },
         {
           "date": "2026-08-17",
-          "p_up": 0.5502,
+          "p_up": 0.5513,
           "actual": 1,
-          "estimated_end": 4461.8,
+          "estimated_end": 4461.68,
           "actual_end": 4471.3,
           "start_price": 4461.5,
-          "range_low": 4413.78,
-          "range_high": 4512.27
+          "range_low": 4413.69,
+          "range_high": 4512.26
         },
         {
           "date": "2026-08-18",
-          "p_up": 0.527,
+          "p_up": 0.5295,
           "actual": 0,
           "estimated_end": 4454.72,
           "actual_end": 4413.6,
           "start_price": 4451.2,
-          "range_low": 4403.64,
-          "range_high": 4501.85
+          "range_low": 4403.51,
+          "range_high": 4501.84
         },
         {
           "date": "2026-08-19",
-          "p_up": 0.5303,
+          "p_up": 0.5327,
           "actual": 1,
-          "estimated_end": 4410.16,
-          "actual_end": 4544.9,
+          "estimated_end": 4410.3,
+          "actual_end": 4545.2,
           "start_price": 4408.3,
-          "range_low": 4361.24,
-          "range_high": 4458.46
+          "range_low": 4361.07,
+          "range_high": 4458.45
         },
         {
           "date": "2026-08-20",
-          "p_up": 0.4614,
+          "p_up": 0.4609,
           "actual": 1,
-          "estimated_end": 4535.21,
+          "estimated_end": 4535.49,
           "actual_end": 4576.0,
           "start_price": 4547.6,
-          "range_low": 4499.11,
-          "range_high": 4599.48
+          "range_low": 4498.89,
+          "range_high": 4599.42
         },
         {
           "date": "2026-08-21",
-          "p_up": 0.6051,
+          "p_up": 0.6031,
           "actual": 1,
-          "estimated_end": 4629.77,
+          "estimated_end": 4630.09,
           "actual_end": 4679.0,
-          "start_price": 4621.0,
-          "range_low": 4571.78,
-          "range_high": 4673.7
+          "start_price": 4621.1,
+          "range_low": 4571.61,
+          "range_high": 4673.73
         },
         {
           "date": "2026-08-24",
-          "p_up": 0.5556,
+          "p_up": 0.5565,
           "actual": 0,
-          "estimated_end": 4697.07,
+          "estimated_end": 4696.93,
           "actual_end": 4693.0,
           "start_price": 4697.4,
-          "range_low": 4647.42,
-          "range_high": 4751.19
+          "range_low": 4647.09,
+          "range_high": 4751.11
         },
         {
           "date": "2026-08-25",
-          "p_up": 0.5447,
+          "p_up": 0.5473,
           "actual": 1,
-          "estimated_end": 4690.15,
-          "actual_end": 4705.8,
+          "estimated_end": 4690.22,
+          "actual_end": 4705.7,
           "start_price": 4686.1,
-          "range_low": 4636.29,
-          "range_high": 4739.73
+          "range_low": 4635.92,
+          "range_high": 4739.65
         },
         {
           "date": "2026-08-26",
-          "p_up": 0.5025,
+          "p_up": 0.5052,
           "actual": 0,
-          "estimated_end": 4682.8,
+          "estimated_end": 4683.24,
           "actual_end": 4653.1,
-          "start_price": 4685.1,
-          "range_low": 4635.35,
-          "range_high": 4738.69
+          "start_price": 4685.2,
+          "range_low": 4635.08,
+          "range_high": 4738.72
         },
         {
           "date": "2026-08-27",
-          "p_up": 0.5425,
+          "p_up": 0.5446,
           "actual": 1,
-          "estimated_end": 4647.08,
+          "estimated_end": 4647.63,
           "actual_end": 4660.6,
           "start_price": 4653.4,
-          "range_low": 4604.04,
-          "range_high": 4706.6
+          "range_low": 4603.67,
+          "range_high": 4706.53
         },
         {
           "date": "2026-08-28",
-          "p_up": 0.566,
+          "p_up": 0.5683,
           "actual": 0,
-          "estimated_end": 4676.33,
-          "actual_end": 4519.9,
+          "estimated_end": 4676.75,
+          "actual_end": 4519.7,
           "start_price": 4665.0,
-          "range_low": 4615.57,
-          "range_high": 4718.31
+          "range_low": 4615.2,
+          "range_high": 4718.24
         },
         {
           "date": "2026-08-31",
-          "p_up": 0.519,
+          "p_up": 0.5306,
           "actual": 0,
-          "estimated_end": 4500.29,
+          "estimated_end": 4501.51,
           "actual_end": 4486.0,
           "start_price": 4493.3,
-          "range_low": 4445.24,
-          "range_high": 4544.62
+          "range_low": 4445.15,
+          "range_high": 4544.56
         },
         {
           "date": "2026-09-01",
-          "p_up": 0.5405,
+          "p_up": 0.5438,
           "actual": 0,
-          "estimated_end": 4467.17,
-          "actual_end": 4391.4,
+          "estimated_end": 4467.36,
+          "actual_end": 4391.3,
           "start_price": 4468.7,
-          "range_low": 4420.95,
-          "range_high": 4519.72
+          "range_low": 4420.82,
+          "range_high": 4519.66
         },
         {
           "date": "2026-09-02",
-          "p_up": 0.5234,
+          "p_up": 0.5312,
           "actual": 1,
-          "estimated_end": 4375.49,
+          "estimated_end": 4375.84,
           "actual_end": 4423.5,
           "start_price": 4369.7,
-          "range_low": 4322.87,
-          "range_high": 4419.57
+          "range_low": 4322.86,
+          "range_high": 4419.51
         },
         {
           "date": "2026-09-03",
-          "p_up": 0.5614,
+          "p_up": 0.5715,
           "actual": 1,
-          "estimated_end": 4467.11,
+          "estimated_end": 4468.01,
           "actual_end": 4534.6,
           "start_price": 4474.7,
-          "range_low": 4426.75,
-          "range_high": 4526.0
+          "range_low": 4426.73,
+          "range_high": 4525.92
         },
         {
           "date": "2026-09-04",
-          "p_up": 0.4784,
+          "p_up": 0.4764,
           "actual": 0,
-          "estimated_end": 4529.0,
+          "estimated_end": 4528.82,
           "actual_end": 4464.7,
           "start_price": 4530.3,
-          "range_low": 4481.76,
-          "range_high": 4582.53
+          "range_low": 4481.74,
+          "range_high": 4582.42
         },
         {
           "date": "2026-09-08",
-          "p_up": 0.534,
+          "p_up": 0.5413,
           "actual": 0,
-          "estimated_end": 4424.36,
+          "estimated_end": 4425.01,
           "actual_end": 4434.5,
           "start_price": 4436.7,
-          "range_low": 4389.14,
-          "range_high": 4487.81
+          "range_low": 4389.1,
+          "range_high": 4487.71
         },
         {
           "date": "2026-09-09",
-          "p_up": 0.5799,
+          "p_up": 0.5785,
           "actual": 1,
-          "estimated_end": 4465.19,
+          "estimated_end": 4464.91,
           "actual_end": 4461.2,
           "start_price": 4452.9,
           "range_low": 4405.16,
-          "range_high": 4504.16
+          "range_high": 4504.06
         },
         {
           "date": "2026-09-10",
-          "p_up": 0.6128,
+          "p_up": 0.6141,
           "actual": 0,
-          "estimated_end": 4459.87,
+          "estimated_end": 4462.21,
           "actual_end": 4394.6,
-          "start_price": 4454.9,
-          "range_low": 4407.14,
-          "range_high": 4506.15
+          "start_price": 4456.4,
+          "range_low": 4408.62,
+          "range_high": 4507.57
         },
         {
           "date": "2026-09-11",
-          "p_up": 0.6324,
+          "p_up": 0.6391,
           "actual": 1,
-          "estimated_end": 4400.13,
-          "actual_end": 4400.7,
+          "estimated_end": 4400.85,
+          "actual_end": 4400.5,
           "start_price": 4386.1,
-          "range_low": 4339.05,
-          "range_high": 4436.53
+          "range_low": 4338.83,
+          "range_high": 4436.44
         },
         {
           "date": "2026-09-14",
-          "p_up": 0.4476,
+          "p_up": 0.4564,
           "actual": 1,
-          "estimated_end": 4341.5,
-          "actual_end": 4351.7,
+          "estimated_end": 4342.03,
+          "actual_end": 4351.8,
           "start_price": 4350.7,
-          "range_low": 4304.06,
-          "range_high": 4400.68
+          "range_low": 4303.85,
+          "range_high": 4400.6
         },
         {
           "date": "2026-09-15",
-          "p_up": 0.512,
+          "p_up": 0.5181,
           "actual": 1,
-          "estimated_end": 4313.88,
+          "estimated_end": 4314.41,
           "actual_end": 4335.5,
           "start_price": 4320.7,
-          "range_low": 4274.38,
-          "range_high": 4370.31
+          "range_low": 4274.2,
+          "range_high": 4370.23
         },
         {
           "date": "2026-09-16",
-          "p_up": 0.5716,
+          "p_up": 0.573,
           "actual": 1,
-          "estimated_end": 4368.01,
-          "actual_end": 4404.5,
+          "estimated_end": 4368.34,
+          "actual_end": 4404.2,
           "start_price": 4369.0,
-          "range_low": 4322.16,
-          "range_high": 4419.14
+          "range_low": 4322.01,
+          "range_high": 4419.06
         },
         {
           "date": "2026-09-17",
-          "p_up": 0.5507,
+          "p_up": 0.5528,
           "actual": 1,
-          "estimated_end": 4363.25,
+          "estimated_end": 4363.89,
           "actual_end": 4401.2,
           "start_price": 4366.1,
-          "range_low": 4319.29,
-          "range_high": 4416.18
+          "range_low": 4319.17,
+          "range_high": 4416.1
         },
         {
           "date": "2026-09-18",
-          "p_up": 0.6267,
+          "p_up": 0.6258,
           "actual": 0,
-          "estimated_end": 4444.25,
-          "actual_end": 4431.6,
+          "estimated_end": 4444.46,
+          "actual_end": 4431.5,
           "start_price": 4433.3,
-          "range_low": 4385.77,
-          "range_high": 4484.12
+          "range_low": 4385.68,
+          "range_high": 4484.04
         },
         {
           "date": "2026-09-21",
-          "p_up": 0.4898,
+          "p_up": 0.4943,
           "actual": 1,
-          "estimated_end": 4380.5,
+          "estimated_end": 4381.03,
           "actual_end": 4383.0,
-          "start_price": 4381.6,
-          "range_low": 4334.63,
-          "range_high": 4431.8
+          "start_price": 4382.0,
+          "range_low": 4334.96,
+          "range_high": 4432.13
         },
         {
           "date": "2026-09-22",
-          "p_up": 0.5012,
+          "p_up": 0.5022,
           "actual": 1,
-          "estimated_end": 4333.38,
+          "estimated_end": 4333.54,
           "actual_end": 4388.8,
           "start_price": 4337.5,
-          "range_low": 4291.0,
-          "range_high": 4387.17
+          "range_low": 4290.97,
+          "range_high": 4387.09
         },
         {
           "date": "2026-09-23",
-          "p_up": 0.5084,
+          "p_up": 0.5107,
           "actual": 0,
-          "estimated_end": 4353.25,
+          "estimated_end": 4353.56,
           "actual_end": 4329.8,
           "start_price": 4356.2,
           "range_low": 4309.5,
-          "range_high": 4406.35
+          "range_high": 4406.25
         },
         {
           "date": "2026-09-24",
-          "p_up": 0.5424,
+          "p_up": 0.5439,
           "actual": 0,
-          "estimated_end": 4314.74,
-          "actual_end": 4300.6,
-          "start_price": 4313.3,
-          "range_low": 4267.06,
-          "range_high": 4362.92
+          "estimated_end": 4315.25,
+          "actual_end": 4300.2,
+          "start_price": 4313.5,
+          "range_low": 4267.26,
+          "range_high": 4363.03
         },
         {
           "date": "2026-09-25",
-          "p_up": 0.5598,
+          "p_up": 0.5582,
           "actual": 1,
-          "estimated_end": 4318.95,
-          "actual_end": 4318.7,
+          "estimated_end": 4319.13,
+          "actual_end": 4318.5,
           "start_price": 4314.8,
-          "range_low": 4268.55,
-          "range_high": 4364.41
+          "range_low": 4268.54,
+          "range_high": 4364.32
         },
         {
           "date": "2026-09-28",
-          "p_up": 0.2912,
+          "p_up": 0.2892,
           "actual": 0,
-          "estimated_end": 4188.55,
+          "estimated_end": 4187.59,
           "actual_end": 4167.3,
           "start_price": 4187.5,
           "range_low": 4142.61,
-          "range_high": 4235.61
+          "range_high": 4235.53
         },
         {
           "date": "2026-09-29",
-          "p_up": 0.5371,
+          "p_up": 0.5418,
           "actual": 1,
-          "estimated_end": 4173.09,
-          "actual_end": 4176.9,
+          "estimated_end": 4173.28,
+          "actual_end": 4176.7,
           "start_price": 4172.4,
-          "range_low": 4127.68,
-          "range_high": 4220.31
+          "range_low": 4127.67,
+          "range_high": 4220.23
         },
         {
           "date": "2026-09-30",
-          "p_up": 0.5696,
+          "p_up": 0.57,
           "actual": 0,
-          "estimated_end": 4231.1,
+          "estimated_end": 4231.11,
           "actual_end": 4182.4,
           "start_price": 4225.5,
-          "range_low": 4180.21,
-          "range_high": 4273.99
+          "range_low": 4180.2,
+          "range_high": 4273.92
         },
         {
           "date": "2026-10-01",
-          "p_up": 0.6416,
+          "p_up": 0.6453,
           "actual": 1,
-          "estimated_end": 4195.31,
+          "estimated_end": 4196.12,
           "actual_end": 4200.9,
-          "start_price": 4193.5,
-          "range_low": 4148.56,
-          "range_high": 4241.6
+          "start_price": 4193.7,
+          "range_low": 4148.74,
+          "range_high": 4241.72
         },
         {
           "date": "2026-10-02",
-          "p_up": 0.5479,
+          "p_up": 0.5463,
           "actual": 0,
-          "estimated_end": 4221.66,
-          "actual_end": 4166.4,
+          "estimated_end": 4221.7,
+          "actual_end": 4166.7,
           "start_price": 4217.3,
-          "range_low": 4172.11,
-          "range_high": 4265.65
+          "range_low": 4172.09,
+          "range_high": 4265.57
         },
         {
           "date": "2026-10-05",
-          "p_up": 0.5176,
+          "p_up": 0.525,
           "actual": 0,
-          "estimated_end": 4185.62,
+          "estimated_end": 4185.83,
           "actual_end": 4164.4,
           "start_price": 4188.7,
-          "range_low": 4143.8,
-          "range_high": 4236.69
+          "range_low": 4143.74,
+          "range_high": 4236.62
         },
         {
           "date": "2026-10-06",
-          "p_up": 0.5014,
+          "p_up": 0.5023,
           "actual": 1,
-          "estimated_end": 4171.44,
+          "estimated_end": 4171.2,
           "actual_end": 4192.2,
           "start_price": 4167.5,
-          "range_low": 4122.82,
-          "range_high": 4215.22
+          "range_low": 4122.79,
+          "range_high": 4215.15
         },
         {
           "date": "2026-10-07",
-          "p_up": 0.4307,
+          "p_up": 0.4284,
           "actual": 0,
-          "estimated_end": 4160.02,
-          "actual_end": 4136.3,
+          "estimated_end": 4159.7,
+          "actual_end": 4136.4,
           "start_price": 4159.0,
-          "range_low": 4114.42,
-          "range_high": 4206.6
+          "range_low": 4114.41,
+          "range_high": 4206.52
         },
         {
           "date": "2026-10-08",
-          "p_up": 0.5682,
+          "p_up": 0.5703,
           "actual": 1,
-          "estimated_end": 4140.34,
+          "estimated_end": 4140.75,
           "actual_end": 4157.5,
           "start_price": 4144.1,
-          "range_low": 4099.68,
-          "range_high": 4191.51
+          "range_low": 4099.67,
+          "range_high": 4191.44
         },
         {
           "date": "2026-10-09",
-          "p_up": 0.6753,
+          "p_up": 0.6716,
           "actual": 1,
-          "estimated_end": 4227.49,
+          "estimated_end": 4227.63,
           "actual_end": 4220.8,
           "start_price": 4219.2,
           "range_low": 4173.97,
-          "range_high": 4267.44
+          "range_high": 4267.37
         },
         {
           "date": "2026-10-12",
-          "p_up": 0.5113,
+          "p_up": 0.5125,
           "actual": 0,
-          "estimated_end": 4202.45,
-          "actual_end": 4194.7,
+          "estimated_end": 4202.38,
+          "actual_end": 4194.4,
           "start_price": 4204.9,
           "range_low": 4159.82,
-          "range_high": 4252.95
+          "range_high": 4252.89
         },
         {
           "date": "2026-10-13",
-          "p_up": 0.6031,
+          "p_up": 0.604,
           "actual": 0,
-          "estimated_end": 4216.54,
+          "estimated_end": 4216.56,
           "actual_end": 4171.6,
           "start_price": 4211.5,
-          "range_low": 4166.36,
-          "range_high": 4259.6
+          "range_low": 4166.35,
+          "range_high": 4259.55
         },
         {
           "date": "2026-10-14",
-          "p_up": 0.5254,
+          "p_up": 0.5263,
           "actual": 0,
-          "estimated_end": 4172.48,
+          "estimated_end": 4172.59,
           "actual_end": 4105.7,
           "start_price": 4172.2,
-          "range_low": 4127.49,
-          "range_high": 4219.84
+          "range_low": 4127.47,
+          "range_high": 4219.78
         },
         {
           "date": "2026-10-15",
-          "p_up": 0.5869,
+          "p_up": 0.5873,
           "actual": 1,
-          "estimated_end": 4163.94,
+          "estimated_end": 4164.39,
           "actual_end": 4174.3,
           "start_price": 4167.3,
-          "range_low": 4122.62,
-          "range_high": 4214.86
+          "range_low": 4122.51,
+          "range_high": 4214.8
         },
         {
           "date": "2026-10-16",
-          "p_up": 0.5644,
+          "p_up": 0.5616,
           "actual": 0,
-          "estimated_end": 4209.84,
-          "actual_end": 4183.8,
-          "start_price": 4208.6,
-          "range_low": 4163.48,
-          "range_high": 4256.61
+          "estimated_end": 4209.57,
+          "actual_end": 4183.9,
+          "start_price": 4208.3,
+          "range_low": 4163.1,
+          "range_high": 4256.25
         },
         {
           "date": "2026-10-19",
-          "p_up": 0.5924,
+          "p_up": 0.5962,
           "actual": 0,
-          "estimated_end": 4193.41,
+          "estimated_end": 4192.99,
           "actual_end": 4164.9,
-          "start_price": 4193.2,
-          "range_low": 4148.25,
-          "range_high": 4241.02
+          "start_price": 4193.1,
+          "range_low": 4148.09,
+          "range_high": 4240.86
         },
         {
           "date": "2026-10-20",
-          "p_up": 0.5466,
+          "p_up": 0.5512,
           "actual": 0,
-          "estimated_end": 4141.59,
-          "actual_end": 4142.8,
+          "estimated_end": 4141.91,
+          "actual_end": 4143.0,
           "start_price": 4143.2,
-          "range_low": 4098.78,
-          "range_high": 4190.43
+          "range_low": 4098.75,
+          "range_high": 4190.37
         },
         {
           "date": "2026-10-21",
-          "p_up": 0.4972,
+          "p_up": 0.4967,
           "actual": 1,
-          "estimated_end": 4144.25,
-          "actual_end": 4155.0,
+          "estimated_end": 4143.98,
+          "actual_end": 4154.9,
           "start_price": 4142.3,
           "range_low": 4097.89,
-          "range_high": 4189.5
+          "range_high": 4189.44
         },
         {
           "date": "2026-10-22",
-          "p_up": 0.5014,
+          "p_up": 0.5025,
           "actual": 0,
-          "estimated_end": 4109.29,
+          "estimated_end": 4109.35,
           "actual_end": 4061.8,
           "start_price": 4103.8,
-          "range_low": 4059.81,
-          "range_high": 4150.54
+          "range_low": 4059.8,
+          "range_high": 4150.5
         },
         {
           "date": "2026-10-23",
-          "p_up": 0.5177,
+          "p_up": 0.5235,
           "actual": 0,
-          "estimated_end": 4022.4,
+          "estimated_end": 4023.02,
           "actual_end": 4013.9,
           "start_price": 4025.7,
-          "range_low": 3982.55,
-          "range_high": 4071.53
+          "range_low": 3982.54,
+          "range_high": 4071.51
         },
         {
           "date": "2026-10-26",
-          "p_up": 0.5264,
+          "p_up": 0.5277,
           "actual": 1,
-          "estimated_end": 4024.3,
+          "estimated_end": 4024.13,
           "actual_end": 4034.4,
           "start_price": 4022.8,
-          "range_low": 3979.68,
-          "range_high": 4068.58
+          "range_low": 3979.67,
+          "range_high": 4068.57
         },
         {
           "date": "2026-10-27",
-          "p_up": 0.4902,
+          "p_up": 0.4928,
           "actual": 1,
-          "estimated_end": 4005.09,
+          "estimated_end": 4005.65,
           "actual_end": 4070.2,
-          "start_price": 4010.5,
-          "range_low": 3967.51,
-          "range_high": 4056.14
+          "start_price": 4010.8,
+          "range_low": 3967.8,
+          "range_high": 4056.43
         },
         {
           "date": "2026-10-28",
-          "p_up": 0.4326,
-          "actual": 1,
-          "estimated_end": 4057.9,
-          "actual_end": 4059.7,
+          "p_up": 0.429,
+          "actual": 0,
+          "estimated_end": 4057.49,
+          "actual_end": 4055.5,
           "start_price": 4058.0,
-          "range_low": 4014.51,
-          "range_high": 4104.33
+          "range_low": 4014.5,
+          "range_high": 4104.28
         },
         {
           "date": "2026-10-29",
-          "p_up": 0.5314,
+          "p_up": 0.535,
           "actual": 0,
-          "estimated_end": 4030.79,
+          "estimated_end": 4031.3,
           "actual_end": 4018.2,
           "start_price": 4034.5,
-          "range_low": 3991.27,
-          "range_high": 4080.55
+          "range_low": 3991.25,
+          "range_high": 4080.49
         },
         {
           "date": "2026-10-30",
-          "p_up": 0.515,
+          "p_up": 0.5126,
           "actual": 0,
-          "estimated_end": 3989.87,
-          "actual_end": 3893.0,
+          "estimated_end": 3989.86,
+          "actual_end": 3893.1,
           "start_price": 3984.6,
-          "range_low": 3941.9,
-          "range_high": 4030.06
+          "range_low": 3941.88,
+          "range_high": 4030.0
         },
         {
           "date": "2026-11-02",
-          "p_up": 0.5849,
+          "p_up": 0.5966,
           "actual": 1,
-          "estimated_end": 3913.49,
-          "actual_end": 3968.2,
+          "estimated_end": 3913.8,
+          "actual_end": 3968.3,
           "start_price": 3912.8,
-          "range_low": 3870.85,
-          "range_high": 3957.42
+          "range_low": 3870.8,
+          "range_high": 3957.37
         },
         {
           "date": "2026-11-03",
-          "p_up": 0.4117,
+          "p_up": 0.4067,
           "actual": 1,
-          "estimated_end": 3910.92,
+          "estimated_end": 3910.94,
           "actual_end": 3942.8,
-          "start_price": 3916.3,
-          "range_low": 3874.32,
-          "range_high": 3961.15
+          "start_price": 3916.4,
+          "range_low": 3874.38,
+          "range_high": 3961.18
         },
         {
           "date": "2026-11-04",
-          "p_up": 0.7117,
+          "p_up": 0.7174,
           "actual": 1,
-          "estimated_end": 4053.2,
+          "estimated_end": 4053.21,
           "actual_end": 4076.6,
           "start_price": 4032.3,
           "range_low": 3989.07,
-          "range_high": 4078.45
+          "range_high": 4078.38
         },
         {
           "date": "2026-11-05",
-          "p_up": 0.6229,
+          "p_up": 0.6185,
           "actual": 0,
-          "estimated_end": 4127.42,
-          "actual_end": 4113.9,
-          "start_price": 4133.8,
-          "range_low": 4089.49,
-          "range_high": 4181.09
+          "estimated_end": 4127.15,
+          "actual_end": 4114.4,
+          "start_price": 4133.5,
+          "range_low": 4089.19,
+          "range_high": 4180.71
         },
         {
           "date": "2026-11-06",
-          "p_up": 0.4119,
+          "p_up": 0.4088,
           "actual": 1,
-          "estimated_end": 4067.19,
-          "actual_end": 4069.1,
+          "estimated_end": 4067.29,
+          "actual_end": 4069.3,
           "start_price": 4065.0,
           "range_low": 4021.42,
-          "range_high": 4111.48
+          "range_high": 4111.41
         },
         {
           "date": "2026-11-09",
-          "p_up": 0.5513,
+          "p_up": 0.559,
           "actual": 1,
-          "estimated_end": 4084.99,
+          "estimated_end": 4085.3,
           "actual_end": 4110.7,
-          "start_price": 4094.9,
-          "range_low": 4051.0,
-          "range_high": 4141.69
+          "start_price": 4094.8,
+          "range_low": 4050.9,
+          "range_high": 4141.53
         },
         {
           "date": "2026-11-10",
-          "p_up": 0.5066,
+          "p_up": 0.5071,
           "actual": 0,
-          "estimated_end": 4122.74,
-          "actual_end": 4026.4,
+          "estimated_end": 4122.84,
+          "actual_end": 4026.3,
           "start_price": 4121.0,
-          "range_low": 4076.83,
-          "range_high": 4168.07
+          "range_low": 4076.82,
+          "range_high": 4168.01
         },
         {
           "date": "2026-11-11",
-          "p_up": 0.6337,
+          "p_up": 0.6438,
           "actual": 0,
-          "estimated_end": 4071.39,
+          "estimated_end": 4071.67,
           "actual_end": 4000.0,
-          "start_price": 4066.8,
-          "range_low": 4023.2,
-          "range_high": 4113.23
+          "start_price": 4066.6,
+          "range_low": 4022.86,
+          "range_high": 4112.97
         },
         {
           "date": "2026-11-12",
-          "p_up": 0.5142,
+          "p_up": 0.5164,
           "actual": 0,
-          "estimated_end": 3971.24,
+          "estimated_end": 3971.64,
           "actual_end": 3878.6,
           "start_price": 3970.5,
-          "range_low": 3927.74,
-          "range_high": 4015.82
+          "range_low": 3927.46,
+          "range_high": 4015.76
         },
         {
           "date": "2026-11-13",
-          "p_up": 0.5663,
+          "p_up": 0.577,
           "actual": 0,
-          "estimated_end": 3891.1,
+          "estimated_end": 3891.91,
           "actual_end": 3888.8,
           "start_price": 3902.0,
-          "range_low": 3859.6,
-          "range_high": 3946.52
+          "range_low": 3859.13,
+          "range_high": 3946.46
         },
         {
           "date": "2026-11-16",
-          "p_up": 0.4292,
+          "p_up": 0.4265,
           "actual": 0,
-          "estimated_end": 3854.54,
-          "actual_end": 3858.5,
+          "estimated_end": 3854.26,
+          "actual_end": 3858.2,
           "start_price": 3859.7,
-          "range_low": 3817.81,
-          "range_high": 3903.71
+          "range_low": 3817.38,
+          "range_high": 3903.66
         },
         {
           "date": "2026-11-17",
-          "p_up": 0.5483,
+          "p_up": 0.5474,
           "actual": 0,
           "estimated_end": 3874.48,
-          "actual_end": 3866.2,
+          "actual_end": 3865.9,
           "start_price": 3873.8,
-          "range_low": 3831.8,
-          "range_high": 3917.96
+          "range_low": 3831.42,
+          "range_high": 3917.9
         },
         {
           "date": "2026-11-18",
-          "p_up": 0.3761,
+          "p_up": 0.3724,
           "actual": 0,
-          "estimated_end": 3778.84,
+          "estimated_end": 3778.58,
           "actual_end": 3738.4,
-          "start_price": 3776.0,
-          "range_low": 3735.11,
-          "range_high": 3819.03
+          "start_price": 3776.1,
+          "range_low": 3734.88,
+          "range_high": 3819.07
         },
         {
           "date": "2026-11-19",
-          "p_up": 0.5007,
+          "p_up": 0.5045,
           "actual": 0,
-          "estimated_end": 3738.2,
+          "estimated_end": 3738.21,
           "actual_end": 3681.5,
-          "start_price": 3738.6,
-          "range_low": 3698.17,
-          "range_high": 3781.18
+          "start_price": 3738.4,
+          "range_low": 3697.64,
+          "range_high": 3780.94
         },
         {
           "date": "2026-11-20",
-          "p_up": 0.2948,
+          "p_up": 0.2889,
           "actual": 0,
-          "estimated_end": 3578.9,
-          "actual_end": 3531.6,
+          "estimated_end": 3578.03,
+          "actual_end": 3530.6,
           "start_price": 3569.4,
-          "range_low": 3530.37,
-          "range_high": 3610.04
+          "range_low": 3529.77,
+          "range_high": 3610.02
         },
         {
           "date": "2026-11-23",
-          "p_up": 0.6333,
+          "p_up": 0.6387,
           "actual": 1,
-          "estimated_end": 3613.62,
-          "actual_end": 3653.2,
+          "estimated_end": 3613.7,
+          "actual_end": 3653.0,
           "start_price": 3617.3,
-          "range_low": 3577.81,
-          "range_high": 3658.47
+          "range_low": 3577.22,
+          "range_high": 3658.46
         },
         {
           "date": "2026-11-24",
-          "p_up": 0.429,
+          "p_up": 0.4272,
           "actual": 0,
-          "estimated_end": 3614.51,
-          "actual_end": 3565.4,
-          "start_price": 3620.4,
-          "range_low": 3580.92,
-          "range_high": 3661.6
+          "estimated_end": 3614.12,
+          "actual_end": 3566.0,
+          "start_price": 3620.1,
+          "range_low": 3580.07,
+          "range_high": 3661.29
         },
         {
           "date": "2026-11-25",
-          "p_up": 0.3791,
+          "p_up": 0.3776,
           "actual": 1,
           "estimated_end": 3511.49,
-          "actual_end": 3542.4,
+          "actual_end": 3543.0,
           "start_price": 3522.1,
-          "range_low": 3483.12,
-          "range_high": 3562.18
+          "range_low": 3482.62,
+          "range_high": 3562.17
         },
         {
           "date": "2026-11-27",
-          "p_up": 0.6915,
+          "p_up": 0.6891,
           "actual": 1,
-          "estimated_end": 3616.39,
-          "actual_end": 3674.2,
+          "estimated_end": 3616.48,
+          "actual_end": 3674.6,
           "start_price": 3620.4,
-          "range_low": 3580.4,
+          "range_low": 3579.86,
           "range_high": 3661.59
         },
         {
           "date": "2026-11-30",
-          "p_up": 0.5555,
+          "p_up": 0.5467,
           "actual": 0,
-          "estimated_end": 3669.14,
+          "estimated_end": 3669.01,
           "actual_end": 3669.1,
           "start_price": 3680.5,
-          "range_low": 3639.9,
-          "range_high": 3722.49
+          "range_low": 3639.33,
+          "range_high": 3722.44
         }
       ],
-      "status": "forecast already recorded"
+      "status": "outside forecast window"
     },
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "history_days": 596,
+      "history_days": 599,
       "validation": {
         "n": 120,
         "accuracy": 0.5583,
         "always_up": 0.4333,
         "always_down": 0.5667,
-        "brier": 0.2469,
-        "endpoint_mae_usd": 24.28,
-        "unchanged_price_mae_usd": 25.02,
-        "historical_range_coverage": 0.7667,
-        "holdout_start": "2026-06-05",
+        "brier": 0.2456,
+        "endpoint_mae_usd": 23.46,
+        "unchanged_price_mae_usd": 24.59,
+        "historical_range_coverage": 0.775,
+        "holdout_start": "2026-06-10",
         "holdout_end": "2026-11-30"
       },
       "extremes_validation": {
         "n": 119,
-        "first_date": "2026-06-05",
+        "first_date": "2026-06-10",
         "last_date": "2026-11-30",
-        "high_mae": 15.19,
-        "high_baseline_mae": 15.46,
-        "low_mae": 18.65,
-        "low_baseline_mae": 17.26
+        "high_mae": 15.03,
+        "high_baseline_mae": 15.6,
+        "low_mae": 18.05,
+        "low_baseline_mae": 16.63
       },
       "validation_predictions": [
         {
-          "date": "2026-06-05",
-          "p_up": 0.6092,
-          "actual": 0,
-          "estimated_end": 4437.23,
-          "actual_end": 4366.5,
-          "start_price": 4431.9,
-          "range_low": 4394.0,
-          "range_high": 4469.96
-        },
-        {
-          "date": "2026-06-08",
-          "p_up": 0.4807,
-          "actual": 1,
-          "estimated_end": 4349.95,
-          "actual_end": 4363.3,
-          "start_price": 4358.0,
-          "range_low": 4320.12,
-          "range_high": 4395.41
-        },
-        {
-          "date": "2026-06-09",
-          "p_up": 0.4841,
-          "actual": 0,
-          "estimated_end": 4370.28,
-          "actual_end": 4287.5,
-          "start_price": 4365.9,
-          "range_low": 4327.97,
-          "range_high": 4403.36
-        },
-        {
           "date": "2026-06-10",
-          "p_up": 0.4757,
+          "p_up": 0.4758,
           "actual": 0,
           "estimated_end": 4155.31,
-          "actual_end": 4135.9,
+          "actual_end": 4135.3,
           "start_price": 4169.6,
           "range_low": 4133.12,
           "range_high": 4205.36
@@ -1311,27 +1281,27 @@
         },
         {
           "date": "2026-06-12",
-          "p_up": 0.632,
+          "p_up": 0.63,
           "actual": 1,
-          "estimated_end": 4204.49,
-          "actual_end": 4241.9,
+          "estimated_end": 4204.39,
+          "actual_end": 4242.2,
           "start_price": 4212.3,
           "range_low": 4175.59,
           "range_high": 4248.55
         },
         {
           "date": "2026-06-15",
-          "p_up": 0.6179,
+          "p_up": 0.6169,
           "actual": 0,
-          "estimated_end": 4367.1,
-          "actual_end": 4346.0,
-          "start_price": 4370.3,
-          "range_low": 4332.23,
-          "range_high": 4407.89
+          "estimated_end": 4367.3,
+          "actual_end": 4346.2,
+          "start_price": 4370.5,
+          "range_low": 4332.42,
+          "range_high": 4408.09
         },
         {
           "date": "2026-06-16",
-          "p_up": 0.5228,
+          "p_up": 0.5234,
           "actual": 0,
           "estimated_end": 4375.68,
           "actual_end": 4361.8,
@@ -1341,19 +1311,19 @@
         },
         {
           "date": "2026-06-17",
-          "p_up": 0.4955,
+          "p_up": 0.4951,
           "actual": 1,
-          "estimated_end": 4352.88,
-          "actual_end": 4398.9,
+          "estimated_end": 4352.86,
+          "actual_end": 4399.6,
           "start_price": 4353.3,
           "range_low": 4315.41,
           "range_high": 4390.71
         },
         {
           "date": "2026-06-18",
-          "p_up": 0.4981,
+          "p_up": 0.4969,
           "actual": 0,
-          "estimated_end": 4244.27,
+          "estimated_end": 4244.17,
           "actual_end": 4249.2,
           "start_price": 4265.1,
           "range_low": 4227.99,
@@ -1361,69 +1331,69 @@
         },
         {
           "date": "2026-06-22",
-          "p_up": 0.5573,
+          "p_up": 0.5566,
           "actual": 0,
-          "estimated_end": 4206.53,
-          "actual_end": 4201.7,
+          "estimated_end": 4206.49,
+          "actual_end": 4201.6,
           "start_price": 4211.4,
           "range_low": 4174.78,
           "range_high": 4247.73
         },
         {
           "date": "2026-06-23",
-          "p_up": 0.4992,
+          "p_up": 0.4974,
           "actual": 1,
-          "estimated_end": 4120.54,
-          "actual_end": 4146.4,
+          "estimated_end": 4120.45,
+          "actual_end": 4146.0,
           "start_price": 4131.0,
           "range_low": 4095.09,
           "range_high": 4166.62
         },
         {
           "date": "2026-06-24",
-          "p_up": 0.5854,
+          "p_up": 0.5864,
           "actual": 0,
-          "estimated_end": 3994.32,
-          "actual_end": 3990.3,
-          "start_price": 4003.5,
-          "range_low": 3968.72,
-          "range_high": 4038.0
+          "estimated_end": 3994.82,
+          "actual_end": 3989.9,
+          "start_price": 4004.0,
+          "range_low": 3969.21,
+          "range_high": 4038.51
         },
         {
           "date": "2026-06-25",
-          "p_up": 0.5239,
+          "p_up": 0.5231,
           "actual": 1,
-          "estimated_end": 4015.69,
+          "estimated_end": 4015.65,
           "actual_end": 4050.5,
-          "start_price": 4028.5,
-          "range_low": 3993.52,
-          "range_high": 4063.2
+          "start_price": 4028.2,
+          "range_low": 3993.22,
+          "range_high": 4062.9
         },
         {
           "date": "2026-06-26",
-          "p_up": 0.555,
+          "p_up": 0.5554,
           "actual": 1,
-          "estimated_end": 4073.69,
-          "actual_end": 4090.0,
+          "estimated_end": 4073.76,
+          "actual_end": 4089.9,
           "start_price": 4074.0,
           "range_low": 4038.64,
           "range_high": 4109.07
         },
         {
           "date": "2026-06-29",
-          "p_up": 0.4668,
+          "p_up": 0.4665,
           "actual": 0,
-          "estimated_end": 4051.06,
+          "estimated_end": 4051.43,
           "actual_end": 4035.7,
-          "start_price": 4057.4,
-          "range_low": 4022.2,
-          "range_high": 4092.31
+          "start_price": 4057.8,
+          "range_low": 4022.6,
+          "range_high": 4092.72
         },
         {
           "date": "2026-06-30",
-          "p_up": 0.5373,
+          "p_up": 0.5388,
           "actual": 1,
-          "estimated_end": 4022.89,
+          "estimated_end": 4022.91,
           "actual_end": 4045.9,
           "start_price": 4023.9,
           "range_low": 3989.09,
@@ -1431,7 +1401,7 @@
         },
         {
           "date": "2026-07-01",
-          "p_up": 0.5116,
+          "p_up": 0.5118,
           "actual": 1,
           "estimated_end": 4042.05,
           "actual_end": 4082.3,
@@ -1441,29 +1411,29 @@
         },
         {
           "date": "2026-07-02",
-          "p_up": 0.5562,
+          "p_up": 0.5566,
           "actual": 0,
-          "estimated_end": 4118.5,
-          "actual_end": 4119.3,
+          "estimated_end": 4118.51,
+          "actual_end": 4119.7,
           "start_price": 4130.5,
           "range_low": 4094.97,
           "range_high": 4166.17
         },
         {
           "date": "2026-07-06",
-          "p_up": 0.5134,
+          "p_up": 0.5128,
           "actual": 1,
-          "estimated_end": 4146.24,
-          "actual_end": 4173.5,
+          "estimated_end": 4146.19,
+          "actual_end": 4173.3,
           "start_price": 4151.4,
           "range_low": 4115.8,
           "range_high": 4187.24
         },
         {
           "date": "2026-07-07",
-          "p_up": 0.501,
+          "p_up": 0.5008,
           "actual": 0,
-          "estimated_end": 4186.58,
+          "estimated_end": 4186.59,
           "actual_end": 4156.0,
           "start_price": 4184.1,
           "range_low": 4148.32,
@@ -1471,9 +1441,9 @@
         },
         {
           "date": "2026-07-08",
-          "p_up": 0.4465,
+          "p_up": 0.4468,
           "actual": 0,
-          "estimated_end": 4071.65,
+          "estimated_end": 4071.61,
           "actual_end": 4075.8,
           "start_price": 4082.9,
           "range_low": 4048.08,
@@ -1481,7 +1451,7 @@
         },
         {
           "date": "2026-07-09",
-          "p_up": 0.5972,
+          "p_up": 0.5977,
           "actual": 1,
           "estimated_end": 4119.63,
           "actual_end": 4145.9,
@@ -1490,977 +1460,1007 @@
           "range_high": 4153.19
         },
         {
-          "date": "2026-07-15",
-          "p_up": 0.5055,
+          "date": "2026-07-10",
+          "p_up": 0.5104,
+          "actual": 1,
+          "estimated_end": 4112.29,
+          "actual_end": 4109.8,
+          "start_price": 4109.3,
+          "range_low": 4074.46,
+          "range_high": 4144.7
+        },
+        {
+          "date": "2026-07-13",
+          "p_up": 0.4678,
           "actual": 0,
-          "estimated_end": 4053.31,
+          "estimated_end": 4068.47,
+          "actual_end": 4000.7,
+          "start_price": 4075.2,
+          "range_low": 4040.75,
+          "range_high": 4110.28
+        },
+        {
+          "date": "2026-07-14",
+          "p_up": 0.5324,
+          "actual": 0,
+          "estimated_end": 4078.13,
+          "actual_end": 4069.5,
+          "start_price": 4083.9,
+          "range_low": 4048.47,
+          "range_high": 4119.04
+        },
+        {
+          "date": "2026-07-15",
+          "p_up": 0.4683,
+          "actual": 0,
+          "estimated_end": 4067.69,
           "actual_end": 4069.2,
           "start_price": 4074.6,
-          "range_low": 4040.06,
-          "range_high": 4109.7
+          "range_low": 4039.35,
+          "range_high": 4109.65
         },
         {
           "date": "2026-07-16",
-          "p_up": 0.5588,
+          "p_up": 0.5745,
           "actual": 0,
-          "estimated_end": 3996.2,
+          "estimated_end": 3996.6,
           "actual_end": 3989.7,
           "start_price": 3996.4,
-          "range_low": 3962.62,
-          "range_high": 4030.81
+          "range_low": 3961.93,
+          "range_high": 4030.76
         },
         {
           "date": "2026-07-17",
-          "p_up": 0.5907,
+          "p_up": 0.5386,
           "actual": 1,
-          "estimated_end": 3971.88,
-          "actual_end": 4015.0,
+          "estimated_end": 3973.52,
+          "actual_end": 4014.9,
           "start_price": 3970.0,
-          "range_low": 3936.54,
-          "range_high": 4004.16
+          "range_low": 3935.85,
+          "range_high": 4004.12
         },
         {
           "date": "2026-07-20",
-          "p_up": 0.52,
+          "p_up": 0.5194,
           "actual": 0,
-          "estimated_end": 4010.41,
+          "estimated_end": 4010.29,
           "actual_end": 4009.3,
           "start_price": 4012.0,
-          "range_low": 3978.22,
-          "range_high": 4046.69
+          "range_low": 3977.59,
+          "range_high": 4046.63
         },
         {
           "date": "2026-07-21",
-          "p_up": 0.5815,
+          "p_up": 0.5774,
           "actual": 1,
-          "estimated_end": 4059.58,
-          "actual_end": 4072.9,
+          "estimated_end": 4059.22,
+          "actual_end": 4072.8,
           "start_price": 4058.0,
-          "range_low": 4023.87,
-          "range_high": 4093.07
+          "range_low": 4023.3,
+          "range_high": 4093.01
         },
         {
           "date": "2026-07-22",
-          "p_up": 0.5563,
+          "p_up": 0.5585,
           "actual": 1,
-          "estimated_end": 4121.01,
+          "estimated_end": 4121.12,
           "actual_end": 4147.7,
           "start_price": 4117.0,
-          "range_low": 4082.42,
-          "range_high": 4152.56
+          "range_low": 4081.89,
+          "range_high": 4152.5
         },
         {
           "date": "2026-07-23",
-          "p_up": 0.5056,
+          "p_up": 0.5194,
           "actual": 0,
-          "estimated_end": 4059.36,
-          "actual_end": 4044.3,
+          "estimated_end": 4059.46,
+          "actual_end": 4043.6,
           "start_price": 4064.6,
-          "range_low": 4030.49,
-          "range_high": 4099.69
+          "range_low": 4030.04,
+          "range_high": 4099.63
         },
         {
           "date": "2026-07-24",
-          "p_up": 0.5943,
+          "p_up": 0.5957,
           "actual": 1,
-          "estimated_end": 4062.48,
-          "actual_end": 4066.0,
+          "estimated_end": 4062.46,
+          "actual_end": 4066.1,
           "start_price": 4058.5,
-          "range_low": 4024.48,
-          "range_high": 4093.52
+          "range_low": 4024.09,
+          "range_high": 4093.46
         },
         {
           "date": "2026-07-27",
-          "p_up": 0.5263,
+          "p_up": 0.5226,
           "actual": 0,
-          "estimated_end": 4084.87,
+          "estimated_end": 4084.44,
           "actual_end": 4078.2,
           "start_price": 4085.7,
-          "range_low": 4051.49,
-          "range_high": 4120.93
+          "range_low": 4051.16,
+          "range_high": 4120.88
         },
         {
           "date": "2026-07-28",
-          "p_up": 0.4755,
+          "p_up": 0.477,
           "actual": 0,
-          "estimated_end": 4025.27,
-          "actual_end": 4028.3,
+          "estimated_end": 4024.82,
+          "actual_end": 4028.2,
           "start_price": 4029.4,
-          "range_low": 3995.7,
-          "range_high": 4064.13
+          "range_low": 3995.44,
+          "range_high": 4064.07
         },
         {
           "date": "2026-07-29",
-          "p_up": 0.6506,
+          "p_up": 0.6515,
           "actual": 1,
-          "estimated_end": 4082.31,
-          "actual_end": 4102.3,
+          "estimated_end": 4082.34,
+          "actual_end": 4102.5,
           "start_price": 4080.9,
-          "range_low": 4046.81,
-          "range_high": 4116.05
+          "range_low": 4046.54,
+          "range_high": 4116.0
         },
         {
           "date": "2026-07-30",
-          "p_up": 0.5784,
+          "p_up": 0.5781,
           "actual": 1,
-          "estimated_end": 4122.9,
+          "estimated_end": 4122.62,
           "actual_end": 4161.5,
-          "start_price": 4128.0,
-          "range_low": 4093.55,
-          "range_high": 4163.54
+          "start_price": 4127.4,
+          "range_low": 4092.69,
+          "range_high": 4162.89
         },
         {
           "date": "2026-07-31",
-          "p_up": 0.502,
+          "p_up": 0.5159,
           "actual": 1,
-          "estimated_end": 4093.61,
+          "estimated_end": 4093.57,
           "actual_end": 4110.0,
           "start_price": 4096.8,
-          "range_low": 4062.65,
-          "range_high": 4132.05
+          "range_low": 4062.38,
+          "range_high": 4132.01
         },
         {
           "date": "2026-08-03",
-          "p_up": 0.4956,
+          "p_up": 0.4937,
           "actual": 0,
-          "estimated_end": 4103.63,
+          "estimated_end": 4103.34,
           "actual_end": 4086.4,
           "start_price": 4103.4,
-          "range_low": 4069.22,
-          "range_high": 4138.69
+          "range_low": 4068.97,
+          "range_high": 4138.65
         },
         {
           "date": "2026-08-04",
-          "p_up": 0.5309,
+          "p_up": 0.524,
           "actual": 1,
-          "estimated_end": 4132.29,
+          "estimated_end": 4132.27,
           "actual_end": 4142.8,
           "start_price": 4127.8,
-          "range_low": 4093.44,
-          "range_high": 4163.29
+          "range_low": 4093.2,
+          "range_high": 4163.24
         },
         {
           "date": "2026-08-05",
-          "p_up": 0.6677,
+          "p_up": 0.6629,
           "actual": 1,
-          "estimated_end": 4252.72,
+          "estimated_end": 4253.34,
           "actual_end": 4310.7,
           "start_price": 4244.1,
-          "range_low": 4208.79,
-          "range_high": 4280.57
+          "range_low": 4208.56,
+          "range_high": 4280.53
         },
         {
           "date": "2026-08-06",
-          "p_up": 0.5908,
+          "p_up": 0.5968,
           "actual": 0,
-          "estimated_end": 4305.29,
-          "actual_end": 4306.0,
+          "estimated_end": 4305.14,
+          "actual_end": 4305.9,
           "start_price": 4308.6,
-          "range_low": 4272.78,
-          "range_high": 4345.79
+          "range_low": 4272.56,
+          "range_high": 4345.73
         },
         {
           "date": "2026-08-07",
-          "p_up": 0.676,
+          "p_up": 0.6644,
           "actual": 0,
-          "estimated_end": 4426.13,
-          "actual_end": 4400.2,
+          "estimated_end": 4426.25,
+          "actual_end": 4399.8,
           "start_price": 4421.9,
-          "range_low": 4385.16,
-          "range_high": 4460.05
+          "range_low": 4384.96,
+          "range_high": 4459.99
         },
         {
           "date": "2026-08-10",
-          "p_up": 0.4743,
+          "p_up": 0.4728,
           "actual": 1,
-          "estimated_end": 4387.56,
+          "estimated_end": 4386.82,
           "actual_end": 4419.4,
           "start_price": 4391.6,
-          "range_low": 4355.13,
-          "range_high": 4429.47
+          "range_low": 4354.95,
+          "range_high": 4429.41
         },
         {
           "date": "2026-08-11",
-          "p_up": 0.5211,
+          "p_up": 0.5125,
           "actual": 0,
-          "estimated_end": 4446.74,
-          "actual_end": 4428.5,
+          "estimated_end": 4446.67,
+          "actual_end": 4428.7,
           "start_price": 4450.6,
-          "range_low": 4413.67,
-          "range_high": 4488.96
+          "range_low": 4413.5,
+          "range_high": 4488.9
         },
         {
           "date": "2026-08-12",
-          "p_up": 0.5284,
+          "p_up": 0.5189,
           "actual": 0,
-          "estimated_end": 4500.79,
-          "actual_end": 4459.3,
-          "start_price": 4498.2,
-          "range_low": 4460.9,
-          "range_high": 4536.95
+          "estimated_end": 4500.61,
+          "actual_end": 4459.5,
+          "start_price": 4498.3,
+          "range_low": 4460.83,
+          "range_high": 4536.99
         },
         {
           "date": "2026-08-13",
-          "p_up": 0.5078,
+          "p_up": 0.5026,
           "actual": 0,
-          "estimated_end": 4455.47,
-          "actual_end": 4412.4,
-          "start_price": 4458.9,
-          "range_low": 4421.69,
-          "range_high": 4497.29
+          "estimated_end": 4455.25,
+          "actual_end": 4412.7,
+          "start_price": 4458.8,
+          "range_low": 4421.3,
+          "range_high": 4497.13
         },
         {
           "date": "2026-08-14",
-          "p_up": 0.5768,
+          "p_up": 0.5749,
           "actual": 1,
-          "estimated_end": 4435.92,
-          "actual_end": 4436.0,
+          "estimated_end": 4436.26,
+          "actual_end": 4435.9,
           "start_price": 4430.9,
-          "range_low": 4393.56,
-          "range_high": 4469.03
+          "range_low": 4392.94,
+          "range_high": 4468.98
         },
         {
           "date": "2026-08-17",
-          "p_up": 0.5072,
+          "p_up": 0.5039,
           "actual": 1,
-          "estimated_end": 4441.2,
+          "estimated_end": 4440.86,
           "actual_end": 4471.3,
           "start_price": 4441.4,
-          "range_low": 4404.01,
-          "range_high": 4479.6
+          "range_low": 4403.44,
+          "range_high": 4479.55
         },
         {
           "date": "2026-08-18",
-          "p_up": 0.4973,
+          "p_up": 0.4929,
           "actual": 0,
-          "estimated_end": 4447.26,
+          "estimated_end": 4446.86,
           "actual_end": 4413.6,
-          "start_price": 4450.8,
-          "range_low": 4413.37,
-          "range_high": 4489.07
+          "start_price": 4450.7,
+          "range_low": 4412.75,
+          "range_high": 4488.92
         },
         {
           "date": "2026-08-19",
-          "p_up": 0.5011,
+          "p_up": 0.4757,
           "actual": 1,
-          "estimated_end": 4484.3,
-          "actual_end": 4544.9,
-          "start_price": 4495.9,
-          "range_low": 4458.1,
-          "range_high": 4534.54
+          "estimated_end": 4483.82,
+          "actual_end": 4545.2,
+          "start_price": 4496.3,
+          "range_low": 4458.05,
+          "range_high": 4534.89
         },
         {
           "date": "2026-08-20",
-          "p_up": 0.4433,
+          "p_up": 0.4552,
           "actual": 1,
-          "estimated_end": 4517.02,
+          "estimated_end": 4516.91,
           "actual_end": 4576.0,
           "start_price": 4529.8,
-          "range_low": 4491.75,
-          "range_high": 4568.9
+          "range_low": 4491.35,
+          "range_high": 4568.84
         },
         {
           "date": "2026-08-21",
-          "p_up": 0.6512,
+          "p_up": 0.6589,
           "actual": 1,
-          "estimated_end": 4647.12,
+          "estimated_end": 4647.84,
           "actual_end": 4679.0,
           "start_price": 4634.7,
-          "range_low": 4595.8,
-          "range_high": 4674.86
+          "range_low": 4595.46,
+          "range_high": 4674.82
         },
         {
           "date": "2026-08-24",
-          "p_up": 0.5126,
+          "p_up": 0.5029,
           "actual": 0,
-          "estimated_end": 4723.06,
+          "estimated_end": 4722.85,
           "actual_end": 4693.0,
           "start_price": 4720.7,
-          "range_low": 4681.11,
-          "range_high": 4762.61
+          "range_low": 4680.82,
+          "range_high": 4761.9
         },
         {
           "date": "2026-08-25",
-          "p_up": 0.5123,
+          "p_up": 0.5043,
           "actual": 1,
-          "estimated_end": 4691.54,
-          "actual_end": 4705.8,
+          "estimated_end": 4691.28,
+          "actual_end": 4705.7,
           "start_price": 4695.7,
-          "range_low": 4656.35,
-          "range_high": 4737.15
+          "range_low": 4656.12,
+          "range_high": 4736.45
         },
         {
           "date": "2026-08-26",
-          "p_up": 0.495,
+          "p_up": 0.4995,
           "actual": 0,
-          "estimated_end": 4667.82,
+          "estimated_end": 4668.14,
           "actual_end": 4653.1,
-          "start_price": 4669.6,
-          "range_low": 4630.51,
-          "range_high": 4710.59
+          "start_price": 4670.1,
+          "range_low": 4630.78,
+          "range_high": 4710.62
         },
         {
           "date": "2026-08-27",
-          "p_up": 0.5498,
+          "p_up": 0.5547,
           "actual": 1,
-          "estimated_end": 4638.86,
+          "estimated_end": 4638.72,
           "actual_end": 4660.6,
-          "start_price": 4639.5,
-          "range_low": 4600.69,
-          "range_high": 4680.0
+          "start_price": 4639.3,
+          "range_low": 4600.28,
+          "range_high": 4679.54
         },
         {
           "date": "2026-08-28",
-          "p_up": 0.5423,
+          "p_up": 0.5499,
           "actual": 0,
-          "estimated_end": 4654.61,
-          "actual_end": 4519.9,
-          "start_price": 4653.9,
+          "estimated_end": 4654.54,
+          "actual_end": 4519.7,
+          "start_price": 4654.1,
           "range_low": 4615.0,
-          "range_high": 4694.29
+          "range_high": 4694.45
         },
         {
           "date": "2026-08-31",
-          "p_up": 0.4799,
+          "p_up": 0.4794,
           "actual": 0,
-          "estimated_end": 4481.29,
+          "estimated_end": 4481.81,
           "actual_end": 4486.0,
           "start_price": 4486.8,
-          "range_low": 4449.02,
-          "range_high": 4525.73
+          "range_low": 4448.45,
+          "range_high": 4525.69
         },
         {
           "date": "2026-09-01",
-          "p_up": 0.4668,
+          "p_up": 0.4671,
           "actual": 0,
-          "estimated_end": 4394.28,
-          "actual_end": 4391.4,
+          "estimated_end": 4394.01,
+          "actual_end": 4391.3,
           "start_price": 4404.7,
-          "range_low": 4367.64,
-          "range_high": 4442.9
+          "range_low": 4367.14,
+          "range_high": 4442.87
         },
         {
           "date": "2026-09-02",
-          "p_up": 0.5115,
+          "p_up": 0.5083,
           "actual": 1,
-          "estimated_end": 4380.38,
+          "estimated_end": 4380.46,
           "actual_end": 4423.5,
           "start_price": 4378.3,
-          "range_low": 4341.49,
-          "range_high": 4416.26
+          "range_low": 4341.05,
+          "range_high": 4416.22
         },
         {
           "date": "2026-09-03",
-          "p_up": 0.5923,
+          "p_up": 0.5798,
           "actual": 0,
-          "estimated_end": 4538.9,
+          "estimated_end": 4539.29,
           "actual_end": 4534.6,
-          "start_price": 4540.6,
-          "range_low": 4502.46,
-          "range_high": 4581.36
+          "start_price": 4541.1,
+          "range_low": 4502.56,
+          "range_high": 4581.19
         },
         {
           "date": "2026-09-04",
-          "p_up": 0.656,
+          "p_up": 0.6761,
           "actual": 1,
-          "estimated_end": 4440.65,
+          "estimated_end": 4441.14,
           "actual_end": 4464.7,
           "start_price": 4440.6,
-          "range_low": 4403.33,
-          "range_high": 4480.24
+          "range_low": 4403.0,
+          "range_high": 4479.58
         },
         {
           "date": "2026-09-08",
-          "p_up": 0.4245,
+          "p_up": 0.4219,
           "actual": 0,
-          "estimated_end": 4447.35,
+          "estimated_end": 4447.1,
           "actual_end": 4434.5,
           "start_price": 4456.1,
-          "range_low": 4418.73,
-          "range_high": 4495.66
+          "range_low": 4418.46,
+          "range_high": 4494.99
         },
         {
           "date": "2026-09-09",
-          "p_up": 0.5673,
+          "p_up": 0.5668,
           "actual": 1,
-          "estimated_end": 4450.38,
+          "estimated_end": 4450.48,
           "actual_end": 4461.2,
-          "start_price": 4444.4,
-          "range_low": 4407.16,
-          "range_high": 4483.63
+          "start_price": 4444.6,
+          "range_low": 4407.14,
+          "range_high": 4483.17
         },
         {
           "date": "2026-09-10",
-          "p_up": 0.5799,
+          "p_up": 0.5953,
           "actual": 1,
-          "estimated_end": 4378.91,
+          "estimated_end": 4378.78,
           "actual_end": 4394.6,
           "start_price": 4381.8,
-          "range_low": 4345.12,
-          "range_high": 4420.26
+          "range_low": 4344.91,
+          "range_high": 4419.82
         },
         {
           "date": "2026-09-11",
-          "p_up": 0.5481,
+          "p_up": 0.5385,
           "actual": 0,
-          "estimated_end": 4420.66,
-          "actual_end": 4400.7,
-          "start_price": 4430.3,
-          "range_low": 4393.24,
-          "range_high": 4468.97
+          "estimated_end": 4419.75,
+          "actual_end": 4400.5,
+          "start_price": 4430.0,
+          "range_low": 4392.74,
+          "range_high": 4468.42
         },
         {
           "date": "2026-09-14",
-          "p_up": 0.4338,
+          "p_up": 0.4396,
           "actual": 1,
-          "estimated_end": 4296.42,
-          "actual_end": 4351.7,
-          "start_price": 4310.8,
-          "range_low": 4274.77,
-          "range_high": 4348.21
+          "estimated_end": 4296.34,
+          "actual_end": 4351.8,
+          "start_price": 4311.2,
+          "range_low": 4274.98,
+          "range_high": 4348.58
         },
         {
           "date": "2026-09-15",
-          "p_up": 0.4423,
+          "p_up": 0.4359,
           "actual": 1,
-          "estimated_end": 4328.13,
+          "estimated_end": 4328.73,
           "actual_end": 4335.5,
-          "start_price": 4330.6,
-          "range_low": 4294.41,
-          "range_high": 4370.12
+          "start_price": 4331.3,
+          "range_low": 4294.95,
+          "range_high": 4370.18
         },
         {
           "date": "2026-09-16",
-          "p_up": 0.5579,
+          "p_up": 0.557,
           "actual": 1,
-          "estimated_end": 4393.9,
-          "actual_end": 4404.5,
-          "start_price": 4388.8,
-          "range_low": 4352.14,
-          "range_high": 4428.63
+          "estimated_end": 4393.82,
+          "actual_end": 4404.2,
+          "start_price": 4388.5,
+          "range_low": 4351.72,
+          "range_high": 4427.68
         },
         {
           "date": "2026-09-17",
-          "p_up": 0.5558,
+          "p_up": 0.5463,
           "actual": 0,
-          "estimated_end": 4411.24,
+          "estimated_end": 4411.72,
           "actual_end": 4401.2,
           "start_price": 4413.8,
-          "range_low": 4376.94,
-          "range_high": 4453.64
+          "range_low": 4376.84,
+          "range_high": 4452.98
         },
         {
           "date": "2026-09-18",
-          "p_up": 0.6249,
+          "p_up": 0.6332,
           "actual": 1,
-          "estimated_end": 4412.95,
-          "actual_end": 4431.6,
+          "estimated_end": 4413.11,
+          "actual_end": 4431.5,
           "start_price": 4407.6,
-          "range_low": 4370.8,
-          "range_high": 4447.17
+          "range_low": 4370.74,
+          "range_high": 4446.51
         },
         {
           "date": "2026-09-21",
-          "p_up": 0.4849,
+          "p_up": 0.4792,
           "actual": 0,
-          "estimated_end": 4397.17,
+          "estimated_end": 4396.96,
           "actual_end": 4383.0,
           "start_price": 4397.7,
-          "range_low": 4360.99,
-          "range_high": 4436.96
+          "range_low": 4360.96,
+          "range_high": 4436.3
         },
         {
           "date": "2026-09-22",
-          "p_up": 0.5009,
+          "p_up": 0.4941,
           "actual": 1,
-          "estimated_end": 4364.81,
+          "estimated_end": 4363.99,
           "actual_end": 4388.8,
-          "start_price": 4371.7,
-          "range_low": 4335.22,
-          "range_high": 4410.51
+          "start_price": 4371.5,
+          "range_low": 4335.02,
+          "range_high": 4409.66
         },
         {
           "date": "2026-09-23",
-          "p_up": 0.4994,
+          "p_up": 0.5007,
           "actual": 0,
-          "estimated_end": 4343.34,
+          "estimated_end": 4342.99,
           "actual_end": 4329.8,
           "start_price": 4346.3,
-          "range_low": 4310.04,
-          "range_high": 4384.67
+          "range_low": 4310.07,
+          "range_high": 4384.02
         },
         {
           "date": "2026-09-24",
-          "p_up": 0.4978,
+          "p_up": 0.4938,
           "actual": 0,
-          "estimated_end": 4313.07,
-          "actual_end": 4300.6,
+          "estimated_end": 4312.8,
+          "actual_end": 4300.2,
           "start_price": 4316.0,
-          "range_low": 4280.0,
-          "range_high": 4353.89
+          "range_low": 4280.02,
+          "range_high": 4353.45
         },
         {
           "date": "2026-09-25",
-          "p_up": 0.6071,
+          "p_up": 0.6093,
           "actual": 0,
-          "estimated_end": 4340.47,
-          "actual_end": 4318.7,
-          "start_price": 4333.8,
-          "range_low": 4297.66,
-          "range_high": 4371.63
+          "estimated_end": 4340.85,
+          "actual_end": 4318.5,
+          "start_price": 4333.9,
+          "range_low": 4297.77,
+          "range_high": 4371.49
         },
         {
           "date": "2026-09-28",
-          "p_up": 0.3578,
+          "p_up": 0.3542,
           "actual": 0,
-          "estimated_end": 4173.74,
+          "estimated_end": 4173.1,
           "actual_end": 4167.3,
           "start_price": 4186.4,
           "range_low": 4151.5,
-          "range_high": 4222.73
+          "range_high": 4222.7
         },
         {
           "date": "2026-09-29",
-          "p_up": 0.5141,
+          "p_up": 0.5105,
           "actual": 0,
-          "estimated_end": 4185.81,
-          "actual_end": 4176.9,
+          "estimated_end": 4185.73,
+          "actual_end": 4176.7,
           "start_price": 4183.0,
-          "range_low": 4148.15,
-          "range_high": 4219.29
+          "range_low": 4148.13,
+          "range_high": 4219.26
         },
         {
           "date": "2026-09-30",
-          "p_up": 0.5211,
+          "p_up": 0.5148,
           "actual": 0,
-          "estimated_end": 4238.51,
+          "estimated_end": 4238.68,
           "actual_end": 4182.4,
-          "start_price": 4239.5,
-          "range_low": 4204.21,
-          "range_high": 4276.27
+          "start_price": 4240.2,
+          "range_low": 4204.85,
+          "range_high": 4276.94
         },
         {
           "date": "2026-10-01",
-          "p_up": 0.5047,
+          "p_up": 0.505,
           "actual": 0,
-          "estimated_end": 4213.72,
+          "estimated_end": 4214.02,
           "actual_end": 4200.9,
           "start_price": 4208.6,
-          "range_low": 4173.45,
-          "range_high": 4245.09
+          "range_low": 4173.36,
+          "range_high": 4245.05
         },
         {
           "date": "2026-10-02",
-          "p_up": 0.5375,
+          "p_up": 0.5343,
           "actual": 0,
-          "estimated_end": 4246.75,
-          "actual_end": 4166.4,
+          "estimated_end": 4246.52,
+          "actual_end": 4166.7,
           "start_price": 4248.2,
-          "range_low": 4212.73,
-          "range_high": 4285.02
+          "range_low": 4212.67,
+          "range_high": 4284.98
         },
         {
           "date": "2026-10-05",
-          "p_up": 0.517,
+          "p_up": 0.5107,
           "actual": 0,
-          "estimated_end": 4177.57,
+          "estimated_end": 4176.85,
           "actual_end": 4164.4,
           "start_price": 4184.6,
-          "range_low": 4149.48,
-          "range_high": 4220.86
+          "range_low": 4149.17,
+          "range_high": 4220.82
         },
         {
           "date": "2026-10-06",
-          "p_up": 0.5869,
+          "p_up": 0.5773,
           "actual": 0,
-          "estimated_end": 4201.21,
+          "estimated_end": 4201.15,
           "actual_end": 4192.2,
           "start_price": 4197.9,
-          "range_low": 4162.7,
-          "range_high": 4234.26
+          "range_low": 4162.44,
+          "range_high": 4234.23
         },
         {
           "date": "2026-10-07",
-          "p_up": 0.5681,
+          "p_up": 0.5762,
           "actual": 1,
-          "estimated_end": 4113.37,
-          "actual_end": 4136.3,
+          "estimated_end": 4113.33,
+          "actual_end": 4136.4,
           "start_price": 4112.8,
-          "range_low": 4078.34,
-          "range_high": 4148.41
+          "range_low": 4078.14,
+          "range_high": 4148.38
         },
         {
           "date": "2026-10-08",
-          "p_up": 0.5525,
+          "p_up": 0.5552,
           "actual": 1,
-          "estimated_end": 4145.14,
+          "estimated_end": 4145.06,
           "actual_end": 4157.5,
           "start_price": 4142.5,
-          "range_low": 4107.82,
-          "range_high": 4178.36
+          "range_low": 4107.62,
+          "range_high": 4178.32
         },
         {
           "date": "2026-10-09",
-          "p_up": 0.6269,
+          "p_up": 0.6335,
           "actual": 1,
-          "estimated_end": 4206.73,
+          "estimated_end": 4206.89,
           "actual_end": 4220.8,
           "start_price": 4200.4,
-          "range_low": 4165.26,
-          "range_high": 4236.75
+          "range_low": 4165.08,
+          "range_high": 4236.7
         },
         {
           "date": "2026-10-12",
-          "p_up": 0.4786,
+          "p_up": 0.4747,
           "actual": 1,
-          "estimated_end": 4185.37,
-          "actual_end": 4194.7,
-          "start_price": 4188.8,
-          "range_low": 4153.79,
-          "range_high": 4225.03
+          "estimated_end": 4184.93,
+          "actual_end": 4194.4,
+          "start_price": 4188.9,
+          "range_low": 4153.71,
+          "range_high": 4225.08
         },
         {
           "date": "2026-10-13",
-          "p_up": 0.5291,
+          "p_up": 0.5297,
           "actual": 0,
-          "estimated_end": 4207.6,
+          "estimated_end": 4207.35,
           "actual_end": 4171.6,
           "start_price": 4203.1,
-          "range_low": 4167.98,
-          "range_high": 4239.44
+          "range_low": 4167.83,
+          "range_high": 4239.38
         },
         {
           "date": "2026-10-14",
-          "p_up": 0.6027,
+          "p_up": 0.6121,
           "actual": 0,
-          "estimated_end": 4122.6,
+          "estimated_end": 4122.62,
           "actual_end": 4105.7,
           "start_price": 4119.9,
-          "range_low": 4085.48,
-          "range_high": 4155.5
+          "range_low": 4085.37,
+          "range_high": 4155.44
         },
         {
           "date": "2026-10-15",
-          "p_up": 0.5825,
+          "p_up": 0.5786,
           "actual": 1,
-          "estimated_end": 4171.93,
+          "estimated_end": 4171.75,
           "actual_end": 4174.3,
           "start_price": 4173.2,
-          "range_low": 4138.35,
-          "range_high": 4209.24
+          "range_low": 4138.26,
+          "range_high": 4209.19
         },
         {
           "date": "2026-10-16",
-          "p_up": 0.5893,
+          "p_up": 0.5985,
           "actual": 0,
-          "estimated_end": 4190.96,
-          "actual_end": 4183.8,
+          "estimated_end": 4190.85,
+          "actual_end": 4183.9,
           "start_price": 4187.3,
-          "range_low": 4152.34,
-          "range_high": 4223.45
+          "range_low": 4152.28,
+          "range_high": 4223.39
         },
         {
           "date": "2026-10-19",
-          "p_up": 0.461,
+          "p_up": 0.4582,
           "actual": 0,
-          "estimated_end": 4178.85,
+          "estimated_end": 4177.76,
           "actual_end": 4164.9,
           "start_price": 4181.3,
-          "range_low": 4146.4,
-          "range_high": 4217.37
+          "range_low": 4146.37,
+          "range_high": 4217.32
         },
         {
           "date": "2026-10-20",
-          "p_up": 0.4622,
+          "p_up": 0.4612,
           "actual": 1,
-          "estimated_end": 4138.13,
-          "actual_end": 4142.8,
-          "start_price": 4137.8,
-          "range_low": 4103.27,
-          "range_high": 4173.48
+          "estimated_end": 4137.92,
+          "actual_end": 4143.0,
+          "start_price": 4137.9,
+          "range_low": 4103.37,
+          "range_high": 4173.52
         },
         {
           "date": "2026-10-21",
-          "p_up": 0.5194,
+          "p_up": 0.5192,
           "actual": 1,
-          "estimated_end": 4154.56,
-          "actual_end": 4155.0,
-          "start_price": 4147.9,
-          "range_low": 4113.3,
-          "range_high": 4183.65
+          "estimated_end": 4154.76,
+          "actual_end": 4154.9,
+          "start_price": 4148.0,
+          "range_low": 4113.42,
+          "range_high": 4183.69
         },
         {
           "date": "2026-10-22",
           "p_up": 0.4316,
           "actual": 0,
-          "estimated_end": 4091.12,
+          "estimated_end": 4090.46,
           "actual_end": 4061.8,
-          "start_price": 4103.6,
-          "range_low": 4069.37,
-          "range_high": 4138.95
+          "start_price": 4103.7,
+          "range_low": 4069.49,
+          "range_high": 4139.0
         },
         {
           "date": "2026-10-23",
-          "p_up": 0.5291,
+          "p_up": 0.5319,
           "actual": 0,
-          "estimated_end": 4037.36,
+          "estimated_end": 4037.34,
           "actual_end": 4013.9,
           "start_price": 4040.3,
-          "range_low": 4006.5,
-          "range_high": 4075.08
+          "range_low": 4006.32,
+          "range_high": 4075.04
         },
         {
           "date": "2026-10-26",
-          "p_up": 0.5055,
+          "p_up": 0.5008,
           "actual": 1,
-          "estimated_end": 4030.95,
+          "estimated_end": 4030.52,
           "actual_end": 4034.4,
           "start_price": 4028.9,
-          "range_low": 3995.23,
-          "range_high": 4063.57
+          "range_low": 3995.06,
+          "range_high": 4063.52
         },
         {
           "date": "2026-10-27",
-          "p_up": 0.4418,
+          "p_up": 0.4352,
           "actual": 1,
-          "estimated_end": 4035.7,
+          "estimated_end": 4035.63,
           "actual_end": 4070.2,
           "start_price": 4036.9,
-          "range_low": 4003.17,
-          "range_high": 4071.62
+          "range_low": 4003.03,
+          "range_high": 4071.58
         },
         {
           "date": "2026-10-28",
-          "p_up": 0.496,
+          "p_up": 0.4955,
           "actual": 0,
-          "estimated_end": 4065.06,
-          "actual_end": 4059.7,
-          "start_price": 4067.0,
-          "range_low": 4033.03,
-          "range_high": 4101.97
+          "estimated_end": 4064.85,
+          "actual_end": 4055.5,
+          "start_price": 4067.1,
+          "range_low": 4033.01,
+          "range_high": 4102.02
         },
         {
           "date": "2026-10-29",
-          "p_up": 0.4711,
+          "p_up": 0.4763,
           "actual": 0,
-          "estimated_end": 4026.84,
+          "estimated_end": 4026.69,
           "actual_end": 4018.2,
           "start_price": 4031.9,
-          "range_low": 3998.23,
-          "range_high": 4066.55
+          "range_low": 3998.14,
+          "range_high": 4066.51
         },
         {
           "date": "2026-10-30",
-          "p_up": 0.5538,
+          "p_up": 0.5633,
           "actual": 0,
-          "estimated_end": 3960.88,
-          "actual_end": 3893.0,
-          "start_price": 3963.6,
-          "range_low": 3930.51,
-          "range_high": 3997.65
+          "estimated_end": 3960.81,
+          "actual_end": 3893.1,
+          "start_price": 3963.8,
+          "range_low": 3930.65,
+          "range_high": 3997.81
         },
         {
           "date": "2026-11-02",
-          "p_up": 0.4801,
+          "p_up": 0.4709,
           "actual": 1,
-          "estimated_end": 3908.24,
-          "actual_end": 3968.2,
+          "estimated_end": 3907.65,
+          "actual_end": 3968.3,
           "start_price": 3910.4,
-          "range_low": 3877.58,
-          "range_high": 3943.98
+          "range_low": 3877.29,
+          "range_high": 3943.94
         },
         {
           "date": "2026-11-03",
-          "p_up": 0.3766,
+          "p_up": 0.37,
           "actual": 1,
-          "estimated_end": 3930.89,
+          "estimated_end": 3930.58,
           "actual_end": 3942.8,
           "start_price": 3942.3,
-          "range_low": 3909.24,
-          "range_high": 3976.29
+          "range_low": 3909.0,
+          "range_high": 3976.24
         },
         {
           "date": "2026-11-04",
-          "p_up": 0.6826,
+          "p_up": 0.6795,
           "actual": 1,
-          "estimated_end": 4059.48,
+          "estimated_end": 4059.73,
           "actual_end": 4076.6,
           "start_price": 4054.1,
-          "range_low": 4020.13,
-          "range_high": 4089.04
+          "range_low": 4019.93,
+          "range_high": 4088.98
         },
         {
           "date": "2026-11-05",
-          "p_up": 0.6173,
+          "p_up": 0.6207,
           "actual": 0,
-          "estimated_end": 4134.85,
-          "actual_end": 4113.9,
-          "start_price": 4129.3,
-          "range_low": 4094.73,
-          "range_high": 4164.87
+          "estimated_end": 4135.36,
+          "actual_end": 4114.4,
+          "start_price": 4129.6,
+          "range_low": 4094.83,
+          "range_high": 4165.12
         },
         {
           "date": "2026-11-06",
-          "p_up": 0.5419,
+          "p_up": 0.5453,
           "actual": 0,
-          "estimated_end": 4064.41,
-          "actual_end": 4069.1,
+          "estimated_end": 4064.23,
+          "actual_end": 4069.3,
           "start_price": 4071.3,
-          "range_low": 4037.24,
-          "range_high": 4106.35
+          "range_low": 4037.06,
+          "range_high": 4106.3
         },
         {
           "date": "2026-11-09",
-          "p_up": 0.5049,
+          "p_up": 0.4924,
           "actual": 0,
-          "estimated_end": 4127.16,
+          "estimated_end": 4126.88,
           "actual_end": 4110.7,
           "start_price": 4131.4,
-          "range_low": 4096.87,
-          "range_high": 4166.95
+          "range_low": 4096.69,
+          "range_high": 4166.91
         },
         {
           "date": "2026-11-10",
-          "p_up": 0.491,
+          "p_up": 0.4922,
           "actual": 0,
-          "estimated_end": 4075.91,
-          "actual_end": 4026.4,
+          "estimated_end": 4074.86,
+          "actual_end": 4026.3,
           "start_price": 4087.0,
-          "range_low": 4052.85,
-          "range_high": 4122.15
+          "range_low": 4052.7,
+          "range_high": 4122.11
         },
         {
           "date": "2026-11-11",
-          "p_up": 0.5335,
+          "p_up": 0.5336,
           "actual": 0,
-          "estimated_end": 4051.89,
+          "estimated_end": 4051.39,
           "actual_end": 4000.0,
           "start_price": 4052.0,
-          "range_low": 4017.91,
-          "range_high": 4086.84
+          "range_low": 4017.45,
+          "range_high": 4086.79
         },
         {
           "date": "2026-11-12",
-          "p_up": 0.4656,
+          "p_up": 0.4678,
           "actual": 0,
-          "estimated_end": 3938.37,
+          "estimated_end": 3938.58,
           "actual_end": 3878.6,
           "start_price": 3942.1,
-          "range_low": 3908.27,
-          "range_high": 3975.98
+          "range_low": 3908.02,
+          "range_high": 3975.94
         },
         {
           "date": "2026-11-13",
-          "p_up": 0.5355,
+          "p_up": 0.5391,
           "actual": 0,
-          "estimated_end": 3892.09,
+          "estimated_end": 3892.0,
           "actual_end": 3888.8,
           "start_price": 3892.9,
-          "range_low": 3859.17,
-          "range_high": 3926.34
+          "range_low": 3859.08,
+          "range_high": 3926.3
         },
         {
           "date": "2026-11-16",
-          "p_up": 0.498,
+          "p_up": 0.4895,
           "actual": 0,
-          "estimated_end": 3870.18,
-          "actual_end": 3858.5,
+          "estimated_end": 3869.88,
+          "actual_end": 3858.2,
           "start_price": 3873.0,
-          "range_low": 3839.45,
-          "range_high": 3906.26
+          "range_low": 3839.37,
+          "range_high": 3906.21
         },
         {
           "date": "2026-11-17",
           "p_up": 0.508,
           "actual": 1,
-          "estimated_end": 3864.61,
-          "actual_end": 3866.2,
+          "estimated_end": 3864.34,
+          "actual_end": 3865.9,
           "start_price": 3863.9,
-          "range_low": 3830.44,
-          "range_high": 3897.06
+          "range_low": 3830.36,
+          "range_high": 3897.02
         },
         {
           "date": "2026-11-18",
-          "p_up": 0.4669,
+          "p_up": 0.4754,
           "actual": 0,
-          "estimated_end": 3739.33,
+          "estimated_end": 3739.2,
           "actual_end": 3738.4,
           "start_price": 3745.3,
-          "range_low": 3712.88,
-          "range_high": 3777.43
+          "range_low": 3712.81,
+          "range_high": 3777.39
         },
         {
           "date": "2026-11-19",
-          "p_up": 0.5182,
+          "p_up": 0.5194,
           "actual": 0,
-          "estimated_end": 3711.48,
+          "estimated_end": 3710.89,
           "actual_end": 3681.5,
-          "start_price": 3721.5,
-          "range_low": 3689.3,
-          "range_high": 3753.42
+          "start_price": 3721.3,
+          "range_low": 3689.03,
+          "range_high": 3753.17
         },
         {
           "date": "2026-11-20",
-          "p_up": 0.4906,
+          "p_up": 0.4937,
           "actual": 0,
-          "estimated_end": 3565.19,
-          "actual_end": 3531.6,
+          "estimated_end": 3564.95,
+          "actual_end": 3530.6,
           "start_price": 3574.3,
-          "range_low": 3543.28,
-          "range_high": 3604.94
+          "range_low": 3543.18,
+          "range_high": 3604.9
         },
         {
           "date": "2026-11-23",
-          "p_up": 0.5815,
+          "p_up": 0.5733,
           "actual": 1,
-          "estimated_end": 3614.72,
-          "actual_end": 3653.2,
+          "estimated_end": 3614.51,
+          "actual_end": 3653.0,
           "start_price": 3617.8,
-          "range_low": 3586.27,
-          "range_high": 3648.8
+          "range_low": 3585.84,
+          "range_high": 3648.76
         },
         {
           "date": "2026-11-24",
-          "p_up": 0.4759,
+          "p_up": 0.4689,
           "actual": 0,
-          "estimated_end": 3634.82,
-          "actual_end": 3565.4,
+          "estimated_end": 3634.81,
+          "actual_end": 3566.0,
           "start_price": 3641.0,
-          "range_low": 3609.28,
-          "range_high": 3672.32
+          "range_low": 3608.89,
+          "range_high": 3672.28
         },
         {
           "date": "2026-11-25",
-          "p_up": 0.427,
+          "p_up": 0.4207,
           "actual": 0,
-          "estimated_end": 3529.04,
-          "actual_end": 3542.4,
-          "start_price": 3549.1,
-          "range_low": 3517.68,
-          "range_high": 3579.61
+          "estimated_end": 3527.82,
+          "actual_end": 3543.0,
+          "start_price": 3549.2,
+          "range_low": 3517.37,
+          "range_high": 3579.68
         },
         {
           "date": "2026-11-27",
-          "p_up": 0.6334,
+          "p_up": 0.6353,
           "actual": 1,
-          "estimated_end": 3618.19,
-          "actual_end": 3674.2,
+          "estimated_end": 3618.6,
+          "actual_end": 3674.6,
           "start_price": 3620.4,
-          "range_low": 3588.41,
-          "range_high": 3651.51
+          "range_low": 3587.99,
+          "range_high": 3651.47
         },
         {
           "date": "2026-11-30",
-          "p_up": 0.5741,
+          "p_up": 0.5671,
           "actual": 0,
-          "estimated_end": 3662.19,
+          "estimated_end": 3662.03,
           "actual_end": 3669.1,
           "start_price": 3672.6,
-          "range_low": 3640.22,
-          "range_high": 3704.3
+          "range_low": 3639.79,
+          "range_high": 3704.25
         }
       ],
-      "status": "forecast already recorded"
+      "status": "outside forecast window"
     }
   },
   "forecasts": [
