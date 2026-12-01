@@ -453,12 +453,6 @@
   },
   "runs": [
     {
-      "retrieved_at": "2026-11-27T16:43:19.709416+00:00",
-      "compared_bars": 80,
-      "revised_bars": 0,
-      "revisions": []
-    },
-    {
       "retrieved_at": "2026-11-27T16:46:24.719694+00:00",
       "compared_bars": 80,
       "revised_bars": 0,
@@ -14169,6 +14163,12 @@
           }
         }
       ]
+    },
+    {
+      "retrieved_at": "2026-12-01T13:46:20.462184+00:00",
+      "compared_bars": 75,
+      "revised_bars": 0,
+      "revisions": []
     }
   ]
 }
