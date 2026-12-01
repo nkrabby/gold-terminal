@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-01T18:17:11.148560+00:00",
+  "generated_at": "2026-12-01T18:32:30.189043+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "n": 116,
-      "start_date": "2026-06-10",
+      "n": 115,
+      "start_date": "2026-06-08",
       "end_date": "2026-12-01",
-      "always_up": 0.4828,
-      "always_down": 0.5172,
+      "always_up": 0.4957,
+      "always_down": 0.5043,
       "models": {
         "gold": {
-          "accuracy": 0.5431,
-          "brier": 0.2495,
-          "mean_gross_usd_per_oz": 5.56,
+          "accuracy": 0.5478,
+          "brier": 0.251,
+          "mean_gross_usd_per_oz": 5.79,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 4.56,
-            "3": 2.56,
-            "5": 0.56
+            "1": 4.79,
+            "3": 2.79,
+            "5": 0.79
           }
         },
         "macro": {
-          "accuracy": 0.4914,
-          "brier": 0.2604,
-          "mean_gross_usd_per_oz": -1.34,
+          "accuracy": 0.4522,
+          "brier": 0.2639,
+          "mean_gross_usd_per_oz": -5.74,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -2.34,
-            "3": -4.34,
-            "5": -6.34
+            "1": -6.74,
+            "3": -8.74,
+            "5": -10.74
           }
         }
       }
@@ -35,30 +35,30 @@
     "13-18": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "n": 116,
-      "start_date": "2026-06-11",
+      "n": 115,
+      "start_date": "2026-06-08",
       "end_date": "2026-12-01",
-      "always_up": 0.431,
-      "always_down": 0.569,
+      "always_up": 0.4348,
+      "always_down": 0.5652,
       "models": {
         "gold": {
-          "accuracy": 0.5086,
-          "brier": 0.2496,
-          "mean_gross_usd_per_oz": 1.03,
+          "accuracy": 0.4957,
+          "brier": 0.2498,
+          "mean_gross_usd_per_oz": -0.21,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 0.03,
-            "3": -1.97,
-            "5": -3.97
+            "1": -1.21,
+            "3": -3.21,
+            "5": -5.21
           }
         },
         "macro": {
-          "accuracy": 0.5603,
-          "brier": 0.2531,
-          "mean_gross_usd_per_oz": 4.98,
+          "accuracy": 0.5565,
+          "brier": 0.2562,
+          "mean_gross_usd_per_oz": 6.04,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 3.98,
-            "3": 1.98,
-            "5": -0.02
+            "1": 5.04,
+            "3": 3.04,
+            "5": 1.04
           }
         }
       }
@@ -67,29 +67,29 @@
       "start_utc": "08:00",
       "end_utc": "13:00",
       "n": 115,
-      "start_date": "2026-06-10",
+      "start_date": "2026-06-09",
       "end_date": "2026-12-01",
-      "always_up": 0.4957,
-      "always_down": 0.5043,
+      "always_up": 0.4783,
+      "always_down": 0.5217,
       "models": {
         "gold": {
           "accuracy": 0.513,
-          "brier": 0.2563,
-          "mean_gross_usd_per_oz": 0.23,
+          "brier": 0.2564,
+          "mean_gross_usd_per_oz": 0.0,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -0.77,
-            "3": -2.77,
-            "5": -4.77
+            "1": -1.0,
+            "3": -3.0,
+            "5": -5.0
           }
         },
         "macro": {
-          "accuracy": 0.4609,
-          "brier": 0.264,
-          "mean_gross_usd_per_oz": -0.18,
+          "accuracy": 0.4435,
+          "brier": 0.266,
+          "mean_gross_usd_per_oz": -0.56,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -1.18,
-            "3": -3.18,
-            "5": -5.18
+            "1": -1.56,
+            "3": -3.56,
+            "5": -5.56
           }
         }
       }
@@ -97,30 +97,30 @@
     "10-18": {
       "start_utc": "10:00",
       "end_utc": "18:00",
-      "n": 116,
-      "start_date": "2026-06-11",
+      "n": 115,
+      "start_date": "2026-06-08",
       "end_date": "2026-12-01",
-      "always_up": 0.4741,
-      "always_down": 0.5259,
+      "always_up": 0.4696,
+      "always_down": 0.5304,
       "models": {
         "gold": {
-          "accuracy": 0.5517,
-          "brier": 0.2391,
-          "mean_gross_usd_per_oz": -1.28,
+          "accuracy": 0.5478,
+          "brier": 0.2405,
+          "mean_gross_usd_per_oz": -1.59,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -2.28,
-            "3": -4.28,
-            "5": -6.28
+            "1": -2.59,
+            "3": -4.59,
+            "5": -6.59
           }
         },
         "macro": {
-          "accuracy": 0.5259,
-          "brier": 0.2515,
-          "mean_gross_usd_per_oz": 1.88,
+          "accuracy": 0.5565,
+          "brier": 0.2479,
+          "mean_gross_usd_per_oz": 3.32,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 0.88,
-            "3": -1.12,
-            "5": -3.12
+            "1": 2.32,
+            "3": 0.32,
+            "5": -1.68
           }
         }
       }
@@ -129,46 +129,347 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13738,
-      "latest_bar_start_utc": "2026-12-01T18:07:09+00:00",
-      "regular_market_time_utc": "2026-12-01T18:07:09+00:00"
+      "rows": 13672,
+      "latest_bar_start_utc": "2026-12-01T18:22:20+00:00",
+      "regular_market_time_utc": "2026-12-01T18:22:20+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13582,
-      "latest_bar_start_utc": "2026-12-01T18:07:09+00:00",
-      "regular_market_time_utc": "2026-12-01T18:07:09+00:00"
+      "rows": 13517,
+      "latest_bar_start_utc": "2026-12-01T18:22:27+00:00",
+      "regular_market_time_utc": "2026-12-01T18:22:27+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14299,
-      "latest_bar_start_utc": "2026-12-01T18:07:07+00:00",
-      "regular_market_time_utc": "2026-12-01T18:07:07+00:00"
+      "rows": 14233,
+      "latest_bar_start_utc": "2026-12-01T18:22:28+00:00",
+      "regular_market_time_utc": "2026-12-01T18:22:28+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13732,
-      "latest_bar_start_utc": "2026-12-01T18:07:05+00:00",
-      "regular_market_time_utc": "2026-12-01T18:07:05+00:00"
+      "rows": 13669,
+      "latest_bar_start_utc": "2026-12-01T18:22:11+00:00",
+      "regular_market_time_utc": "2026-12-01T18:22:11+00:00"
     },
     "yield": {
       "symbol": "^TNX",
-      "rows": 4188,
-      "latest_bar_start_utc": "2026-12-01T18:02:05+00:00",
-      "regular_market_time_utc": "2026-12-01T18:02:05+00:00"
+      "rows": 4170,
+      "latest_bar_start_utc": "2026-12-01T18:17:25+00:00",
+      "regular_market_time_utc": "2026-12-01T18:17:25+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
-      "rows": 5077,
-      "latest_bar_start_utc": "2026-12-01T17:30:00+00:00",
-      "regular_market_time_utc": "2026-12-01T18:17:12+00:00"
+      "rows": 5061,
+      "latest_bar_start_utc": "2026-12-01T18:32:30+00:00",
+      "regular_market_time_utc": "2026-12-01T18:32:30+00:00"
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-01T18:17:11.148560+00:00",
+    "retrieved_at": "2026-12-01T18:32:30.189043+00:00",
     "compared_bars": 75,
-    "revised_bars": 0,
-    "revisions": []
+    "revised_bars": 50,
+    "revisions": [
+      {
+        "bar_utc": "2026-11-24T21:00:00+00:00",
+        "before": {
+          "open": 3551.1001,
+          "high": 3555.19995,
+          "low": 3548.30005,
+          "close": 3555.1001
+        },
+        "after": {
+          "open": 3551.3999,
+          "high": 3555.19995,
+          "low": 3548.30005,
+          "close": 3555.1001
+        }
+      },
+      {
+        "bar_utc": "2026-11-24T23:00:00+00:00",
+        "before": {
+          "open": 3557.80005,
+          "high": 3566.80005,
+          "low": 3546.1001,
+          "close": 3548.8999
+        },
+        "after": {
+          "open": 3559.30005,
+          "high": 3566.80005,
+          "low": 3546.1001,
+          "close": 3548.8999
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T05:00:00+00:00",
+        "before": {
+          "open": 3548.1001,
+          "high": 3549.6001,
+          "low": 3521.19995,
+          "close": 3521.80005
+        },
+        "after": {
+          "open": 3548.0,
+          "high": 3549.6001,
+          "low": 3521.19995,
+          "close": 3521.80005
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T08:00:00+00:00",
+        "before": {
+          "open": 3522.30005,
+          "high": 3567.3999,
+          "low": 3514.5,
+          "close": 3561.0
+        },
+        "after": {
+          "open": 3522.3999,
+          "high": 3567.3999,
+          "low": 3514.5,
+          "close": 3561.0
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T09:00:00+00:00",
+        "before": {
+          "open": 3561.0,
+          "high": 3564.5,
+          "low": 3550.80005,
+          "close": 3557.0
+        },
+        "after": {
+          "open": 3561.3999,
+          "high": 3564.5,
+          "low": 3550.80005,
+          "close": 3556.6001
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T10:00:00+00:00",
+        "before": {
+          "open": 3557.5,
+          "high": 3565.0,
+          "low": 3555.1001,
+          "close": 3560.0
+        },
+        "after": {
+          "open": 3557.19995,
+          "high": 3565.0,
+          "low": 3555.1001,
+          "close": 3560.0
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T11:00:00+00:00",
+        "before": {
+          "open": 3559.6001,
+          "high": 3560.0,
+          "low": 3511.80005,
+          "close": 3518.30005
+        },
+        "after": {
+          "open": 3559.69995,
+          "high": 3560.0,
+          "low": 3511.80005,
+          "close": 3518.30005
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T12:00:00+00:00",
+        "before": {
+          "open": 3518.69995,
+          "high": 3558.80005,
+          "low": 3517.30005,
+          "close": 3549.19995
+        },
+        "after": {
+          "open": 3518.69995,
+          "high": 3558.80005,
+          "low": 3517.30005,
+          "close": 3549.1001
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T13:00:00+00:00",
+        "before": {
+          "open": 3549.1001,
+          "high": 3551.19995,
+          "low": 3493.80005,
+          "close": 3503.69995
+        },
+        "after": {
+          "open": 3549.19995,
+          "high": 3551.19995,
+          "low": 3493.80005,
+          "close": 3503.1001
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T15:00:00+00:00",
+        "before": {
+          "open": 3498.69995,
+          "high": 3500.80005,
+          "low": 3453.80005,
+          "close": 3472.6001
+        },
+        "after": {
+          "open": 3499.30005,
+          "high": 3500.80005,
+          "low": 3453.80005,
+          "close": 3472.6001
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T16:00:00+00:00",
+        "before": {
+          "open": 3472.3999,
+          "high": 3496.80005,
+          "low": 3471.1001,
+          "close": 3494.30005
+        },
+        "after": {
+          "open": 3472.3999,
+          "high": 3496.80005,
+          "low": 3471.1001,
+          "close": 3494.69995
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T17:00:00+00:00",
+        "before": {
+          "open": 3494.80005,
+          "high": 3558.0,
+          "low": 3492.69995,
+          "close": 3542.30005
+        },
+        "after": {
+          "open": 3494.69995,
+          "high": 3558.0,
+          "low": 3492.69995,
+          "close": 3542.30005
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T18:00:00+00:00",
+        "before": {
+          "open": 3543.0,
+          "high": 3577.69995,
+          "low": 3540.30005,
+          "close": 3564.5
+        },
+        "after": {
+          "open": 3542.3999,
+          "high": 3577.69995,
+          "low": 3540.30005,
+          "close": 3564.5
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T19:00:00+00:00",
+        "before": {
+          "open": 3565.0,
+          "high": 3585.19995,
+          "low": 3561.8999,
+          "close": 3573.8999
+        },
+        "after": {
+          "open": 3564.8999,
+          "high": 3585.19995,
+          "low": 3561.8999,
+          "close": 3573.8999
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T20:00:00+00:00",
+        "before": {
+          "open": 3574.0,
+          "high": 3615.19995,
+          "low": 3571.6001,
+          "close": 3602.6001
+        },
+        "after": {
+          "open": 3574.0,
+          "high": 3615.19995,
+          "low": 3571.6001,
+          "close": 3602.69995
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T21:00:00+00:00",
+        "before": {
+          "open": 3602.1001,
+          "high": 3617.80005,
+          "low": 3595.30005,
+          "close": 3617.80005
+        },
+        "after": {
+          "open": 3602.30005,
+          "high": 3617.80005,
+          "low": 3595.30005,
+          "close": 3617.80005
+        }
+      },
+      {
+        "bar_utc": "2026-11-25T23:00:00+00:00",
+        "before": {
+          "open": 3618.5,
+          "high": 3619.80005,
+          "low": 3595.6001,
+          "close": 3603.80005
+        },
+        "after": {
+          "open": 3619.80005,
+          "high": 3619.80005,
+          "low": 3595.6001,
+          "close": 3603.80005
+        }
+      },
+      {
+        "bar_utc": "2026-11-26T01:00:00+00:00",
+        "before": {
+          "open": 3590.6001,
+          "high": 3612.19995,
+          "low": 3578.80005,
+          "close": 3597.3999
+        },
+        "after": {
+          "open": 3590.1001,
+          "high": 3612.19995,
+          "low": 3578.80005,
+          "close": 3597.80005
+        }
+      },
+      {
+        "bar_utc": "2026-11-26T02:00:00+00:00",
+        "before": {
+          "open": 3597.69995,
+          "high": 3634.69995,
+          "low": 3594.6001,
+          "close": 3615.3999
+        },
+        "after": {
+          "open": 3597.6001,
+          "high": 3634.69995,
+          "low": 3594.6001,
+          "close": 3615.3999
+        }
+      },
+      {
+        "bar_utc": "2026-11-26T03:00:00+00:00",
+        "before": {
+          "open": 3615.5,
+          "high": 3618.0,
+          "low": 3601.6001,
+          "close": 3602.1001
+        },
+        "after": {
+          "open": 3615.19995,
+          "high": 3618.0,
+          "low": 3601.6001,
+          "close": 3602.1001
+        }
+      }
+    ]
   },
   "assumptions": [
     "Retrospective exploratory tests; comparing windows on the same data creates selection bias.",
