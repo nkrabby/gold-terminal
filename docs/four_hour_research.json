@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T08:00:56.933616+00:00",
+  "generated_at": "2026-12-01T08:06:56.661917+00:00",
   "status": {
-    "status": "quote predates four-hour block",
+    "status": "forecast recorded",
     "decision": {
-      "status": "quote predates four-hour block",
+      "status": "forecast recorded",
       "key": "2026-12-01T08"
     },
     "scoring": [
@@ -20,12 +20,38 @@
         "status": "pending: 19:45 candle not confirmed complete"
       }
     ],
-    "quote_captured_at": "2026-12-01T07:59:58+00:00",
+    "quote_captured_at": "2026-12-01T08:05:59+00:00",
     "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
   "entries": [
+    {
+      "key": "2026-12-01T08",
+      "issued_at": "2026-12-01T08:06:56.599575+00:00",
+      "scheduled_for": "2026-12-01T08:00:00+00:00",
+      "reference_bar_end": "2026-12-01T08:00:00+00:00",
+      "reference_close": 3650.262,
+      "reference_age_minutes": 6.92,
+      "prediction": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.5513,
+        "direction": "up",
+        "estimated_end": 3641.762,
+        "estimated_high_remaining": 3682.576,
+        "estimated_low_remaining": 3608.765,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction and endpoint disagree"
+        }
+      },
+      "outcome": null,
+      "tracking": null
+    },
     {
       "key": "2026-11-30T20",
       "issued_at": "2026-11-30T23:05:46.345440+00:00",

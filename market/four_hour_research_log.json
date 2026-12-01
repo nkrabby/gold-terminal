@@ -660,6 +660,36 @@
           "reason": "Direction probability is near neutral"
         }
       }
+    },
+    "2026-12-01T08": {
+      "issued_at": "2026-12-01T08:06:56.599575+00:00",
+      "decision": {
+        "status": "eligible",
+        "key": "2026-12-01T08",
+        "scheduled_for": "2026-12-01T08:00:00+00:00",
+        "reference_close": 3650.262,
+        "reference_bar_end": "2026-12-01T08:00:00+00:00",
+        "reference_age_minutes": 6.92,
+        "delay_minutes": 6.92,
+        "endpoint": "midnight UTC",
+        "note": "Do not backdate issuance; verify broker schedule and holiday changes."
+      },
+      "forecast": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.5513,
+        "direction": "up",
+        "estimated_end": 3641.762,
+        "estimated_high_remaining": 3682.576,
+        "estimated_low_remaining": 3608.765,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction and endpoint disagree"
+        }
+      }
     }
   },
   "outcomes": {
