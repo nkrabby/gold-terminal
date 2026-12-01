@@ -1,10 +1,9 @@
 {
-  "generated_at": "2026-12-01T08:06:56.661917+00:00",
+  "generated_at": "2026-12-01T08:16:05.287290+00:00",
   "status": {
-    "status": "forecast recorded",
+    "status": "waiting: at least four hours between actual forecast issue times",
     "decision": {
-      "status": "forecast recorded",
-      "key": "2026-12-01T08"
+      "status": "waiting: at least four hours between actual forecast issue times"
     },
     "scoring": [
       {
@@ -18,9 +17,13 @@
       {
         "key": "2026-11-27T16",
         "status": "pending: 19:45 candle not confirmed complete"
+      },
+      {
+        "key": "2026-12-01T08",
+        "status": "pending: midnight has not passed"
       }
     ],
-    "quote_captured_at": "2026-12-01T08:05:59+00:00",
+    "quote_captured_at": "2026-12-01T08:15:15+00:00",
     "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."

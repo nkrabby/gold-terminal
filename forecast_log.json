@@ -244,5 +244,32 @@
     "correct": false,
     "endpoint_error_usd": 30.96,
     "unchanged_error_usd": 16.1
+  },
+  {
+    "date": "2026-12-01",
+    "window": "morning",
+    "issued_at": "2026-12-01T08:16:28Z",
+    "feature_cutoff_utc": "08:00",
+    "model": "intraday-v4",
+    "anchor": "latest available completed hourly close at cutoff",
+    "reference_bar_end": "2026-12-01T08:00:00+00:00",
+    "reference_age_minutes": 16.5,
+    "source_quote_time": "2026-12-01T08:06:19+00:00",
+    "source_quote_age_minutes": 10.2,
+    "training_n": 598,
+    "p_up": 0.531,
+    "direction": "up",
+    "start_price": 3676.2,
+    "predicted_return_pct": -0.0336,
+    "estimated_end": 3674.96,
+    "historical_range": [
+      3635.08,
+      3718.09
+    ],
+    "estimated_window_high": 3704.14,
+    "estimated_window_low": 3646.46,
+    "baseline_high": 3696.67,
+    "baseline_low": 3655.32,
+    "actual": null
   }
 ]

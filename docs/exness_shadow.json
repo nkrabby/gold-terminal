@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T08:06:58Z",
+  "generated_at": "2026-12-01T08:16:06Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated; fresh",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "status": "forecast recorded",
+      "status": "already recorded",
       "history_days": 213,
       "validation": {
         "n": 43,
@@ -267,10 +267,10 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-01T08:05:59Z",
-    "quote_age_seconds_at_run": 59,
-    "bid": 3647.657,
-    "ask": 3647.797,
+    "captured_at": "2026-12-01T08:15:15Z",
+    "quote_age_seconds_at_run": 51,
+    "bid": 3643.696,
+    "ask": 3643.836,
     "fresh_at_run": true,
     "history_rows": 5000
   }
