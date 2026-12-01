@@ -196,7 +196,11 @@
     "estimated_window_low": 3618.21,
     "baseline_high": 3671.48,
     "baseline_low": 3624.24,
-    "actual": null
+    "actual": "down",
+    "actual_end": 3597.285,
+    "correct": true,
+    "actual_window_high": 3677.375,
+    "actual_window_low": 3596.882
   },
   {
     "model": "exness-shadow-v1",
@@ -221,6 +225,10 @@
     "estimated_window_low": 3632.68,
     "baseline_high": 3679.26,
     "baseline_low": 3640.1,
-    "actual": null
+    "actual": "down",
+    "actual_end": 3597.285,
+    "correct": true,
+    "actual_window_high": 3669.546,
+    "actual_window_low": 3596.882
   }
 ]
