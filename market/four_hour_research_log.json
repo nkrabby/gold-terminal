@@ -766,6 +766,22 @@
       "nominal_endpoint": "2026-11-27T00:00:00+00:00",
       "confirmed_at": "2026-11-27T00:12:35.816520+00:00",
       "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-11-30T12": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3619.895,
+      "bar_open": "2026-11-30T23:45:00+00:00",
+      "nominal_endpoint": "2026-12-01T00:00:00+00:00",
+      "confirmed_at": "2026-12-01T00:16:02.615057+00:00",
+      "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-11-30T20": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3619.895,
+      "bar_open": "2026-11-30T23:45:00+00:00",
+      "nominal_endpoint": "2026-12-01T00:00:00+00:00",
+      "confirmed_at": "2026-12-01T00:16:02.615057+00:00",
+      "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
     }
   }
 }
