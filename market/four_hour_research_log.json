@@ -774,6 +774,36 @@
           "note": "Uncalibrated volatility rules, not a trade signal."
         }
       }
+    },
+    "2026-12-02T08": {
+      "issued_at": "2026-12-02T09:53:49.062262+00:00",
+      "decision": {
+        "status": "eligible",
+        "key": "2026-12-02T08",
+        "scheduled_for": "2026-12-02T08:00:00+00:00",
+        "reference_close": 3624.815,
+        "reference_bar_end": "2026-12-02T09:45:00+00:00",
+        "reference_age_minutes": 8.8,
+        "delay_minutes": 113.8,
+        "endpoint": "midnight UTC",
+        "note": "Do not backdate issuance; verify broker schedule and holiday changes."
+      },
+      "forecast": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.5104,
+        "direction": "up",
+        "estimated_end": 3620.832,
+        "estimated_high_remaining": 3654.028,
+        "estimated_low_remaining": 3592.032,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction probability is near neutral"
+        }
+      }
     }
   },
   "outcomes": {
@@ -895,6 +925,30 @@
       "bar_open": "2026-11-30T23:45:00+00:00",
       "nominal_endpoint": "2026-12-01T00:00:00+00:00",
       "confirmed_at": "2026-12-01T00:16:02.615057+00:00",
+      "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-12-01T08": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3595.259,
+      "bar_open": "2026-12-01T23:45:00+00:00",
+      "nominal_endpoint": "2026-12-02T00:00:00+00:00",
+      "confirmed_at": "2026-12-02T09:53:48.272197+00:00",
+      "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-12-01T12": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3595.259,
+      "bar_open": "2026-12-01T23:45:00+00:00",
+      "nominal_endpoint": "2026-12-02T00:00:00+00:00",
+      "confirmed_at": "2026-12-02T09:53:48.272197+00:00",
+      "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-12-01T16": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3595.259,
+      "bar_open": "2026-12-01T23:45:00+00:00",
+      "nominal_endpoint": "2026-12-02T00:00:00+00:00",
+      "confirmed_at": "2026-12-02T09:53:48.272197+00:00",
       "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
     }
   }
