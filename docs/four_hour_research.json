@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T17:33:52.639711+00:00",
+  "generated_at": "2026-12-02T18:18:02.763571+00:00",
   "status": {
-    "status": "waiting: at least four hours between actual forecast issue times",
+    "status": "fresh validated market snapshot required",
     "decision": {
-      "status": "waiting: at least four hours between actual forecast issue times"
+      "status": "fresh validated market snapshot required"
     },
     "scoring": [
       {
@@ -27,7 +27,7 @@
         "status": "pending: midnight has not passed"
       }
     ],
-    "quote_captured_at": "2026-12-02T17:27:19+00:00",
+    "quote_captured_at": "2026-12-02T18:13:29+00:00",
     "snapshot_fresh": false,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."

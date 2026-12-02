@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:33:53Z",
+  "generated_at": "2026-12-02T18:18:03Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
   "windows": {
@@ -325,10 +325,10 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-02T17:27:19Z",
-    "quote_age_seconds_at_run": 395,
-    "bid": 3644.606,
-    "ask": 3644.746,
+    "captured_at": "2026-12-02T18:13:29Z",
+    "quote_age_seconds_at_run": 275,
+    "bid": 3655.117,
+    "ask": 3655.257,
     "fresh_at_run": false,
     "history_rows": 5000
   }
