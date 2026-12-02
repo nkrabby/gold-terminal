@@ -448,16 +448,10 @@
       "open": 3665.5,
       "high": 3706.0,
       "low": 3655.80005,
-      "close": 3690.3999
+      "close": 3686.30005
     }
   },
   "runs": [
-    {
-      "retrieved_at": "2026-11-30T22:07:40.964854+00:00",
-      "compared_bars": 75,
-      "revised_bars": 0,
-      "revisions": []
-    },
     {
       "retrieved_at": "2026-11-30T23:06:21.635052+00:00",
       "compared_bars": 75,
@@ -13013,6 +13007,28 @@
       "compared_bars": 74,
       "revised_bars": 0,
       "revisions": []
+    },
+    {
+      "retrieved_at": "2026-12-02T14:16:21.945395+00:00",
+      "compared_bars": 75,
+      "revised_bars": 1,
+      "revisions": [
+        {
+          "bar_utc": "2026-12-02T13:00:00+00:00",
+          "before": {
+            "open": 3665.5,
+            "high": 3706.0,
+            "low": 3655.80005,
+            "close": 3690.3999
+          },
+          "after": {
+            "open": 3665.5,
+            "high": 3706.0,
+            "low": 3655.80005,
+            "close": 3686.30005
+          }
+        }
+      ]
     }
   ]
 }
