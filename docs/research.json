@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:16:21.945395+00:00",
+  "generated_at": "2026-12-02T14:31:26.970039+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -130,61 +130,45 @@
     "silver": {
       "symbol": "SI=F",
       "rows": 13734,
-      "latest_bar_start_utc": "2026-12-02T14:06:19+00:00",
-      "regular_market_time_utc": "2026-12-02T14:06:19+00:00"
+      "latest_bar_start_utc": "2026-12-02T14:21:23+00:00",
+      "regular_market_time_utc": "2026-12-02T14:21:23+00:00"
     },
     "oil": {
       "symbol": "CL=F",
       "rows": 13578,
-      "latest_bar_start_utc": "2026-12-02T14:06:20+00:00",
-      "regular_market_time_utc": "2026-12-02T14:06:20+00:00"
+      "latest_bar_start_utc": "2026-12-02T14:21:26+00:00",
+      "regular_market_time_utc": "2026-12-02T14:21:26+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
       "rows": 14295,
-      "latest_bar_start_utc": "2026-12-02T14:06:20+00:00",
-      "regular_market_time_utc": "2026-12-02T14:06:20+00:00"
+      "latest_bar_start_utc": "2026-12-02T14:21:25+00:00",
+      "regular_market_time_utc": "2026-12-02T14:21:25+00:00"
     },
     "copper": {
       "symbol": "HG=F",
       "rows": 13728,
-      "latest_bar_start_utc": "2026-12-02T14:06:20+00:00",
-      "regular_market_time_utc": "2026-12-02T14:06:20+00:00"
+      "latest_bar_start_utc": "2026-12-02T14:21:20+00:00",
+      "regular_market_time_utc": "2026-12-02T14:21:20+00:00"
     },
     "yield": {
       "symbol": "^TNX",
       "rows": 4184,
-      "latest_bar_start_utc": "2026-12-02T14:01:14+00:00",
-      "regular_market_time_utc": "2026-12-02T14:01:14+00:00"
+      "latest_bar_start_utc": "2026-12-02T14:16:24+00:00",
+      "regular_market_time_utc": "2026-12-02T14:16:24+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
-      "rows": 5081,
-      "latest_bar_start_utc": "2026-12-01T21:00:00+00:00",
-      "regular_market_time_utc": "2026-12-01T21:50:35+00:00"
+      "rows": 5074,
+      "latest_bar_start_utc": "2026-12-02T14:30:00+00:00",
+      "regular_market_time_utc": "2026-12-02T14:31:27+00:00"
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-02T14:16:21.945395+00:00",
+    "retrieved_at": "2026-12-02T14:31:26.970039+00:00",
     "compared_bars": 75,
-    "revised_bars": 1,
-    "revisions": [
-      {
-        "bar_utc": "2026-12-02T13:00:00+00:00",
-        "before": {
-          "open": 3665.5,
-          "high": 3706.0,
-          "low": 3655.80005,
-          "close": 3690.3999
-        },
-        "after": {
-          "open": 3665.5,
-          "high": 3706.0,
-          "low": 3655.80005,
-          "close": 3686.30005
-        }
-      }
-    ]
+    "revised_bars": 0,
+    "revisions": []
   },
   "assumptions": [
     "Retrospective exploratory tests; comparing windows on the same data creates selection bias.",
