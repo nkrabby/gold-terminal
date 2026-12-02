@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:46:11.702320+00:00",
+  "generated_at": "2026-12-02T14:01:32.574283+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -130,32 +130,32 @@
     "silver": {
       "symbol": "SI=F",
       "rows": 13733,
-      "latest_bar_start_utc": "2026-12-02T13:36:03+00:00",
-      "regular_market_time_utc": "2026-12-02T13:36:03+00:00"
+      "latest_bar_start_utc": "2026-12-02T13:51:29+00:00",
+      "regular_market_time_utc": "2026-12-02T13:51:29+00:00"
     },
     "oil": {
       "symbol": "CL=F",
       "rows": 13577,
-      "latest_bar_start_utc": "2026-12-02T13:36:07+00:00",
-      "regular_market_time_utc": "2026-12-02T13:36:07+00:00"
+      "latest_bar_start_utc": "2026-12-02T13:51:29+00:00",
+      "regular_market_time_utc": "2026-12-02T13:51:29+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
       "rows": 14294,
-      "latest_bar_start_utc": "2026-12-02T13:36:10+00:00",
-      "regular_market_time_utc": "2026-12-02T13:36:10+00:00"
+      "latest_bar_start_utc": "2026-12-02T13:51:31+00:00",
+      "regular_market_time_utc": "2026-12-02T13:51:31+00:00"
     },
     "copper": {
       "symbol": "HG=F",
       "rows": 13727,
-      "latest_bar_start_utc": "2026-12-02T13:36:10+00:00",
-      "regular_market_time_utc": "2026-12-02T13:36:10+00:00"
+      "latest_bar_start_utc": "2026-12-02T13:51:31+00:00",
+      "regular_market_time_utc": "2026-12-02T13:51:31+00:00"
     },
     "yield": {
       "symbol": "^TNX",
       "rows": 4184,
-      "latest_bar_start_utc": "2026-12-02T13:31:04+00:00",
-      "regular_market_time_utc": "2026-12-02T13:31:04+00:00"
+      "latest_bar_start_utc": "2026-12-02T13:46:24+00:00",
+      "regular_market_time_utc": "2026-12-02T13:46:24+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
@@ -165,8 +165,8 @@
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-02T13:46:11.702320+00:00",
-    "compared_bars": 75,
+    "retrieved_at": "2026-12-02T14:01:32.574283+00:00",
+    "compared_bars": 74,
     "revised_bars": 0,
     "revisions": []
   },
