@@ -453,12 +453,6 @@
   },
   "runs": [
     {
-      "retrieved_at": "2026-12-01T08:01:23.597371+00:00",
-      "compared_bars": 73,
-      "revised_bars": 0,
-      "revisions": []
-    },
-    {
       "retrieved_at": "2026-12-01T08:07:33.245073+00:00",
       "compared_bars": 74,
       "revised_bars": 50,
@@ -12425,6 +12419,12 @@
     {
       "retrieved_at": "2026-12-02T23:24:27.269832+00:00",
       "compared_bars": 74,
+      "revised_bars": 0,
+      "revisions": []
+    },
+    {
+      "retrieved_at": "2026-12-02T23:29:57.542314+00:00",
+      "compared_bars": 75,
       "revised_bars": 0,
       "revisions": []
     }
