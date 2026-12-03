@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-03T13:23:53Z",
+  "generated_at": "2026-12-03T13:54:12Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
-  "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
+  "status": "Data validated; fresh",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
       "status": "missed: no forecast recorded before the cutoff",
-      "history_days": 214,
+      "history_days": 213,
       "validation": {
         "n": 43,
         "accuracy": 0.6279,
         "always_up": 0.3488,
         "always_down": 0.6512,
-        "brier": 0.2398,
-        "endpoint_mae_usd": 30.41,
+        "brier": 0.2413,
+        "endpoint_mae_usd": 30.44,
         "unchanged_price_mae_usd": 29.97,
         "historical_range_coverage": 0.8372,
         "holdout_start": "2026-10-05",
@@ -24,24 +24,24 @@
         "n": 43,
         "first_date": "2026-10-05",
         "last_date": "2026-12-02",
-        "high_mae": 18.85,
-        "high_baseline_mae": 15.01,
-        "low_mae": 23.23,
-        "low_baseline_mae": 23.25
+        "high_mae": 18.89,
+        "high_baseline_mae": 14.96,
+        "low_mae": 23.27,
+        "low_baseline_mae": 23.24
       }
     },
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
       "status": "missed: no forecast recorded before the cutoff",
-      "history_days": 214,
+      "history_days": 213,
       "validation": {
         "n": 43,
-        "accuracy": 0.4186,
+        "accuracy": 0.3721,
         "always_up": 0.3488,
         "always_down": 0.6512,
-        "brier": 0.2855,
-        "endpoint_mae_usd": 22.97,
+        "brier": 0.285,
+        "endpoint_mae_usd": 22.99,
         "unchanged_price_mae_usd": 23.05,
         "historical_range_coverage": 0.814,
         "holdout_start": "2026-10-05",
@@ -51,10 +51,10 @@
         "n": 43,
         "first_date": "2026-10-05",
         "last_date": "2026-12-02",
-        "high_mae": 16.54,
-        "high_baseline_mae": 13.32,
+        "high_mae": 16.46,
+        "high_baseline_mae": 13.27,
         "low_mae": 19.78,
-        "low_baseline_mae": 20.18
+        "low_baseline_mae": 20.21
       }
     }
   },
@@ -329,11 +329,11 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-02T23:22:53Z",
-    "quote_age_seconds_at_run": 50461,
-    "bid": 3655.959,
-    "ask": 3656.099,
-    "fresh_at_run": false,
+    "captured_at": "2026-12-03T13:53:24Z",
+    "quote_age_seconds_at_run": 48,
+    "bid": 3759.2,
+    "ask": 3759.34,
+    "fresh_at_run": true,
     "history_rows": 5000
   }
 }

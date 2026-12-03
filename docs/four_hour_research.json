@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-03T13:23:52.977722+00:00",
+  "generated_at": "2026-12-03T13:54:11.364908+00:00",
   "status": {
-    "status": "fresh validated market snapshot required",
+    "status": "forecast recorded",
     "decision": {
-      "status": "fresh validated market snapshot required"
+      "status": "forecast recorded",
+      "key": "2026-12-03T12"
     },
     "scoring": [
       {
@@ -20,23 +21,49 @@
       },
       {
         "key": "2026-12-02T08",
-        "status": "pending: 23:45 candle not confirmed complete"
+        "status": "outcome recorded"
       },
       {
         "key": "2026-12-02T12",
-        "status": "pending: 23:45 candle not confirmed complete"
+        "status": "outcome recorded"
       },
       {
         "key": "2026-12-02T20",
-        "status": "pending: 23:45 candle not confirmed complete"
+        "status": "outcome recorded"
       }
     ],
-    "quote_captured_at": "2026-12-02T23:22:53+00:00",
-    "snapshot_fresh": false,
+    "quote_captured_at": "2026-12-03T13:53:24+00:00",
+    "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
   "entries": [
+    {
+      "key": "2026-12-03T12",
+      "issued_at": "2026-12-03T13:54:11.334974+00:00",
+      "scheduled_for": "2026-12-03T12:00:00+00:00",
+      "reference_bar_end": "2026-12-03T13:45:00+00:00",
+      "reference_close": 3761.278,
+      "reference_age_minutes": 9.18,
+      "prediction": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.4966,
+        "direction": "down",
+        "estimated_end": 3770.223,
+        "estimated_high_remaining": 3795.386,
+        "estimated_low_remaining": 3732.005,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction probability is near neutral"
+        }
+      },
+      "outcome": null,
+      "tracking": null
+    },
     {
       "key": "2026-12-02T20",
       "issued_at": "2026-12-02T20:39:42.379238+00:00",
@@ -60,7 +87,14 @@
           "reason": "Direction probability is near neutral"
         }
       },
-      "outcome": null,
+      "outcome": {
+        "status": "confirmed chart-candle proxy",
+        "price": 3642.252,
+        "bar_open": "2026-12-02T23:45:00+00:00",
+        "nominal_endpoint": "2026-12-03T00:00:00+00:00",
+        "confirmed_at": "2026-12-03T13:54:10.891194+00:00",
+        "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+      },
       "tracking": null
     },
     {
@@ -98,7 +132,14 @@
           "note": "Uncalibrated volatility rules, not a trade signal."
         }
       },
-      "outcome": null,
+      "outcome": {
+        "status": "confirmed chart-candle proxy",
+        "price": 3642.252,
+        "bar_open": "2026-12-02T23:45:00+00:00",
+        "nominal_endpoint": "2026-12-03T00:00:00+00:00",
+        "confirmed_at": "2026-12-03T13:54:10.891194+00:00",
+        "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+      },
       "tracking": {
         "aggressive": {
           "status": "level reached before zone; scenario expired",
@@ -133,7 +174,14 @@
           "reason": "Direction probability is near neutral"
         }
       },
-      "outcome": null,
+      "outcome": {
+        "status": "confirmed chart-candle proxy",
+        "price": 3642.252,
+        "bar_open": "2026-12-02T23:45:00+00:00",
+        "nominal_endpoint": "2026-12-03T00:00:00+00:00",
+        "confirmed_at": "2026-12-03T13:54:10.891194+00:00",
+        "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+      },
       "tracking": null
     },
     {
