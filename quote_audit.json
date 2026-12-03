@@ -561,28 +561,6 @@
   },
   "runs": [
     {
-      "retrieved_at": "2026-12-01T17:16:43.359671+00:00",
-      "compared_bars": 75,
-      "revised_bars": 1,
-      "revisions": [
-        {
-          "bar_utc": "2026-12-01T16:00:00+00:00",
-          "before": {
-            "open": 3630.30005,
-            "high": 3637.19995,
-            "low": 3622.3999,
-            "close": 3631.6001
-          },
-          "after": {
-            "open": 3630.30005,
-            "high": 3637.5,
-            "low": 3622.3999,
-            "close": 3635.69995
-          }
-        }
-      ]
-    },
-    {
       "retrieved_at": "2026-12-01T17:31:35.137589+00:00",
       "compared_bars": 75,
       "revised_bars": 0,
@@ -15447,6 +15425,12 @@
     },
     {
       "retrieved_at": "2026-12-03T23:34:09.767190+00:00",
+      "compared_bars": 93,
+      "revised_bars": 0,
+      "revisions": []
+    },
+    {
+      "retrieved_at": "2026-12-03T23:49:45.897753+00:00",
       "compared_bars": 93,
       "revised_bars": 0,
       "revisions": []
