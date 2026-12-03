@@ -399,5 +399,32 @@
     "baseline_high": 3709.64,
     "baseline_low": 3668.07,
     "actual": null
+  },
+  {
+    "date": "2026-12-03",
+    "window": "afternoon",
+    "issued_at": "2026-12-03T13:24:16Z",
+    "feature_cutoff_utc": "13:00",
+    "model": "intraday-v4",
+    "anchor": "latest available completed hourly close at cutoff",
+    "reference_bar_end": "2026-12-03T13:00:00+00:00",
+    "reference_age_minutes": 24.3,
+    "source_quote_time": "2026-12-03T13:14:05+00:00",
+    "source_quote_age_minutes": 10.2,
+    "training_n": 598,
+    "p_up": 0.5664,
+    "direction": "up",
+    "start_price": 3780.5,
+    "predicted_return_pct": 0.2798,
+    "estimated_end": 3791.08,
+    "historical_range": [
+      3746.15,
+      3812.94
+    ],
+    "estimated_window_high": 3812.28,
+    "estimated_window_low": 3746.19,
+    "baseline_high": 3796.47,
+    "baseline_low": 3761.93,
+    "actual": null
   }
 ]
