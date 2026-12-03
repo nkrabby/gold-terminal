@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T23:29:22.846594+00:00",
+  "generated_at": "2026-12-03T01:23:43.760684+00:00",
   "status": {
-    "status": "waiting: at least four hours between actual forecast issue times",
+    "status": "fresh validated market snapshot required",
     "decision": {
-      "status": "waiting: at least four hours between actual forecast issue times"
+      "status": "fresh validated market snapshot required"
     },
     "scoring": [
       {
@@ -20,15 +20,15 @@
       },
       {
         "key": "2026-12-02T08",
-        "status": "pending: midnight has not passed"
+        "status": "pending: 23:45 candle not confirmed complete"
       },
       {
         "key": "2026-12-02T12",
-        "status": "pending: midnight has not passed"
+        "status": "pending: 23:45 candle not confirmed complete"
       },
       {
         "key": "2026-12-02T20",
-        "status": "pending: midnight has not passed"
+        "status": "pending: 23:45 candle not confirmed complete"
       }
     ],
     "quote_captured_at": "2026-12-02T23:22:53+00:00",
