@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-03T21:52:13.045541+00:00",
+  "generated_at": "2026-12-03T23:02:32.462782+00:00",
   "status": {
-    "status": "waiting: at least four hours between actual forecast issue times",
+    "status": "forecast recorded",
     "decision": {
-      "status": "waiting: at least four hours between actual forecast issue times"
+      "status": "forecast recorded",
+      "key": "2026-12-03T20"
     },
     "scoring": [
       {
@@ -27,12 +28,38 @@
         "status": "pending: midnight has not passed"
       }
     ],
-    "quote_captured_at": "2026-12-03T21:51:11+00:00",
+    "quote_captured_at": "2026-12-03T23:01:37+00:00",
     "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
   "entries": [
+    {
+      "key": "2026-12-03T20",
+      "issued_at": "2026-12-03T23:02:32.401636+00:00",
+      "scheduled_for": "2026-12-03T20:00:00+00:00",
+      "reference_bar_end": "2026-12-03T21:45:00+00:00",
+      "reference_close": 3730.809,
+      "reference_age_minutes": 77.52,
+      "prediction": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.4668,
+        "direction": "down",
+        "estimated_end": 3727.443,
+        "estimated_high_remaining": 3735.699,
+        "estimated_low_remaining": 3720.913,
+        "training_days": 87,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": false,
+          "reason": "Direction probability is near neutral"
+        }
+      },
+      "outcome": null,
+      "tracking": null
+    },
     {
       "key": "2026-12-03T16",
       "issued_at": "2026-12-03T18:03:57.676004+00:00",
