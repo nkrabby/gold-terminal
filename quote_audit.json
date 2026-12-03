@@ -514,16 +514,10 @@
       "open": 3775.19995,
       "high": 3796.0,
       "low": 3760.6001,
-      "close": 3790.1001
+      "close": 3788.1001
     }
   },
   "runs": [
-    {
-      "retrieved_at": "2026-12-01T10:46:42.432038+00:00",
-      "compared_bars": 75,
-      "revised_bars": 0,
-      "revisions": []
-    },
     {
       "retrieved_at": "2026-12-01T11:01:26.860702+00:00",
       "compared_bars": 74,
@@ -14220,6 +14214,28 @@
       "compared_bars": 85,
       "revised_bars": 0,
       "revisions": []
+    },
+    {
+      "retrieved_at": "2026-12-03T15:16:48.200064+00:00",
+      "compared_bars": 86,
+      "revised_bars": 1,
+      "revisions": [
+        {
+          "bar_utc": "2026-12-03T14:00:00+00:00",
+          "before": {
+            "open": 3775.19995,
+            "high": 3796.0,
+            "low": 3760.6001,
+            "close": 3790.1001
+          },
+          "after": {
+            "open": 3775.19995,
+            "high": 3796.0,
+            "low": 3760.6001,
+            "close": 3788.1001
+          }
+        }
+      ]
     }
   ]
 }
