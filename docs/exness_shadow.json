@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:54:12Z",
+  "generated_at": "2026-12-03T14:01:02Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated; fresh",
   "windows": {
@@ -329,10 +329,10 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-03T13:53:24Z",
+    "captured_at": "2026-12-03T14:00:14Z",
     "quote_age_seconds_at_run": 48,
-    "bid": 3759.2,
-    "ask": 3759.34,
+    "bid": 3749.213,
+    "ask": 3749.353,
     "fresh_at_run": true,
     "history_rows": 5000
   }
