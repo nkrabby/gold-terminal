@@ -259,5 +259,30 @@
     "correct": false,
     "actual_window_high": 3680.039,
     "actual_window_low": 3630.411
+  },
+  {
+    "model": "exness-shadow-v1",
+    "date": "2026-12-04",
+    "window": "afternoon",
+    "issued_at": "2026-12-04T13:07:02Z",
+    "source_captured_at": "2026-12-04T13:05:58Z",
+    "quote_bid_at_capture": 3640.098,
+    "quote_ask_at_capture": 3640.238,
+    "anchor": "previous completed broker H1 close",
+    "training_n": 213,
+    "p_up": 0.4053,
+    "direction": "down",
+    "start_price": 3649.13,
+    "predicted_return_pct": -0.2191,
+    "estimated_end": 3641.14,
+    "historical_range": [
+      3603.85,
+      3685.18
+    ],
+    "estimated_window_high": 3676.26,
+    "estimated_window_low": 3605.08,
+    "baseline_high": 3665.17,
+    "baseline_low": 3626.21,
+    "actual": null
   }
 ]
