@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:07:24.280351+00:00",
+  "generated_at": "2026-12-04T13:11:32.360404+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -67,29 +67,29 @@
       "start_utc": "08:00",
       "end_utc": "13:00",
       "n": 115,
-      "start_date": "2026-06-11",
-      "end_date": "2026-12-03",
-      "always_up": 0.487,
-      "always_down": 0.513,
+      "start_date": "2026-06-12",
+      "end_date": "2026-12-04",
+      "always_up": 0.4957,
+      "always_down": 0.5043,
       "models": {
         "gold": {
-          "accuracy": 0.487,
-          "brier": 0.2575,
-          "mean_gross_usd_per_oz": -1.88,
+          "accuracy": 0.4783,
+          "brier": 0.2596,
+          "mean_gross_usd_per_oz": -2.23,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -2.88,
-            "3": -4.88,
-            "5": -6.88
+            "1": -3.23,
+            "3": -5.23,
+            "5": -7.23
           }
         },
         "macro": {
-          "accuracy": 0.4522,
-          "brier": 0.2641,
-          "mean_gross_usd_per_oz": 0.67,
+          "accuracy": 0.4435,
+          "brier": 0.267,
+          "mean_gross_usd_per_oz": 0.33,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -0.33,
-            "3": -2.33,
-            "5": -4.33
+            "1": -0.67,
+            "3": -2.67,
+            "5": -4.67
           }
         }
       }
@@ -129,27 +129,27 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13689,
-      "latest_bar_start_utc": "2026-12-04T12:57:18+00:00",
-      "regular_market_time_utc": "2026-12-04T12:57:18+00:00"
+      "rows": 13690,
+      "latest_bar_start_utc": "2026-12-04T13:01:27+00:00",
+      "regular_market_time_utc": "2026-12-04T13:01:27+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13534,
-      "latest_bar_start_utc": "2026-12-04T12:57:21+00:00",
-      "regular_market_time_utc": "2026-12-04T12:57:21+00:00"
+      "rows": 13535,
+      "latest_bar_start_utc": "2026-12-04T13:01:31+00:00",
+      "regular_market_time_utc": "2026-12-04T13:01:31+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14251,
-      "latest_bar_start_utc": "2026-12-04T12:57:22+00:00",
-      "regular_market_time_utc": "2026-12-04T12:57:22+00:00"
+      "rows": 14252,
+      "latest_bar_start_utc": "2026-12-04T13:01:31+00:00",
+      "regular_market_time_utc": "2026-12-04T13:01:31+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13686,
-      "latest_bar_start_utc": "2026-12-04T12:57:00+00:00",
-      "regular_market_time_utc": "2026-12-04T12:57:00+00:00"
+      "rows": 13687,
+      "latest_bar_start_utc": "2026-12-04T13:01:29+00:00",
+      "regular_market_time_utc": "2026-12-04T13:01:29+00:00"
     },
     "yield": {
       "symbol": "^TNX",
@@ -165,26 +165,10 @@
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-04T13:07:24.280351+00:00",
+    "retrieved_at": "2026-12-04T13:11:32.360404+00:00",
     "compared_bars": 107,
-    "revised_bars": 1,
-    "revisions": [
-      {
-        "bar_utc": "2026-12-04T12:00:00+00:00",
-        "before": {
-          "open": 3679.19995,
-          "high": 3681.8999,
-          "low": 3666.80005,
-          "close": 3673.69995
-        },
-        "after": {
-          "open": 3679.19995,
-          "high": 3681.8999,
-          "low": 3666.80005,
-          "close": 3672.1001
-        }
-      }
-    ]
+    "revised_bars": 0,
+    "revisions": []
   },
   "assumptions": [
     "Retrospective exploratory tests; comparing windows on the same data creates selection bias.",
