@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:30:43.942498+00:00",
+  "generated_at": "2026-12-04T11:46:15.401784+00:00",
   "status": {
     "status": "waiting: at least four hours between actual forecast issue times",
     "decision": {
@@ -23,7 +23,7 @@
         "status": "pending: Friday 20:00 has not passed"
       }
     ],
-    "quote_captured_at": "2026-12-04T11:29:58+00:00",
+    "quote_captured_at": "2026-12-04T11:45:18+00:00",
     "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
