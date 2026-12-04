@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T23:49:12Z",
+  "generated_at": "2026-12-04T00:04:02Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated; fresh",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "status": "missed: no forecast recorded before the cutoff",
+      "status": "not recorded for today",
       "history_days": 214,
       "validation": {
         "n": 43,
@@ -33,7 +33,7 @@
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "status": "missed: no forecast recorded before the cutoff",
+      "status": "not recorded for today",
       "history_days": 214,
       "validation": {
         "n": 43,
@@ -329,10 +329,10 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-03T23:48:18Z",
-    "quote_age_seconds_at_run": 55,
-    "bid": 3729.811,
-    "ask": 3729.951,
+    "captured_at": "2026-12-04T00:03:04Z",
+    "quote_age_seconds_at_run": 58,
+    "bid": 3732.786,
+    "ask": 3732.926,
     "fresh_at_run": true,
     "history_rows": 5000
   }
