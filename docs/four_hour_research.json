@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:56:59.622042+00:00",
+  "generated_at": "2026-12-04T20:40:24.261881+00:00",
   "status": {
     "status": "fresh validated market snapshot required",
     "decision": {
@@ -20,11 +20,11 @@
       },
       {
         "key": "2026-12-04T08",
-        "status": "pending: Friday 20:00 has not passed"
+        "status": "pending: 19:45 candle not confirmed complete"
       },
       {
         "key": "2026-12-04T12",
-        "status": "pending: Friday 20:00 has not passed"
+        "status": "pending: 19:45 candle not confirmed complete"
       }
     ],
     "quote_captured_at": "2026-12-04T14:15:08+00:00",
