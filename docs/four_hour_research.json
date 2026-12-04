@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T06:41:13.668234+00:00",
+  "generated_at": "2026-12-04T06:50:49.088474+00:00",
   "status": {
-    "status": "fresh validated market snapshot required",
+    "status": "before first update",
     "decision": {
-      "status": "fresh validated market snapshot required"
+      "status": "before first update"
     },
     "scoring": [
       {
@@ -19,8 +19,8 @@
         "status": "pending: 19:45 candle not confirmed complete"
       }
     ],
-    "quote_captured_at": "2026-12-04T06:19:09+00:00",
-    "snapshot_fresh": false,
+    "quote_captured_at": "2026-12-04T06:49:56+00:00",
+    "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
