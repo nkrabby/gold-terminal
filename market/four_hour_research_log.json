@@ -978,6 +978,48 @@
           "reason": "Direction probability is near neutral"
         }
       }
+    },
+    "2026-12-04T08": {
+      "issued_at": "2026-12-04T08:25:23.789756+00:00",
+      "decision": {
+        "status": "eligible",
+        "key": "2026-12-04T08",
+        "scheduled_for": "2026-12-04T08:00:00+00:00",
+        "reference_close": 3634.901,
+        "reference_bar_end": "2026-12-04T07:45:00+00:00",
+        "reference_age_minutes": 40.38,
+        "delay_minutes": 25.38,
+        "endpoint": "20:00 UTC Friday",
+        "note": "Do not backdate issuance; verify broker schedule and holiday changes."
+      },
+      "forecast": {
+        "model": "gold-only-friday-20-v1",
+        "p_up": 0.4053,
+        "direction": "down",
+        "estimated_end": 3623.478,
+        "estimated_high_remaining": 3664.756,
+        "estimated_low_remaining": 3594.171,
+        "training_days": 85,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Friday 20:00 UTC endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": true,
+          "side": "down",
+          "atr_m15": 9.728,
+          "aggressive_zone": [
+            3637.333,
+            3639.765
+          ],
+          "conservative_zone": [
+            3642.197,
+            3644.629
+          ],
+          "invalidation": 3649.493,
+          "target": 3623.478,
+          "note": "Uncalibrated volatility rules, not a trade signal."
+        }
+      }
     }
   },
   "outcomes": {
