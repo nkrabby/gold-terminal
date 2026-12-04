@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T10:29:02Z",
+  "generated_at": "2026-12-04T10:38:44Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
-  "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
+  "status": "Data validated; fresh",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
       "status": "missed: no forecast recorded before the cutoff",
-      "history_days": 214,
+      "history_days": 213,
       "validation": {
         "n": 43,
         "accuracy": 0.6047,
         "always_up": 0.3721,
         "always_down": 0.6279,
-        "brier": 0.2443,
-        "endpoint_mae_usd": 32.25,
+        "brier": 0.2445,
+        "endpoint_mae_usd": 31.81,
         "unchanged_price_mae_usd": 31.44,
         "historical_range_coverage": 0.814,
         "holdout_start": "2026-10-06",
@@ -24,10 +24,10 @@
         "n": 43,
         "first_date": "2026-10-06",
         "last_date": "2026-12-03",
-        "high_mae": 20.7,
-        "high_baseline_mae": 16.76,
-        "low_mae": 23.61,
-        "low_baseline_mae": 23.29
+        "high_mae": 20.73,
+        "high_baseline_mae": 16.79,
+        "low_mae": 23.37,
+        "low_baseline_mae": 23.3
       }
     },
     "afternoon": {
@@ -329,11 +329,11 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-04T08:24:36Z",
-    "quote_age_seconds_at_run": 7467,
-    "bid": 3645.01,
-    "ask": 3645.15,
-    "fresh_at_run": false,
+    "captured_at": "2026-12-04T10:37:58Z",
+    "quote_age_seconds_at_run": 47,
+    "bid": 3643.129,
+    "ask": 3643.269,
+    "fresh_at_run": true,
     "history_rows": 5000
   }
 }
