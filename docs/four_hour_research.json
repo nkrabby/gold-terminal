@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:03:38.366093+00:00",
+  "generated_at": "2026-12-04T02:17:11.641087+00:00",
   "status": {
     "status": "waiting: at least four hours between actual forecast issue times",
     "decision": {
@@ -19,7 +19,7 @@
         "status": "pending: 19:45 candle not confirmed complete"
       }
     ],
-    "quote_captured_at": "2026-12-04T02:02:46+00:00",
+    "quote_captured_at": "2026-12-04T02:16:23+00:00",
     "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
