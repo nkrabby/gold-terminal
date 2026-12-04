@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T07:46:01Z",
+  "generated_at": "2026-12-04T08:06:28Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
-  "status": "Data validated; fresh",
+  "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "status": "not recorded for today",
+      "status": "not recorded: Exness snapshot is stale or inactive",
       "history_days": 214,
       "validation": {
         "n": 43,
@@ -330,10 +330,10 @@
   "source": {
     "symbol": "XAUUSD",
     "captured_at": "2026-12-04T07:45:12Z",
-    "quote_age_seconds_at_run": 49,
+    "quote_age_seconds_at_run": 1277,
     "bid": 3638.012,
     "ask": 3638.152,
-    "fresh_at_run": true,
+    "fresh_at_run": false,
     "history_rows": 5000
   }
 }
