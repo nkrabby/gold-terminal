@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:27:04.707113+00:00",
+  "generated_at": "2026-12-07T14:53:56.235778+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -84,7 +84,7 @@
         },
         "macro": {
           "accuracy": 0.4435,
-          "brier": 0.267,
+          "brier": 0.2672,
           "mean_gross_usd_per_oz": 0.35,
           "net_usd_per_oz_at_round_trip_cost": {
             "1": -0.65,
@@ -130,43 +130,43 @@
     "silver": {
       "symbol": "SI=F",
       "rows": 13668,
-      "latest_bar_start_utc": "2026-12-07T14:17:01+00:00",
-      "regular_market_time_utc": "2026-12-07T14:17:01+00:00"
+      "latest_bar_start_utc": "2026-12-07T14:43:44+00:00",
+      "regular_market_time_utc": "2026-12-07T14:43:44+00:00"
     },
     "oil": {
       "symbol": "CL=F",
       "rows": 13513,
-      "latest_bar_start_utc": "2026-12-07T14:17:02+00:00",
-      "regular_market_time_utc": "2026-12-07T14:17:02+00:00"
+      "latest_bar_start_utc": "2026-12-07T14:43:50+00:00",
+      "regular_market_time_utc": "2026-12-07T14:43:50+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
       "rows": 14229,
-      "latest_bar_start_utc": "2026-12-07T14:17:01+00:00",
-      "regular_market_time_utc": "2026-12-07T14:17:01+00:00"
+      "latest_bar_start_utc": "2026-12-07T14:43:55+00:00",
+      "regular_market_time_utc": "2026-12-07T14:43:55+00:00"
     },
     "copper": {
       "symbol": "HG=F",
       "rows": 13665,
-      "latest_bar_start_utc": "2026-12-07T14:17:01+00:00",
-      "regular_market_time_utc": "2026-12-07T14:17:01+00:00"
+      "latest_bar_start_utc": "2026-12-07T14:43:49+00:00",
+      "regular_market_time_utc": "2026-12-07T14:43:49+00:00"
     },
     "yield": {
       "symbol": "^TNX",
-      "rows": 4166,
-      "latest_bar_start_utc": "2026-12-07T14:12:02+00:00",
-      "regular_market_time_utc": "2026-12-07T14:12:02+00:00"
+      "rows": 4167,
+      "latest_bar_start_utc": "2026-12-07T14:38:52+00:00",
+      "regular_market_time_utc": "2026-12-07T14:38:52+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
-      "rows": 5063,
-      "latest_bar_start_utc": "2026-12-04T21:00:00+00:00",
-      "regular_market_time_utc": "2026-12-04T21:45:25+00:00"
+      "rows": 5056,
+      "latest_bar_start_utc": "2026-12-07T14:30:00+00:00",
+      "regular_market_time_utc": "2026-12-07T14:53:57+00:00"
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-07T14:27:04.707113+00:00",
-    "compared_bars": 113,
+    "retrieved_at": "2026-12-07T14:53:56.235778+00:00",
+    "compared_bars": 114,
     "revised_bars": 0,
     "revisions": []
   },
