@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:30:17Z",
+  "generated_at": "2026-12-07T13:53:14Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
   "windows": {
@@ -33,7 +33,7 @@
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "status": "not recorded for today",
+      "status": "missed: no forecast recorded before the cutoff",
       "history_days": 213,
       "validation": {
         "n": 43,
@@ -355,7 +355,7 @@
   "source": {
     "symbol": "XAUUSD",
     "captured_at": "2026-12-04T14:15:08Z",
-    "quote_age_seconds_at_run": 252910,
+    "quote_age_seconds_at_run": 257887,
     "bid": 3724.401,
     "ask": 3724.541,
     "fresh_at_run": false,
