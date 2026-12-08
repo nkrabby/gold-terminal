@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T12:43:38Z",
+  "generated_at": "2026-12-08T13:57:04Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-08T12:33:35+00:00",
-  "last_data_bar_utc": "2026-12-08T12:00:00+00:00",
+  "source_quote_time": "2026-12-08T13:46:44+00:00",
+  "last_data_bar_utc": "2026-12-08T13:00:00+00:00",
   "windows": {
     "morning": {
       "start_utc": "08:00",
@@ -2460,7 +2460,7 @@
           "range_high": 3817.64
         }
       ],
-      "status": "outside forecast window"
+      "status": "forecast recorded; later updates do not revise this entry"
     }
   },
   "forecasts": [
@@ -3055,6 +3055,33 @@
       "estimated_window_low": 3777.59,
       "baseline_high": 3827.83,
       "baseline_low": 3784.92,
+      "actual": null
+    },
+    {
+      "date": "2026-12-08",
+      "window": "afternoon",
+      "issued_at": "2026-12-08T13:57:16Z",
+      "feature_cutoff_utc": "13:00",
+      "model": "intraday-v4",
+      "anchor": "latest available completed hourly close at cutoff",
+      "reference_bar_end": "2026-12-08T13:00:00+00:00",
+      "reference_age_minutes": 57.3,
+      "source_quote_time": "2026-12-08T13:46:44+00:00",
+      "source_quote_age_minutes": 10.5,
+      "training_n": 598,
+      "p_up": 0.4835,
+      "direction": "down",
+      "start_price": 3796.9,
+      "predicted_return_pct": 0.0048,
+      "estimated_end": 3797.08,
+      "historical_range": [
+        3762.4,
+        3829.62
+      ],
+      "estimated_window_high": 3817.82,
+      "estimated_window_low": 3778.64,
+      "baseline_high": 3813.13,
+      "baseline_low": 3778.28,
       "actual": null
     }
   ],
