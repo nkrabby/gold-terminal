@@ -683,15 +683,15 @@
       "high": 3792.69995,
       "low": 3783.8999,
       "close": 3786.3999
+    },
+    "2026-12-08T21:00:00+00:00": {
+      "open": 3786.5,
+      "high": 3786.6001,
+      "low": 3778.8999,
+      "close": 3783.6001
     }
   },
   "runs": [
-    {
-      "retrieved_at": "2026-12-04T03:59:32.525021+00:00",
-      "compared_bars": 97,
-      "revised_bars": 0,
-      "revisions": []
-    },
     {
       "retrieved_at": "2026-12-04T04:01:17.003242+00:00",
       "compared_bars": 97,
@@ -14940,6 +14940,12 @@
     {
       "retrieved_at": "2026-12-08T21:30:50.673130+00:00",
       "compared_bars": 113,
+      "revised_bars": 0,
+      "revisions": []
+    },
+    {
+      "retrieved_at": "2026-12-08T22:26:58.891863+00:00",
+      "compared_bars": 114,
       "revised_bars": 0,
       "revisions": []
     }
