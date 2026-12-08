@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:43:53.495915+00:00",
+  "generated_at": "2026-12-08T20:32:16.116257+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -129,43 +129,43 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13673,
-      "latest_bar_start_utc": "2026-12-08T19:33:43+00:00",
-      "regular_market_time_utc": "2026-12-08T19:33:43+00:00"
+      "rows": 13674,
+      "latest_bar_start_utc": "2026-12-08T20:21:52+00:00",
+      "regular_market_time_utc": "2026-12-08T20:21:52+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13518,
-      "latest_bar_start_utc": "2026-12-08T19:33:40+00:00",
-      "regular_market_time_utc": "2026-12-08T19:33:40+00:00"
+      "rows": 13519,
+      "latest_bar_start_utc": "2026-12-08T20:21:58+00:00",
+      "regular_market_time_utc": "2026-12-08T20:21:58+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14234,
-      "latest_bar_start_utc": "2026-12-08T19:33:52+00:00",
-      "regular_market_time_utc": "2026-12-08T19:33:52+00:00"
+      "rows": 14235,
+      "latest_bar_start_utc": "2026-12-08T20:22:14+00:00",
+      "regular_market_time_utc": "2026-12-08T20:22:14+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13670,
-      "latest_bar_start_utc": "2026-12-08T19:33:47+00:00",
-      "regular_market_time_utc": "2026-12-08T19:33:47+00:00"
+      "rows": 13671,
+      "latest_bar_start_utc": "2026-12-08T20:22:00+00:00",
+      "regular_market_time_utc": "2026-12-08T20:22:00+00:00"
     },
     "yield": {
       "symbol": "^TNX",
-      "rows": 4172,
-      "latest_bar_start_utc": "2026-12-08T19:28:45+00:00",
-      "regular_market_time_utc": "2026-12-08T19:28:45+00:00"
+      "rows": 4171,
+      "latest_bar_start_utc": "2026-12-08T19:20:00+00:00",
+      "regular_market_time_utc": "2026-12-08T19:59:55+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
-      "rows": 5061,
-      "latest_bar_start_utc": "2026-12-08T19:30:00+00:00",
-      "regular_market_time_utc": "2026-12-08T19:43:54+00:00"
+      "rows": 5063,
+      "latest_bar_start_utc": "2026-12-08T20:32:16+00:00",
+      "regular_market_time_utc": "2026-12-08T20:32:16+00:00"
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-08T19:43:53.495915+00:00",
+    "retrieved_at": "2026-12-08T20:32:16.116257+00:00",
     "compared_bars": 113,
     "revised_bars": 0,
     "revisions": []
