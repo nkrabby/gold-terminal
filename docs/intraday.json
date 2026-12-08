@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T13:57:04Z",
+  "generated_at": "2026-12-08T14:17:31Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-08T13:46:44+00:00",
-  "last_data_bar_utc": "2026-12-08T13:00:00+00:00",
+  "source_quote_time": "2026-12-08T14:07:30+00:00",
+  "last_data_bar_utc": "2026-12-08T14:00:00+00:00",
   "windows": {
     "morning": {
       "start_utc": "08:00",
@@ -2460,7 +2460,7 @@
           "range_high": 3817.64
         }
       ],
-      "status": "forecast recorded; later updates do not revise this entry"
+      "status": "forecast already recorded"
     }
   },
   "forecasts": [

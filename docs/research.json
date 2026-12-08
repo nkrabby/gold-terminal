@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:57:16.368679+00:00",
+  "generated_at": "2026-12-08T14:17:45.137314+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -129,33 +129,33 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13733,
-      "latest_bar_start_utc": "2026-12-08T13:47:10+00:00",
-      "regular_market_time_utc": "2026-12-08T13:47:10+00:00"
+      "rows": 13734,
+      "latest_bar_start_utc": "2026-12-08T14:07:42+00:00",
+      "regular_market_time_utc": "2026-12-08T14:07:42+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13577,
-      "latest_bar_start_utc": "2026-12-08T13:47:15+00:00",
-      "regular_market_time_utc": "2026-12-08T13:47:15+00:00"
+      "rows": 13578,
+      "latest_bar_start_utc": "2026-12-08T14:07:43+00:00",
+      "regular_market_time_utc": "2026-12-08T14:07:43+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14294,
-      "latest_bar_start_utc": "2026-12-08T13:47:15+00:00",
-      "regular_market_time_utc": "2026-12-08T13:47:15+00:00"
+      "rows": 14295,
+      "latest_bar_start_utc": "2026-12-08T14:07:43+00:00",
+      "regular_market_time_utc": "2026-12-08T14:07:43+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13727,
-      "latest_bar_start_utc": "2026-12-08T13:47:12+00:00",
-      "regular_market_time_utc": "2026-12-08T13:47:12+00:00"
+      "rows": 13728,
+      "latest_bar_start_utc": "2026-12-08T14:07:36+00:00",
+      "regular_market_time_utc": "2026-12-08T14:07:36+00:00"
     },
     "yield": {
       "symbol": "^TNX",
       "rows": 4184,
-      "latest_bar_start_utc": "2026-12-08T13:42:15+00:00",
-      "regular_market_time_utc": "2026-12-08T13:42:15+00:00"
+      "latest_bar_start_utc": "2026-12-08T14:02:45+00:00",
+      "regular_market_time_utc": "2026-12-08T14:02:45+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
@@ -165,7 +165,7 @@
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-08T13:57:16.368679+00:00",
+    "retrieved_at": "2026-12-08T14:17:45.137314+00:00",
     "compared_bars": 113,
     "revised_bars": 0,
     "revisions": []
