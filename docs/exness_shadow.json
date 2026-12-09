@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:00:59Z",
+  "generated_at": "2026-12-09T13:07:12Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
   "status": "Data validated; fresh",
   "windows": {
@@ -33,15 +33,15 @@
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "status": "not recorded: history export has not rolled into current hour",
-      "history_days": 214,
+      "status": "forecast recorded",
+      "history_days": 213,
       "validation": {
         "n": 43,
-        "accuracy": 0.4419,
+        "accuracy": 0.3953,
         "always_up": 0.3256,
         "always_down": 0.6744,
-        "brier": 0.2844,
-        "endpoint_mae_usd": 24.53,
+        "brier": 0.2846,
+        "endpoint_mae_usd": 24.56,
         "unchanged_price_mae_usd": 24.65,
         "historical_range_coverage": 0.7907,
         "holdout_start": "2026-10-09",
@@ -51,10 +51,10 @@
         "n": 43,
         "first_date": "2026-10-09",
         "last_date": "2026-12-08",
-        "high_mae": 17.95,
-        "high_baseline_mae": 15.08,
-        "low_mae": 19.53,
-        "low_baseline_mae": 19.86
+        "high_mae": 17.93,
+        "high_baseline_mae": 15.05,
+        "low_mae": 19.57,
+        "low_baseline_mae": 19.9
       }
     }
   },
@@ -348,6 +348,31 @@
       "correct": false,
       "actual_window_high": 3773.452,
       "actual_window_low": 3630.847
+    },
+    {
+      "model": "exness-shadow-v1",
+      "date": "2026-12-09",
+      "window": "afternoon",
+      "issued_at": "2026-12-09T13:07:15Z",
+      "source_captured_at": "2026-12-09T13:06:10Z",
+      "quote_bid_at_capture": 3773.342,
+      "quote_ask_at_capture": 3773.482,
+      "anchor": "previous completed broker H1 close",
+      "training_n": 213,
+      "p_up": 0.4936,
+      "direction": "down",
+      "start_price": 3777.01,
+      "predicted_return_pct": -0.1151,
+      "estimated_end": 3772.66,
+      "historical_range": [
+        3730.14,
+        3814.31
+      ],
+      "estimated_window_high": 3798.26,
+      "estimated_window_low": 3751.46,
+      "baseline_high": 3793.69,
+      "baseline_low": 3754.09,
+      "actual": null
     }
   ],
   "warnings": [
@@ -358,10 +383,10 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-09T13:00:00Z",
-    "quote_age_seconds_at_run": 59,
-    "bid": 3775.075,
-    "ask": 3775.215,
+    "captured_at": "2026-12-09T13:06:10Z",
+    "quote_age_seconds_at_run": 63,
+    "bid": 3773.342,
+    "ask": 3773.482,
     "fresh_at_run": true,
     "history_rows": 5000
   }
