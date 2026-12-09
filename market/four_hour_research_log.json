@@ -1062,6 +1062,48 @@
           "note": "Uncalibrated volatility rules, not a trade signal."
         }
       }
+    },
+    "2026-12-09T08": {
+      "issued_at": "2026-12-09T10:02:10.558927+00:00",
+      "decision": {
+        "status": "eligible",
+        "key": "2026-12-09T08",
+        "scheduled_for": "2026-12-09T08:00:00+00:00",
+        "reference_close": 3783.338,
+        "reference_bar_end": "2026-12-09T10:00:00+00:00",
+        "reference_age_minutes": 2.16,
+        "delay_minutes": 122.16,
+        "endpoint": "midnight UTC",
+        "note": "Do not backdate issuance; verify broker schedule and holiday changes."
+      },
+      "forecast": {
+        "model": "gold-only-4h-research-v1",
+        "p_up": 0.7067,
+        "direction": "up",
+        "estimated_end": 3786.558,
+        "estimated_high_remaining": 3824.215,
+        "estimated_low_remaining": 3750.327,
+        "training_days": 84,
+        "training_policy": "prior Mon\u2013Thu only, same cutoff time and endpoint; no Friday historical labels",
+        "scope": "research only; Monday\u2013Thursday midnight endpoint",
+        "warning": "No demonstrated trading edge. Calendar breaks and availability are assumptions.",
+        "scenario": {
+          "available": true,
+          "side": "up",
+          "atr_m15": 8.519,
+          "aggressive_zone": [
+            3779.079,
+            3781.208
+          ],
+          "conservative_zone": [
+            3774.819,
+            3776.949
+          ],
+          "invalidation": 3770.56,
+          "target": 3786.558,
+          "note": "Uncalibrated volatility rules, not a trade signal."
+        }
+      }
     }
   },
   "outcomes": {
@@ -1256,6 +1298,22 @@
       "nominal_endpoint": "2026-12-04T00:00:00+00:00",
       "confirmed_at": "2026-12-04T00:16:26.971911+00:00",
       "note": "Close of the 23:45 chart candle; not proof of a tick at exactly midnight or an executable fill."
+    },
+    "2026-12-04T08": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3784.44,
+      "bar_open": "2026-12-04T19:45:00+00:00",
+      "nominal_endpoint": "2026-12-04T20:00:00+00:00",
+      "confirmed_at": "2026-12-09T10:02:09.359419+00:00",
+      "note": "Close of the 19:45 M15 candle; not proof of a tick at exactly 20:00 or an executable fill."
+    },
+    "2026-12-04T12": {
+      "status": "confirmed chart-candle proxy",
+      "price": 3784.44,
+      "bar_open": "2026-12-04T19:45:00+00:00",
+      "nominal_endpoint": "2026-12-04T20:00:00+00:00",
+      "confirmed_at": "2026-12-09T10:02:09.359419+00:00",
+      "note": "Close of the 19:45 M15 candle; not proof of a tick at exactly 20:00 or an executable fill."
     }
   }
 }
