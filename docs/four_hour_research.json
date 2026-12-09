@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:11:16.407414+00:00",
+  "generated_at": "2026-12-09T11:16:11.253509+00:00",
   "status": {
     "status": "waiting: at least four hours between actual forecast issue times",
     "decision": {
@@ -23,8 +23,8 @@
         "status": "pending: midnight has not passed"
       }
     ],
-    "quote_captured_at": "2026-12-09T11:00:00+00:00",
-    "snapshot_fresh": false,
+    "quote_captured_at": "2026-12-09T11:15:10+00:00",
+    "snapshot_fresh": true,
     "schedule_mode": "screenshot schedule assumed, not verified live",
     "warning": "Research only. Calendar may be wrong on holidays or broker changes; chart prices do not prove fills."
   },
@@ -67,12 +67,10 @@
       "outcome": null,
       "tracking": {
         "aggressive": {
-          "status": "unknown: missing completed candle",
-          "at": "2026-12-09T10:45:00+00:00"
+          "status": "zone touched; waiting"
         },
         "conservative": {
-          "status": "unknown: missing completed candle",
-          "at": "2026-12-09T10:45:00+00:00"
+          "status": "zone touched; waiting"
         }
       }
     },
