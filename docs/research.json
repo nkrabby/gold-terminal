@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:00:48.748784+00:00",
+  "generated_at": "2026-12-09T23:16:24.603602+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -129,27 +129,27 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13741,
-      "latest_bar_start_utc": "2026-12-09T21:50:39+00:00",
-      "regular_market_time_utc": "2026-12-09T21:50:39+00:00"
+      "rows": 13742,
+      "latest_bar_start_utc": "2026-12-09T23:00:46+00:00",
+      "regular_market_time_utc": "2026-12-09T23:00:46+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13585,
-      "latest_bar_start_utc": "2026-12-09T21:50:42+00:00",
-      "regular_market_time_utc": "2026-12-09T21:50:42+00:00"
+      "rows": 13586,
+      "latest_bar_start_utc": "2026-12-09T23:00:42+00:00",
+      "regular_market_time_utc": "2026-12-09T23:00:42+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14302,
-      "latest_bar_start_utc": "2026-12-09T21:50:47+00:00",
-      "regular_market_time_utc": "2026-12-09T21:50:47+00:00"
+      "rows": 14303,
+      "latest_bar_start_utc": "2026-12-09T23:00:46+00:00",
+      "regular_market_time_utc": "2026-12-09T23:00:46+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13735,
-      "latest_bar_start_utc": "2026-12-09T21:50:33+00:00",
-      "regular_market_time_utc": "2026-12-09T21:50:33+00:00"
+      "rows": 13736,
+      "latest_bar_start_utc": "2026-12-09T23:00:32+00:00",
+      "regular_market_time_utc": "2026-12-09T23:00:32+00:00"
     },
     "yield": {
       "symbol": "^TNX",
@@ -165,23 +165,23 @@
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-09T22:00:48.748784+00:00",
+    "retrieved_at": "2026-12-09T23:16:24.603602+00:00",
     "compared_bars": 114,
     "revised_bars": 1,
     "revisions": [
       {
-        "bar_utc": "2026-12-09T20:00:00+00:00",
+        "bar_utc": "2026-12-09T21:00:00+00:00",
         "before": {
-          "open": 3815.80005,
-          "high": 3862.1001,
-          "low": 3766.30005,
-          "close": 3854.5
+          "open": 3876.8999,
+          "high": 3881.19995,
+          "low": 3841.0,
+          "close": 3862.1001
         },
         "after": {
-          "open": 3815.80005,
-          "high": 3878.8999,
-          "low": 3766.30005,
-          "close": 3876.69995
+          "open": 3876.8999,
+          "high": 3881.19995,
+          "low": 3841.0,
+          "close": 3858.80005
         }
       }
     ]
