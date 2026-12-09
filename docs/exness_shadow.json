@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T10:04:06Z",
+  "generated_at": "2026-12-09T10:16:07Z",
   "mode": "shadow \u2014 educational; no orders and no model promotion",
-  "status": "Data validated, but snapshot is stale or inactive; no new forecast will be recorded",
+  "status": "Data validated; fresh",
   "windows": {
     "morning": {
       "start_utc": "08:00",
@@ -358,11 +358,11 @@
   ],
   "source": {
     "symbol": "XAUUSD",
-    "captured_at": "2026-12-09T10:01:20Z",
-    "quote_age_seconds_at_run": 166,
-    "bid": 3783.537,
-    "ask": 3783.677,
-    "fresh_at_run": false,
+    "captured_at": "2026-12-09T10:15:10Z",
+    "quote_age_seconds_at_run": 58,
+    "bid": 3781.898,
+    "ask": 3782.038,
+    "fresh_at_run": true,
     "history_rows": 5000
   }
 }
