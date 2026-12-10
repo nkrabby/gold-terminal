@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:30:37.067959+00:00",
+  "generated_at": "2026-12-10T02:22:23.079802+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -129,27 +129,27 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13743,
-      "latest_bar_start_utc": "2026-12-10T00:20:29+00:00",
-      "regular_market_time_utc": "2026-12-10T00:20:29+00:00"
+      "rows": 13745,
+      "latest_bar_start_utc": "2026-12-10T02:12:18+00:00",
+      "regular_market_time_utc": "2026-12-10T02:12:18+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13587,
-      "latest_bar_start_utc": "2026-12-10T00:20:30+00:00",
-      "regular_market_time_utc": "2026-12-10T00:20:30+00:00"
+      "rows": 13589,
+      "latest_bar_start_utc": "2026-12-10T02:12:21+00:00",
+      "regular_market_time_utc": "2026-12-10T02:12:21+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14304,
-      "latest_bar_start_utc": "2026-12-09T23:04:59+00:00",
-      "regular_market_time_utc": "2026-12-09T23:04:59+00:00"
+      "rows": 14307,
+      "latest_bar_start_utc": "2026-12-10T02:12:22+00:00",
+      "regular_market_time_utc": "2026-12-10T02:12:22+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13737,
-      "latest_bar_start_utc": "2026-12-10T00:20:30+00:00",
-      "regular_market_time_utc": "2026-12-10T00:20:30+00:00"
+      "rows": 13739,
+      "latest_bar_start_utc": "2026-12-10T02:12:03+00:00",
+      "regular_market_time_utc": "2026-12-10T02:12:03+00:00"
     },
     "yield": {
       "symbol": "^TNX",
@@ -165,8 +165,8 @@
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-10T00:30:37.067959+00:00",
-    "compared_bars": 113,
+    "retrieved_at": "2026-12-10T02:22:23.079802+00:00",
+    "compared_bars": 112,
     "revised_bars": 0,
     "revisions": []
   },
