@@ -718,7 +718,12 @@
     "estimated_window_low": 3740.71,
     "baseline_high": 3813.49,
     "baseline_low": 3771.31,
-    "actual": null
+    "actual": "down",
+    "actual_end": 3745.1,
+    "return_pct": -1.2655,
+    "correct": true,
+    "endpoint_error_usd": 38.21,
+    "unchanged_error_usd": 48.0
   },
   {
     "date": "2026-12-10",
@@ -745,6 +750,11 @@
     "estimated_window_low": 3776.38,
     "baseline_high": 3820.7,
     "baseline_low": 3791.06,
-    "actual": null
+    "actual": "down",
+    "actual_end": 3745.1,
+    "return_pct": -1.6027,
+    "correct": true,
+    "endpoint_error_usd": 52.2,
+    "unchanged_error_usd": 61.0
   }
 ]
