@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:57:20Z",
+  "generated_at": "2026-12-10T23:01:02Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-10T21:47:16+00:00",
+  "source_quote_time": "2026-12-10T21:59:59+00:00",
   "last_data_bar_utc": "2026-12-10T21:00:00+00:00",
   "windows": {
     "morning": {
