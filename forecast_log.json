@@ -878,6 +878,11 @@
     "estimated_window_low": 3700.65,
     "baseline_high": 3749.9,
     "baseline_low": 3707.83,
-    "actual": null
+    "actual": "up",
+    "actual_end": 3740.9,
+    "return_pct": 0.3191,
+    "correct": true,
+    "endpoint_error_usd": 9.35,
+    "unchanged_error_usd": 11.9
   }
 ]
