@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-16T14:58:26.636310+00:00",
+  "generated_at": "2026-12-16T18:45:24.453882+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
       "end_utc": "18:00",
       "n": 115,
-      "start_date": "2026-06-24",
-      "end_date": "2026-12-15",
+      "start_date": "2026-06-25",
+      "end_date": "2026-12-16",
       "always_up": 0.487,
       "always_down": 0.513,
       "models": {
         "gold": {
           "accuracy": 0.5478,
-          "brier": 0.2483,
-          "mean_gross_usd_per_oz": 4.78,
+          "brier": 0.2481,
+          "mean_gross_usd_per_oz": 4.37,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 3.78,
-            "3": 1.78,
-            "5": -0.22
+            "1": 3.37,
+            "3": 1.37,
+            "5": -0.63
           }
         },
         "macro": {
-          "accuracy": 0.4783,
-          "brier": 0.2594,
-          "mean_gross_usd_per_oz": -2.98,
+          "accuracy": 0.487,
+          "brier": 0.2588,
+          "mean_gross_usd_per_oz": -1.63,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -3.98,
-            "3": -5.98,
-            "5": -7.98
+            "1": -2.63,
+            "3": -4.63,
+            "5": -6.63
           }
         }
       }
@@ -36,29 +36,29 @@
       "start_utc": "13:00",
       "end_utc": "18:00",
       "n": 115,
-      "start_date": "2026-06-24",
-      "end_date": "2026-12-15",
+      "start_date": "2026-06-25",
+      "end_date": "2026-12-16",
       "always_up": 0.4348,
       "always_down": 0.5652,
       "models": {
         "gold": {
-          "accuracy": 0.5304,
-          "brier": 0.2475,
-          "mean_gross_usd_per_oz": 0.48,
+          "accuracy": 0.5391,
+          "brier": 0.2465,
+          "mean_gross_usd_per_oz": 0.92,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -0.52,
-            "3": -2.52,
-            "5": -4.52
+            "1": -0.08,
+            "3": -2.08,
+            "5": -4.08
           }
         },
         "macro": {
           "accuracy": 0.5739,
-          "brier": 0.2526,
-          "mean_gross_usd_per_oz": 4.47,
+          "brier": 0.2518,
+          "mean_gross_usd_per_oz": 4.27,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 3.47,
-            "3": 1.47,
-            "5": -0.53
+            "1": 3.27,
+            "3": 1.27,
+            "5": -0.73
           }
         }
       }
@@ -98,29 +98,29 @@
       "start_utc": "10:00",
       "end_utc": "18:00",
       "n": 115,
-      "start_date": "2026-06-24",
-      "end_date": "2026-12-15",
+      "start_date": "2026-06-25",
+      "end_date": "2026-12-16",
       "always_up": 0.4696,
       "always_down": 0.5304,
       "models": {
         "gold": {
           "accuracy": 0.513,
-          "brier": 0.2426,
-          "mean_gross_usd_per_oz": -5.18,
+          "brier": 0.2422,
+          "mean_gross_usd_per_oz": -4.74,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": -6.18,
-            "3": -8.18,
-            "5": -10.18
+            "1": -5.74,
+            "3": -7.74,
+            "5": -9.74
           }
         },
         "macro": {
           "accuracy": 0.5565,
-          "brier": 0.2518,
-          "mean_gross_usd_per_oz": 1.19,
+          "brier": 0.2521,
+          "mean_gross_usd_per_oz": 1.63,
           "net_usd_per_oz_at_round_trip_cost": {
-            "1": 0.19,
-            "3": -1.81,
-            "5": -3.81
+            "1": 0.63,
+            "3": -1.37,
+            "5": -3.37
           }
         }
       }
@@ -129,44 +129,44 @@
   "feed_status": {
     "silver": {
       "symbol": "SI=F",
-      "rows": 13668,
-      "latest_bar_start_utc": "2026-12-16T14:48:21+00:00",
-      "regular_market_time_utc": "2026-12-16T14:48:21+00:00"
+      "rows": 13672,
+      "latest_bar_start_utc": "2026-12-16T18:35:21+00:00",
+      "regular_market_time_utc": "2026-12-16T18:35:21+00:00"
     },
     "oil": {
       "symbol": "CL=F",
-      "rows": 13517,
-      "latest_bar_start_utc": "2026-12-16T14:48:25+00:00",
-      "regular_market_time_utc": "2026-12-16T14:48:25+00:00"
+      "rows": 13521,
+      "latest_bar_start_utc": "2026-12-16T18:35:21+00:00",
+      "regular_market_time_utc": "2026-12-16T18:35:21+00:00"
     },
     "dollar": {
       "symbol": "DX-Y.NYB",
-      "rows": 14229,
-      "latest_bar_start_utc": "2026-12-16T14:48:25+00:00",
-      "regular_market_time_utc": "2026-12-16T14:48:25+00:00"
+      "rows": 14233,
+      "latest_bar_start_utc": "2026-12-16T18:35:23+00:00",
+      "regular_market_time_utc": "2026-12-16T18:35:23+00:00"
     },
     "copper": {
       "symbol": "HG=F",
-      "rows": 13665,
-      "latest_bar_start_utc": "2026-12-16T14:48:26+00:00",
-      "regular_market_time_utc": "2026-12-16T14:48:26+00:00"
+      "rows": 13669,
+      "latest_bar_start_utc": "2026-12-16T18:35:20+00:00",
+      "regular_market_time_utc": "2026-12-16T18:35:20+00:00"
     },
     "yield": {
       "symbol": "^TNX",
-      "rows": 4167,
-      "latest_bar_start_utc": "2026-12-16T14:43:25+00:00",
-      "regular_market_time_utc": "2026-12-16T14:43:25+00:00"
+      "rows": 4171,
+      "latest_bar_start_utc": "2026-12-16T18:30:15+00:00",
+      "regular_market_time_utc": "2026-12-16T18:30:15+00:00"
     },
     "equity": {
       "symbol": "^GSPC",
-      "rows": 5057,
-      "latest_bar_start_utc": "2026-12-16T14:58:26+00:00",
-      "regular_market_time_utc": "2026-12-16T14:58:26+00:00"
+      "rows": 5061,
+      "latest_bar_start_utc": "2026-12-16T18:45:23+00:00",
+      "regular_market_time_utc": "2026-12-16T18:45:23+00:00"
     }
   },
   "audit": {
-    "retrieved_at": "2026-12-16T14:58:26.636310+00:00",
-    "compared_bars": 103,
+    "retrieved_at": "2026-12-16T18:45:24.453882+00:00",
+    "compared_bars": 110,
     "revised_bars": 0,
     "revisions": []
   },
