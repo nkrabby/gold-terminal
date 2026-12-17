@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:58:15.449983+00:00",
-  "common_days": 558,
+  "generated_at": "2026-12-17T15:29:01.262520+00:00",
+  "common_days": 560,
   "sessions": {
     "Asia (Tokyo proxy)": {
       "zone": "Asia/Tokyo",
@@ -10,22 +10,22 @@
         "00:00\u201306:00"
       ],
       "n": 112,
-      "holdout_start": "2026-06-30",
+      "holdout_start": "2026-07-02",
       "holdout_end": "2026-12-16",
       "always_up": 0.4732,
       "always_down": 0.5268,
       "models": {
         "gold": {
-          "accuracy": 0.5357,
-          "brier": 0.255,
-          "gross_mean_usd_oz": 0.27,
-          "net_at_3_usd_cost": -2.73
+          "accuracy": 0.5625,
+          "brier": 0.256,
+          "gross_mean_usd_oz": 1.04,
+          "net_at_3_usd_cost": -1.96
         },
         "macro": {
-          "accuracy": 0.5446,
-          "brier": 0.2671,
-          "gross_mean_usd_oz": 3.09,
-          "net_at_3_usd_cost": 0.09
+          "accuracy": 0.5179,
+          "brier": 0.2681,
+          "gross_mean_usd_oz": 1.49,
+          "net_at_3_usd_cost": -1.51
         }
       }
     },
@@ -38,22 +38,22 @@
         "08:00\u201316:00"
       ],
       "n": 112,
-      "holdout_start": "2026-06-30",
+      "holdout_start": "2026-07-02",
       "holdout_end": "2026-12-16",
-      "always_up": 0.4732,
-      "always_down": 0.5268,
+      "always_up": 0.4643,
+      "always_down": 0.5357,
       "models": {
         "gold": {
-          "accuracy": 0.5536,
-          "brier": 0.2512,
-          "gross_mean_usd_oz": 0.65,
-          "net_at_3_usd_cost": -2.35
+          "accuracy": 0.5625,
+          "brier": 0.252,
+          "gross_mean_usd_oz": 4.71,
+          "net_at_3_usd_cost": 1.71
         },
         "macro": {
-          "accuracy": 0.5179,
-          "brier": 0.2608,
-          "gross_mean_usd_oz": -2.26,
-          "net_at_3_usd_cost": -5.26
+          "accuracy": 0.5268,
+          "brier": 0.2615,
+          "gross_mean_usd_oz": -0.42,
+          "net_at_3_usd_cost": -3.42
         }
       }
     },
@@ -66,22 +66,22 @@
         "13:00\u201321:00"
       ],
       "n": 112,
-      "holdout_start": "2026-06-30",
+      "holdout_start": "2026-07-02",
       "holdout_end": "2026-12-16",
       "always_up": 0.4196,
       "always_down": 0.5804,
       "models": {
         "gold": {
-          "accuracy": 0.5089,
-          "brier": 0.2479,
-          "gross_mean_usd_oz": 1.1,
-          "net_at_3_usd_cost": -1.9
+          "accuracy": 0.5179,
+          "brier": 0.2471,
+          "gross_mean_usd_oz": 0.43,
+          "net_at_3_usd_cost": -2.57
         },
         "macro": {
-          "accuracy": 0.4286,
-          "brier": 0.2668,
-          "gross_mean_usd_oz": -3.31,
-          "net_at_3_usd_cost": -6.31
+          "accuracy": 0.4554,
+          "brier": 0.2651,
+          "gross_mean_usd_oz": -3.29,
+          "net_at_3_usd_cost": -6.29
         }
       }
     }
