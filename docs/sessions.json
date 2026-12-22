@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:53:00.174056+00:00",
-  "common_days": 559,
+  "generated_at": "2026-12-22T08:05:45.241037+00:00",
+  "common_days": 558,
   "sessions": {
     "Asia (Tokyo proxy)": {
       "zone": "Asia/Tokyo",
@@ -16,16 +16,16 @@
       "always_down": 0.5268,
       "models": {
         "gold": {
-          "accuracy": 0.5179,
-          "brier": 0.2551,
-          "gross_mean_usd_oz": -0.13,
-          "net_at_3_usd_cost": -3.13
+          "accuracy": 0.5268,
+          "brier": 0.2553,
+          "gross_mean_usd_oz": 0.64,
+          "net_at_3_usd_cost": -2.36
         },
         "macro": {
-          "accuracy": 0.5446,
-          "brier": 0.2655,
-          "gross_mean_usd_oz": 3.12,
-          "net_at_3_usd_cost": 0.12
+          "accuracy": 0.5357,
+          "brier": 0.2656,
+          "gross_mean_usd_oz": 2.97,
+          "net_at_3_usd_cost": -0.03
         }
       }
     },
@@ -45,15 +45,15 @@
       "models": {
         "gold": {
           "accuracy": 0.5625,
-          "brier": 0.2519,
-          "gross_mean_usd_oz": 2.35,
-          "net_at_3_usd_cost": -0.65
+          "brier": 0.2521,
+          "gross_mean_usd_oz": 2.25,
+          "net_at_3_usd_cost": -0.75
         },
         "macro": {
-          "accuracy": 0.5089,
-          "brier": 0.261,
-          "gross_mean_usd_oz": -2.07,
-          "net_at_3_usd_cost": -5.07
+          "accuracy": 0.5179,
+          "brier": 0.2624,
+          "gross_mean_usd_oz": -1.56,
+          "net_at_3_usd_cost": -4.56
         }
       }
     },
@@ -72,16 +72,16 @@
       "always_down": 0.5893,
       "models": {
         "gold": {
-          "accuracy": 0.5268,
-          "brier": 0.2461,
-          "gross_mean_usd_oz": 1.04,
-          "net_at_3_usd_cost": -1.96
+          "accuracy": 0.5536,
+          "brier": 0.2456,
+          "gross_mean_usd_oz": 2.27,
+          "net_at_3_usd_cost": -0.73
         },
         "macro": {
-          "accuracy": 0.4643,
-          "brier": 0.2627,
-          "gross_mean_usd_oz": -2.05,
-          "net_at_3_usd_cost": -5.05
+          "accuracy": 0.4554,
+          "brier": 0.2626,
+          "gross_mean_usd_oz": -2.12,
+          "net_at_3_usd_cost": -5.12
         }
       }
     }
