@@ -1204,5 +1204,59 @@
     "correct": false,
     "endpoint_error_usd": 16.48,
     "unchanged_error_usd": 19.0
+  },
+  {
+    "date": "2026-12-23",
+    "window": "morning",
+    "issued_at": "2026-12-23T15:01:17Z",
+    "feature_cutoff_utc": "15:00",
+    "model": "intraday-v4",
+    "anchor": "latest available completed hourly close at cutoff",
+    "reference_bar_end": "2026-12-23T15:00:00+00:00",
+    "reference_age_minutes": 1.3,
+    "source_quote_time": "2026-12-23T14:51:05+00:00",
+    "source_quote_age_minutes": 10.2,
+    "training_n": 596,
+    "p_up": 0.5785,
+    "direction": "up",
+    "start_price": 3596.6,
+    "predicted_return_pct": -0.074,
+    "estimated_end": 3593.94,
+    "historical_range": [
+      3576.08,
+      3614.07
+    ],
+    "estimated_window_high": 3609.3,
+    "estimated_window_low": 3582.04,
+    "baseline_high": 3606.49,
+    "baseline_low": 3586.75,
+    "actual": null
+  },
+  {
+    "date": "2026-12-23",
+    "window": "afternoon",
+    "issued_at": "2026-12-23T15:01:27Z",
+    "feature_cutoff_utc": "15:00",
+    "model": "intraday-v4",
+    "anchor": "latest available completed hourly close at cutoff",
+    "reference_bar_end": "2026-12-23T15:00:00+00:00",
+    "reference_age_minutes": 1.5,
+    "source_quote_time": "2026-12-23T14:51:05+00:00",
+    "source_quote_age_minutes": 10.4,
+    "training_n": 596,
+    "p_up": 0.5785,
+    "direction": "up",
+    "start_price": 3596.6,
+    "predicted_return_pct": -0.074,
+    "estimated_end": 3593.94,
+    "historical_range": [
+      3576.08,
+      3614.07
+    ],
+    "estimated_window_high": 3609.3,
+    "estimated_window_low": 3582.04,
+    "baseline_high": 3606.49,
+    "baseline_low": 3586.75,
+    "actual": null
   }
 ]
