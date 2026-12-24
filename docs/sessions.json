@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T14:30:09.854453+00:00",
-  "common_days": 559,
+  "generated_at": "2026-12-24T15:33:00.484542+00:00",
+  "common_days": 558,
   "sessions": {
     "Asia (Tokyo proxy)": {
       "zone": "Asia/Tokyo",
@@ -16,16 +16,16 @@
       "always_down": 0.5357,
       "models": {
         "gold": {
-          "accuracy": 0.5446,
+          "accuracy": 0.5357,
           "brier": 0.2549,
-          "gross_mean_usd_oz": 0.63,
-          "net_at_3_usd_cost": -2.37
+          "gross_mean_usd_oz": -0.32,
+          "net_at_3_usd_cost": -3.32
         },
         "macro": {
-          "accuracy": 0.5268,
-          "brier": 0.2649,
-          "gross_mean_usd_oz": 2.45,
-          "net_at_3_usd_cost": -0.55
+          "accuracy": 0.5446,
+          "brier": 0.2648,
+          "gross_mean_usd_oz": 2.87,
+          "net_at_3_usd_cost": -0.13
         }
       }
     },
@@ -44,14 +44,14 @@
       "always_down": 0.5536,
       "models": {
         "gold": {
-          "accuracy": 0.5536,
-          "brier": 0.2519,
-          "gross_mean_usd_oz": 1.94,
-          "net_at_3_usd_cost": -1.06
+          "accuracy": 0.5625,
+          "brier": 0.2515,
+          "gross_mean_usd_oz": 2.84,
+          "net_at_3_usd_cost": -0.16
         },
         "macro": {
           "accuracy": 0.5357,
-          "brier": 0.2611,
+          "brier": 0.2607,
           "gross_mean_usd_oz": -0.0,
           "net_at_3_usd_cost": -3.0
         }
@@ -72,16 +72,16 @@
       "always_down": 0.5804,
       "models": {
         "gold": {
-          "accuracy": 0.5357,
-          "brier": 0.2462,
-          "gross_mean_usd_oz": 1.56,
-          "net_at_3_usd_cost": -1.44
+          "accuracy": 0.5268,
+          "brier": 0.2463,
+          "gross_mean_usd_oz": 1.49,
+          "net_at_3_usd_cost": -1.51
         },
         "macro": {
           "accuracy": 0.4554,
-          "brier": 0.2607,
-          "gross_mean_usd_oz": -1.76,
-          "net_at_3_usd_cost": -4.76
+          "brier": 0.2613,
+          "gross_mean_usd_oz": -2.62,
+          "net_at_3_usd_cost": -5.62
         }
       }
     }
