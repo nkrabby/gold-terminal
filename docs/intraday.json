@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T06:52:30Z",
+  "generated_at": "2026-12-24T14:29:35Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-24T06:42:24+00:00",
+  "source_quote_time": "2026-12-24T14:19:28+00:00",
   "last_data_bar_utc": "2026-12-24T04:00:00+00:00",
   "windows": {
     "morning": {
@@ -1231,7 +1231,7 @@
           "range_high": 3666.71
         }
       ],
-      "status": "outside forecast window"
+      "status": "forecast recorded; later updates do not revise this entry"
     },
     "afternoon": {
       "start_utc": "13:00",
@@ -2460,7 +2460,7 @@
           "range_high": 3645.55
         }
       ],
-      "status": "outside forecast window"
+      "status": "forecast recorded; later updates do not revise this entry"
     }
   },
   "forecasts": [
@@ -3733,6 +3733,60 @@
       "correct": true,
       "endpoint_error_usd": 31.46,
       "unchanged_error_usd": 28.8
+    },
+    {
+      "date": "2026-12-24",
+      "window": "morning",
+      "issued_at": "2026-12-24T14:29:42Z",
+      "feature_cutoff_utc": "14:00",
+      "model": "intraday-v4",
+      "anchor": "latest available completed hourly close at cutoff",
+      "reference_bar_end": "2026-12-24T05:00:00+00:00",
+      "reference_age_minutes": 569.7,
+      "source_quote_time": "2026-12-24T14:19:28+00:00",
+      "source_quote_age_minutes": 10.2,
+      "training_n": 594,
+      "p_up": 0.5287,
+      "direction": "up",
+      "start_price": 3657.5,
+      "predicted_return_pct": 0.127,
+      "estimated_end": 3662.14,
+      "historical_range": [
+        3630.61,
+        3683.28
+      ],
+      "estimated_window_high": 3675.55,
+      "estimated_window_low": 3637.34,
+      "baseline_high": 3671.55,
+      "baseline_low": 3643.11,
+      "actual": null
+    },
+    {
+      "date": "2026-12-24",
+      "window": "afternoon",
+      "issued_at": "2026-12-24T14:29:48Z",
+      "feature_cutoff_utc": "14:00",
+      "model": "intraday-v4",
+      "anchor": "latest available completed hourly close at cutoff",
+      "reference_bar_end": "2026-12-24T05:00:00+00:00",
+      "reference_age_minutes": 569.8,
+      "source_quote_time": "2026-12-24T14:19:28+00:00",
+      "source_quote_age_minutes": 10.3,
+      "training_n": 594,
+      "p_up": 0.5287,
+      "direction": "up",
+      "start_price": 3657.5,
+      "predicted_return_pct": 0.127,
+      "estimated_end": 3662.14,
+      "historical_range": [
+        3630.61,
+        3683.28
+      ],
+      "estimated_window_high": 3675.55,
+      "estimated_window_low": 3637.34,
+      "baseline_high": 3671.55,
+      "baseline_low": 3643.11,
+      "actual": null
     }
   ],
   "limitations": [
