@@ -1,45 +1,35 @@
 {
-  "generated_at": "2026-12-28T12:24:28Z",
+  "generated_at": "2026-12-28T18:45:52Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-28T12:14:25+00:00",
-  "last_data_bar_utc": "2026-12-28T12:00:00+00:00",
+  "source_quote_time": "2026-12-28T18:35:43+00:00",
+  "last_data_bar_utc": "2026-12-28T18:00:00+00:00",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "history_days": 598,
+      "history_days": 599,
       "validation": {
         "n": 120,
-        "accuracy": 0.4833,
+        "accuracy": 0.4917,
         "always_up": 0.4583,
         "always_down": 0.5417,
-        "brier": 0.2511,
-        "endpoint_mae_usd": 32.75,
-        "unchanged_price_mae_usd": 32.05,
-        "historical_range_coverage": 0.725,
-        "holdout_start": "2026-07-08",
-        "holdout_end": "2026-12-24"
+        "brier": 0.25,
+        "endpoint_mae_usd": 32.32,
+        "unchanged_price_mae_usd": 31.64,
+        "historical_range_coverage": 0.7333,
+        "holdout_start": "2026-07-09",
+        "holdout_end": "2026-12-28"
       },
       "extremes_validation": {
         "n": 117,
-        "first_date": "2026-07-08",
-        "last_date": "2026-12-23",
-        "high_mae": 21.18,
-        "high_baseline_mae": 20.37,
-        "low_mae": 22.13,
-        "low_baseline_mae": 21.61
+        "first_date": "2026-07-09",
+        "last_date": "2026-12-28",
+        "high_mae": 21.11,
+        "high_baseline_mae": 20.26,
+        "low_mae": 21.62,
+        "low_baseline_mae": 21.01
       },
       "validation_predictions": [
-        {
-          "date": "2026-07-08",
-          "p_up": 0.5489,
-          "actual": 0,
-          "estimated_end": 4134.32,
-          "actual_end": 4075.8,
-          "start_price": 4132.0,
-          "range_low": 4088.08,
-          "range_high": 4179.16
-        },
         {
           "date": "2026-07-09",
           "p_up": 0.5216,
@@ -1229,46 +1219,46 @@
           "start_price": 3657.5,
           "range_low": 3615.54,
           "range_high": 3700.0
+        },
+        {
+          "date": "2026-12-28",
+          "p_up": 0.4031,
+          "actual": 0,
+          "estimated_end": 3608.31,
+          "actual_end": 3601.4,
+          "start_price": 3607.8,
+          "range_low": 3566.43,
+          "range_high": 3649.68
         }
       ],
-      "status": "forecast recorded; later updates do not revise this entry"
+      "status": "forecast already recorded"
     },
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "history_days": 598,
+      "history_days": 599,
       "validation": {
         "n": 120,
         "accuracy": 0.5417,
         "always_up": 0.425,
         "always_down": 0.575,
-        "brier": 0.2456,
-        "endpoint_mae_usd": 23.77,
-        "unchanged_price_mae_usd": 24.5,
+        "brier": 0.2455,
+        "endpoint_mae_usd": 23.75,
+        "unchanged_price_mae_usd": 24.51,
         "historical_range_coverage": 0.7583,
-        "holdout_start": "2026-07-08",
-        "holdout_end": "2026-12-24"
+        "holdout_start": "2026-07-09",
+        "holdout_end": "2026-12-28"
       },
       "extremes_validation": {
         "n": 118,
-        "first_date": "2026-07-08",
-        "last_date": "2026-12-23",
-        "high_mae": 15.24,
-        "high_baseline_mae": 14.93,
-        "low_mae": 17.74,
-        "low_baseline_mae": 17.27
+        "first_date": "2026-07-09",
+        "last_date": "2026-12-28",
+        "high_mae": 15.23,
+        "high_baseline_mae": 14.97,
+        "low_mae": 17.75,
+        "low_baseline_mae": 17.02
       },
       "validation_predictions": [
-        {
-          "date": "2026-07-08",
-          "p_up": 0.4593,
-          "actual": 0,
-          "estimated_end": 4072.0,
-          "actual_end": 4075.8,
-          "start_price": 4082.9,
-          "range_low": 4048.19,
-          "range_high": 4118.09
-        },
         {
           "date": "2026-07-09",
           "p_up": 0.5968,
@@ -2458,6 +2448,16 @@
           "start_price": 3657.5,
           "range_low": 3623.57,
           "range_high": 3688.89
+        },
+        {
+          "date": "2026-12-28",
+          "p_up": 0.44,
+          "actual": 0,
+          "estimated_end": 3600.56,
+          "actual_end": 3601.4,
+          "start_price": 3609.7,
+          "range_low": 3576.3,
+          "range_high": 3640.67
         }
       ],
       "status": "outside forecast window"
@@ -3823,7 +3823,12 @@
       "estimated_window_low": 3581.61,
       "baseline_high": 3626.65,
       "baseline_low": 3589.2,
-      "actual": null
+      "actual": "down",
+      "actual_end": 3601.4,
+      "return_pct": -0.2244,
+      "correct": true,
+      "endpoint_error_usd": 1.3,
+      "unchanged_error_usd": 8.1
     }
   ],
   "limitations": [
