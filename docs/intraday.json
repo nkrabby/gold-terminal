@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-31T17:34:54Z",
+  "generated_at": "2026-12-31T22:50:58Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
-  "source_quote_time": "2026-12-31T17:04:57+00:00",
-  "last_data_bar_utc": "2026-12-31T17:00:00+00:00",
+  "source_quote_time": "2026-12-31T21:59:55+00:00",
+  "last_data_bar_utc": "2026-12-31T21:00:00+00:00",
   "windows": {
     "morning": {
       "start_utc": "08:00",
       "end_utc": "18:00",
-      "history_days": 595,
+      "history_days": 596,
       "validation": {
-        "n": 119,
-        "accuracy": 0.4706,
-        "always_up": 0.4538,
-        "always_down": 0.5462,
-        "brier": 0.2538,
-        "endpoint_mae_usd": 32.37,
-        "unchanged_price_mae_usd": 31.62,
-        "historical_range_coverage": 0.7227,
+        "n": 120,
+        "accuracy": 0.475,
+        "always_up": 0.4583,
+        "always_down": 0.5417,
+        "brier": 0.2527,
+        "endpoint_mae_usd": 32.21,
+        "unchanged_price_mae_usd": 31.46,
+        "historical_range_coverage": 0.725,
         "holdout_start": "2026-07-09",
-        "holdout_end": "2026-12-30"
+        "holdout_end": "2026-12-31"
       },
       "extremes_validation": {
-        "n": 116,
+        "n": 117,
         "first_date": "2026-07-09",
-        "last_date": "2026-12-30",
-        "high_mae": 20.55,
-        "high_baseline_mae": 19.77,
-        "low_mae": 21.63,
-        "low_baseline_mae": 21.01
+        "last_date": "2026-12-31",
+        "high_mae": 20.38,
+        "high_baseline_mae": 19.69,
+        "low_mae": 21.62,
+        "low_baseline_mae": 20.87
       },
       "validation_predictions": [
         {
@@ -1219,34 +1219,44 @@
           "start_price": 3573.0,
           "range_low": 3531.93,
           "range_high": 3614.66
+        },
+        {
+          "date": "2026-12-31",
+          "p_up": 0.6442,
+          "actual": 1,
+          "estimated_end": 3573.88,
+          "actual_end": 3587.7,
+          "start_price": 3575.3,
+          "range_low": 3533.87,
+          "range_high": 3616.94
         }
       ],
-      "status": "waiting for a recent Yahoo source timestamp; never assume candle finality"
+      "status": "outside forecast window"
     },
     "afternoon": {
       "start_utc": "13:00",
       "end_utc": "18:00",
-      "history_days": 595,
+      "history_days": 596,
       "validation": {
-        "n": 119,
-        "accuracy": 0.5378,
-        "always_up": 0.4202,
-        "always_down": 0.5798,
-        "brier": 0.2462,
-        "endpoint_mae_usd": 23.73,
+        "n": 120,
+        "accuracy": 0.5417,
+        "always_up": 0.425,
+        "always_down": 0.575,
+        "brier": 0.2457,
+        "endpoint_mae_usd": 23.72,
         "unchanged_price_mae_usd": 24.34,
-        "historical_range_coverage": 0.7563,
+        "historical_range_coverage": 0.7583,
         "holdout_start": "2026-07-09",
-        "holdout_end": "2026-12-30"
+        "holdout_end": "2026-12-31"
       },
       "extremes_validation": {
-        "n": 117,
+        "n": 118,
         "first_date": "2026-07-09",
-        "last_date": "2026-12-30",
-        "high_mae": 15.31,
-        "high_baseline_mae": 15.03,
-        "low_mae": 17.49,
-        "low_baseline_mae": 16.76
+        "last_date": "2026-12-31",
+        "high_mae": 15.32,
+        "high_baseline_mae": 15.13,
+        "low_mae": 17.55,
+        "low_baseline_mae": 16.74
       },
       "validation_predictions": [
         {
@@ -2438,9 +2448,19 @@
           "start_price": 3538.1,
           "range_low": 3505.0,
           "range_high": 3568.37
+        },
+        {
+          "date": "2026-12-31",
+          "p_up": 0.5637,
+          "actual": 1,
+          "estimated_end": 3564.38,
+          "actual_end": 3587.7,
+          "start_price": 3563.8,
+          "range_low": 3530.55,
+          "range_high": 3594.28
         }
       ],
-      "status": "waiting for a recent Yahoo source timestamp; never assume candle finality"
+      "status": "outside forecast window"
     }
   },
   "forecasts": [
