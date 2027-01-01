@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:32:06Z",
+  "generated_at": "2027-01-01T16:29:02Z",
   "source": "Yahoo Finance GC=F hourly futures; completed hourly close reference; endpoint 18:00 bar open",
   "source_quote_time": "2026-12-31T21:59:55+00:00",
   "last_data_bar_utc": "2027-01-01T04:00:00+00:00",
@@ -2460,7 +2460,7 @@
           "range_high": 3594.24
         }
       ],
-      "status": "outside forecast window"
+      "status": "waiting for a recent Yahoo source timestamp; never assume candle finality"
     }
   },
   "forecasts": [
