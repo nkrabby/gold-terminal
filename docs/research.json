@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:29:12.351421+00:00",
+  "generated_at": "2027-01-01T19:01:46.104848+00:00",
   "comparisons": {
     "08-18": {
       "start_utc": "08:00",
@@ -165,7 +165,7 @@
     }
   },
   "audit": {
-    "retrieved_at": "2027-01-01T16:29:12.351421+00:00",
+    "retrieved_at": "2027-01-01T19:01:46.104848+00:00",
     "compared_bars": 92,
     "revised_bars": 0,
     "revisions": []
